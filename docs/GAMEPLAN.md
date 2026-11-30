@@ -93,6 +93,7 @@ Færdig, når alle kilder på listen er aktive eller fravalgt med en begrundelse
 - udgående RSS pr. tema
 - Retsinformation som kilde
 - kommunernes egne sitemaps
+- byrådssager: dagsordener og referater fra byråd og udvalg, fx om affaldsplaner, gebyrer og udbud. En kollega spurgte efter dem 30. november 2026. Første skridt er at afprøve dagsordenssiderne hos 8-10 kommuner via `probe.yml` og finde ud af, hvilke mødesystemer de bruger, og om de kan hentes med en generisk metode pr. system.
 
 ## Succeskriterier
 
