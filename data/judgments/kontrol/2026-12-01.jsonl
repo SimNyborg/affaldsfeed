@@ -4,3 +4,5 @@
 {"id":"53fe5ee5c787","summary_sha":"21e41015ad0e","ok":true,"problem":null,"checked_at":"2026-12-01T06:26:50Z","by":"claude-routine"}
 {"id":"7d14223a0054","summary_sha":"37244a608b7a","ok":false,"problem":"At det er virksomheder, der kan undtages, står ikke i kilden, som kun siger, hvem der kvalificerer","checked_at":"2026-12-01T06:26:50Z","by":"claude-routine"}
 {"id":"f318d098ba17","summary_sha":"b6954b8e63c4","ok":true,"problem":null,"checked_at":"2026-12-01T06:26:50Z","by":"claude-routine"}
+{"id":"61ce4b220feb","summary_sha":"d8411a76a63f","ok":false,"problem":"IKEA bygger anlægget sammen med RetourMat; kilden siger kun, at IKEA investerer i et anlæg fra RetourMat","checked_at":"2026-12-01T13:26:14Z","by":"claude-routine"}
+{"id":"0a323eaf6c21","summary_sha":"8b7554292a0a","ok":true,"problem":null,"checked_at":"2026-12-01T13:26:14Z","by":"claude-routine"}
