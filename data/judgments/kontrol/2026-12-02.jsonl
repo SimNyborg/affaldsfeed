@@ -1,3 +1,6 @@
 {"id":"0d37dfdc41c3","summary_sha":"5849c3ddcee4","ok":true,"problem":null,"checked_at":"2026-12-02T06:26:39Z","by":"claude-routine"}
 {"id":"2a9a24ec1972","summary_sha":"455882930d33","ok":true,"problem":null,"checked_at":"2026-12-02T06:26:39Z","by":"claude-routine"}
 {"id":"78088acc420a","summary_sha":"11d3a65e8973","ok":false,"problem":"Kilden siger, at videoen fortæller mere, ikke at den viser, hvad man skal gøre","checked_at":"2026-12-02T06:26:39Z","by":"claude-routine"}
+{"id":"9725136d964f","summary_sha":"dccdfff0a5e4","ok":true,"problem":null,"checked_at":"2026-12-02T08:27:30Z","by":"claude-routine"}
+{"id":"c044cd664af6","summary_sha":"600d24aa9142","ok":true,"problem":null,"checked_at":"2026-12-02T08:27:30Z","by":"claude-routine"}
+{"id":"b0e9c8fe5af7","summary_sha":"be256f5abb17","ok":false,"problem":"At deponiet er gammelt og at forsøget skal vise, om PFAS kan fjernes, står ikke direkte i kilden","checked_at":"2026-12-02T08:27:30Z","by":"claude-routine"}
