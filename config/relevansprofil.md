@@ -31,7 +31,8 @@ Europæiske og nordiske nyheder er med, når de handler om regler, erfaringer el
 - Nordic Waste-sagen og lignende sager om industri- eller jordaffald uden kommunal vinkel
 - atomaffald og radioaktivt affald
 - rumskrot
-- "affald" eller "skrald" brugt i overført betydning, fx når tips eller sager "ryger i skraldespanden"
+- "affald", "skrald" eller "losseplads" brugt i overført betydning, fx når tips eller sager "ryger i skraldespanden", eller når en beboer kalder sit boligområde "en menneskelig losseplads"
+- udsatte boligområder, ghettolister, kriminalitet og sociale problemer, også når affaldsord bruges om mennesker. De er kun med, hvis de handler om fysisk affald i området, fx henkastet affald, storskrald eller affaldsrum
 - ren driftsinformation til borgere (forsinket tømning, åbningstider, helligdagsændringer)
 - jobopslag, kurser, webinarer og tilmeldinger
 - reklame for enkelte virksomheders produkter
@@ -41,3 +42,5 @@ Europæiske og nordiske nyheder er med, når de handler om regler, erfaringer el
 ## Når du er i tvivl
 
 Tag artiklen med, hvis en kommunal affaldsmedarbejder sandsynligvis ville bruge to minutter på at læse den. Skriv kort i `reason`, hvorfor den er med eller ikke er med.
+
+Står affaldsordet kun i et citat eller en sammenligning ("ligesom en losseplads"), og er der ingen teaser, så tag kun artiklen med, hvis titlen også nævner noget konkret om affald, fx indsamling, beholdere, sortering eller henkastet affald. Ord i artiklens adresse er ikke bevis for, at den handler om affald.

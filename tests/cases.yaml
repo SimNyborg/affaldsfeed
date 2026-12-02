@@ -132,6 +132,16 @@
   title: Kulkraftværket ender på historiens skraldespand
   expect: {none: afvist, normal: afvist, strict: afvist}
 
+# Fra drift 2026-12-02: billedsprog om mennesker i et udsat boligområde (TV 2 Øst)
+- id: veto-menneskelig-losseplads
+  title: "- Det er ligesom en menneskelig losseplads, siger beboer i udsat boligområde"
+  expect: {none: afvist, normal: afvist, strict: afvist}
+
+# Vetoet skal være smalt: en sammenligning om rigtigt affald går stadig videre til Claude
+- id: losseplads-sammenligning-rigtigt-affald
+  title: Grønt område ligner en losseplads efter nytårsaften
+  expect: {none: vis, normal: vis, strict: vis}
+
 - id: veto-webinar
   title: Webinar om de nye affaldsplaner – tilmeld dig nu
   category: organisation

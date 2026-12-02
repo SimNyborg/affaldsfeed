@@ -25,7 +25,9 @@ weak:        # 1 point, højst 2 i alt; tæller kun sammen med et andet hit elle
 veto:        # tjekkes i titlen og vinder altid
   ["atomaffald*", "radioaktiv*", "rumskrot", "nuclear waste", "space debris", "ledig stilling",
    "stillingsopslag", "vi søger", "jobopslag", "personalenyt", "tilmeld*",
-   "politisk skraldespand", "historiens skraldespand", "pantebrev*", "pantsæt*", "Nordic Waste"]
+   "politisk skraldespand", "historiens skraldespand", "pantebrev*", "pantsæt*", "Nordic Waste",
+   "menneskelig losseplads*", "menneskelige losseplads*", "menneskeligt skrald*", "menneskelige skrald*",
+   "social losseplads*", "sociale losseplads*"]
 service:     # kun kategori kommunal: driftsbeskeder til borgere
   ["forsinket tømning", "ændret tømning", "tømningsdag*", "helligdag*", "åbningstid*", "lukket i dag", "holder lukket",
    "husk at stille", "juletræsindsamling*", "affaldskalender*", "driftsforstyrrelse*", "vejarbejde*"]
