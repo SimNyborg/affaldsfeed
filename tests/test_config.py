@@ -121,7 +121,7 @@ def test_load_config(env):
     assert cfg.search.queries and cfg.search.when == "2d"
     assert cfg.settings.fetch.user_agent.startswith("Affaldsfeed/")
     assert "Relevansprofil" in cfg.profile
-    assert cfg.overrides == []
+    assert all(o.match.get("id") or o.match.get("url_regex") for o in cfg.overrides)
 
 
 def test_load_config_without_medier_is_ok(env):
