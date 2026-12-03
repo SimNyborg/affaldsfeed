@@ -6,3 +6,21 @@
 {"id":"94714cdfc13c","summary_sha":"7a66e323009f","ok":true,"problem":null,"checked_at":"2026-12-03T06:26:54Z","by":"claude-routine"}
 {"id":"4c272d942c5f","summary_sha":"2183ff7ff61f","ok":false,"problem":"At projektet er EU-støttet, står ikke i titel eller teaser","checked_at":"2026-12-03T06:26:54Z","by":"claude-routine"}
 {"id":"ea453542f1d6","summary_sha":"efaa3a4c2a55","ok":false,"problem":"At Naturvårdsverket er en svensk miljøstyrelse, står ikke i kilden","checked_at":"2026-12-03T06:26:54Z","by":"claude-routine"}
+{"id":"91d169e7dc04","summary_sha":"d22e4cf7ffc7","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"d15db7792eb5","summary_sha":"84713a7078ae","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"fb96afc75259","summary_sha":"6b6ffdcce8f1","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"37f7472d05d8","summary_sha":"e8f8f41ab99f","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"1539fa961fde","summary_sha":"b3c95592b157","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"eb488deb9c2b","summary_sha":"e0c86df2e49c","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"b840b51fd9b9","summary_sha":"1185e7fb0199","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"ce988dcdb343","summary_sha":"1b56293782e8","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"1cc9f99600dd","summary_sha":"b376e24e5240","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"9bc99d275f10","summary_sha":"303197cf0366","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"87855b565faf","summary_sha":"14d6bcdeb581","ok":false,"problem":"Resuméet siger oprydning, mens kilden skriver håndtering","checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"00a4c13e9ad5","summary_sha":"4586904de9d9","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"00c0e9659c08","summary_sha":"935453c51dd9","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"a14663681baf","summary_sha":"2cc1b1792425","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"892d7120ddef","summary_sha":"d6f17f010e55","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"b24e2f6b03bd","summary_sha":"8fedffb831f1","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"eb417b880491","summary_sha":"98761c643b82","ok":true,"problem":null,"checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
+{"id":"4d3c4878cadf","summary_sha":"27afa5d16f7d","ok":false,"problem":"Resuméet siger 'han' om ministeren, og køn står ikke i kilden","checked_at":"2026-12-03T13:26:49Z","by":"claude-routine"}
