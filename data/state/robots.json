@@ -3,10 +3,6 @@
     "fetched": "2026-12-06T08:26:54Z",
     "body": "User-agent: *\nDisallow: /wp/wp-admin/\nAllow: /wp/wp-admin/admin-ajax.php\n\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://a-r-c.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
   },
-  "a4medier.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "User-Agent: *\nAllow: /\nDisallow: /netvaerk/preview/\n\nSitemap: https://www.a4medier.dk/sitemap.xml\nSitemap: https://www.a4medier.dk/news-sitemap.xml\n"
-  },
   "aabenraa.dk": {
     "fetched": "2026-12-06T13:27:06Z",
     "body": "# robots.txt, https://aabenraa.dk\n\nUser-Agent: *\nAllow: /DependencyHandler.axd\nDisallow: /aspnet_client/\nDisallow: /media/*\nDisallow: /bin/\nDisallow: /config/\nDisallow: /umbraco/\nDisallow: /umbraco_client/\nDisallow: /usercontrols/\nDisallow: /*.axd\nSitemap: https://aabenraa.dk.dk/sitemap.xml"
@@ -67,17 +63,9 @@
     "fetched": "2026-12-06T21:51:23Z",
     "body": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://arwos.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
   },
-  "avisen2770.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://avisen2770.dk/wp-sitemap.xml\n"
-  },
   "avisendanmark.dk": {
     "fetched": "2026-11-07T08:26:57Z",
     "body": "########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://avisendanmark.dk/ai.txt                                                                                  ###\n########################################################################################################################\n                        \n# Common crawl\nUser-agent: CCBot\nDisallow: /\n\n# OpenAI (ChatGPT)\nUser-agent: GPTBot\nDisallow: /\n\n# OpenAI (ChatGPT realtime search)\nUser-agent: ChatGPT-User\nDisallow: /\n\n# Anthropic\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n             \nUser-agent: FacebookBot\nDisallow: /\n\n# META - Product improvement and AI\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: PiplBot\nDisallow: /\n\n# Search engines\nUser-agent: *\nDisallow: /editors/signature/*\nDisallow: /contimo/layout/native\nDisallow: /*noHeader=*\nAllow: /\n\n# Sitemap\nSitemap: https://avisendanmark.dk/sitemap\nSitemap: https://avisendanmark.dk/advertorials/sitemap.xml\nSitemap: https://avisendanmark.dk/kandidattest/sitemap.xml"
-  },
-  "b3185014.assetcdn.net": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": ""
   },
   "billundonline.dk": {
     "fetched": "2026-12-06T08:26:54Z",
@@ -111,10 +99,6 @@
     "fetched": "2026-11-08T02:28:00Z",
     "body": "Sitemap: https://www.bryggebladet.dk/sitemap.xml\nUser-agent: *\nDisallow: /tmp/\n"
   },
-  "bt.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "User-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: *\nDisallow: /preview/\n\nSitemap: https://www.bt.dk/news-sitemap.xml\n\n# Blocked 2026-09-23\nUser-agent: Amedia404Verify\nUser-agent: Amedia404Audit\nUser-agent: Amedia404AuditRecheck\nUser-agent: Amedia404Expand\nDisallow: /\n"
-  },
   "building-supply.dk": {
     "fetched": "2026-11-07T08:26:57Z",
     "body": "########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://nordjyske.dk/ai.txt                                                                                      ###\n########################################################################################################################\n\nUser-agent: *\nDisallow: /announcement/management\nDisallow: /browser-support.html\nDisallow: /comment/activate.html\nDisallow: /comment/update.html\nDisallow: /competence/import\nDisallow: /error\nDisallow: /frame\nDisallow: /job/import\nDisallow: /log-out.html\nDisallow: /machine/import\nAllow: /newsletter/\nDisallow: /newsletter\nDisallow: /newsletter/subscriber/update.html\nDisallow: /newsletter/confirmSubscribe.html\nDisallow: /newsletter/confirmUnsubscribe.html\nDisallow: /newsletter/view.html\nDisallow: /product/import\nDisallow: /supplement/management\nDisallow: /trckr\nDisallow: /user/management\nDisallow: /xml/schemes\nDisallow: /js/notbot.js\nDisallow: /void/\n\nUser-agent: Meltwater\nDisallow: /\nUser-agent: MeltwaterNews\nDisallow: /\n\n# Common crawl\nUser-agent: CCBot\nDisallow: /\n\n# OpenAI (ChatGPT)\nUser-agent: GPTBot\nDisallow: /\n\n# OpenAI (ChatGPT realtime search)\nUser-agent: ChatGPT-User\nDisallow: /\n\n# Anthropic\nUser-agent: anthropic-ai\nDisallow: /\n\n# Google (only AI crawler)\nUser-agent: Google-Extended\nDisallow: /\n\nSitemap: /sitemap.xml"
@@ -127,16 +111,8 @@
     "fetched": "2026-12-04T16:58:36Z",
     "body": "User-agent: Yandex\nUser-agent: baiduspider\nUser-agent: baiduspider+\nUser-agent: Baiduspider+\nUser-agent: Baiduspider\nUser-agent: SemrushBot\nUser-agent: AhrefsBot\nUser-agent: ahrefs.com\nUser-agent: Mediatoolkitbot\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: *\nCrawl-delay: 10\nAllow: /\n"
   },
-  "bygtek.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "User-agent: *\r\nDisallow: /boligmagasin/"
-  },
   "cae.au.dk": {
     "fetched": "2026-12-06T08:26:54Z",
-    "body": ""
-  },
-  "cdn.au.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
     "body": ""
   },
   "cdn.bornholm.dk": {
@@ -169,10 +145,6 @@
   },
   "cdn.hvidovre.dk": {
     "fetched": "2026-11-08T08:29:05Z",
-    "body": ""
-  },
-  "cdn.jsdelivr.net": {
-    "fetched": "2026-11-07T07:07:55Z",
     "body": ""
   },
   "cdn.lejre.dk": {
@@ -228,7 +200,7 @@
     "body": ""
   },
   "cdn2.gopublic.dk": {
-    "fetched": "2026-11-09T08:30:23Z",
+    "fetched": "2026-12-07T08:26:48Z",
     "body": ""
   },
   "cepos.dk": {
@@ -244,7 +216,7 @@
     "body": "#\r\n# robots.txt\r\n#\r\n# This file is to prevent the crawling and indexing of certain parts\r\n# of your site by web crawlers and spiders run by sites like Yahoo!\r\n# and Google. By telling these \"robots\" where not to go on your site,\r\n# you save bandwidth and server resources.\r\n#\r\n# This file will be ignored unless it is at the root of your host:\r\n# Used:    http://example.com/robots.txt\r\n# Ignored: http://example.com/site/robots.txt\r\n#\r\n# For more information about the robots.txt standard, see:\r\n# http://www.robotstxt.org/robotstxt.html\r\n\r\nUser-agent: *\r\n# CSS, JS, Images\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n# Directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\n# Files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n# Paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: /search/\r\nDisallow: /user/register/\r\nDisallow: /user/password/\r\nDisallow: /user/login/\r\nDisallow: /user/logout/\r\n# Paths (no clean URLs)\r\nDisallow: /index.php/admin/\r\nDisallow: /index.php/comment/reply/\r\nDisallow: /index.php/filter/tips\r\nDisallow: /index.php/node/add/\r\nDisallow: /index.php/search/\r\nDisallow: /index.php/user/password/\r\nDisallow: /index.php/user/register/\r\nDisallow: /index.php/user/login/\r\nDisallow: /index.php/user/logout/"
   },
   "coreui.tv2a.dk": {
-    "fetched": "2026-11-07T06:28:05Z",
+    "fetched": "2026-12-07T08:26:48Z",
     "body": ""
   },
   "ctwatch.dk": {
@@ -348,7 +320,7 @@
     "body": "Sitemap: https://esbjergliv.dk/sitemap.xml\nSitemap: https://esbjergliv.dk/news-sitemap.xml\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://esbjergliv.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
   },
   "f.nordiskemedier.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
+    "fetched": "2026-12-07T08:26:48Z",
     "body": ""
   },
   "faa.dk": {
@@ -406,10 +378,6 @@
   "folkebladetlemvig.dk": {
     "fetched": "2026-12-06T13:27:06Z",
     "body": "########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://folkebladetlemvig.dk/ai.txt                                                                              ###\n########################################################################################################################\n\n# JFM - AI content usage and crawler policy\n# Rights reserved for AI training and text/data mining\n# except where permitted by law or an explicit agreement.\n# See the website's applicable legal terms.\n\n# Shared AI training opt-out (IETF draft, October 2026)\nUser-agent: __usage_ai-training\nDisallow: /\n\n# AI training and dataset collection\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: anthropic-ai\nUser-agent: Claude-Web\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: meta-externalagent\nUser-agent: Bytespider\nUser-agent: cohere-ai\nUser-agent: PiplBot\nUser-agent: ChatGPT-User\nUser-agent: FacebookBot\nDisallow: /\n\n# Search engines\nUser-agent: *\nDisallow: /editors/signature/*\nDisallow: /contimo/layout/native\nDisallow: /*noHeader=*\nAllow: /\n\n# Sitemap\nSitemap: https://folkebladetlemvig.dk/sitemap\nSitemap: https://folkebladetlemvig.dk/advertorials/sitemap.xml\nSitemap: https://folkebladetlemvig.dk/kandidattest/sitemap.xml"
-  },
-  "food.ku.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": ""
   },
   "forsyningstilsynet.dk": {
     "fetched": "2026-12-07T06:27:46Z",
@@ -559,10 +527,6 @@
     "fetched": "2026-11-08T06:27:52Z",
     "body": "User-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: SentiBot\nDisallow: /\n\nUser-agent: sentibot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n"
   },
-  "ign.ku.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": ""
-  },
   "ikast-brande.dk": {
     "fetched": "2026-12-06T13:27:06Z",
     "body": "# robots.txt, ikast-brande.dk/\n\nUser-Agent: *\nAllow: /DependencyHandler.axd\nDisallow: /aspnet_client/\nDisallow: /bin/\nDisallow: /config/\nDisallow: /umbraco/\nDisallow: /umbraco_client/\nDisallow: /usercontrols/\nDisallow: /*.axd\nSitemap: https://ikast-brande.dk/sitemap.xml"
@@ -586,10 +550,6 @@
   "jv.dk": {
     "fetched": "2026-12-06T13:27:06Z",
     "body": "########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://jv.dk/ai.txt                                                                                             ###\n########################################################################################################################\n\n# JFM - AI content usage and crawler policy\n# Rights reserved for AI training and text/data mining\n# except where permitted by law or an explicit agreement.\n# See the website's applicable legal terms.\n\n# Shared AI training opt-out (IETF draft, October 2026)\nUser-agent: __usage_ai-training\nDisallow: /\n\n# AI training and dataset collection\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: anthropic-ai\nUser-agent: Claude-Web\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: meta-externalagent\nUser-agent: Bytespider\nUser-agent: cohere-ai\nUser-agent: PiplBot\nUser-agent: ChatGPT-User\nUser-agent: FacebookBot\nDisallow: /\n\n# Search engines\nUser-agent: *\nDisallow: /editors/signature/*\nDisallow: /contimo/layout/native\nDisallow: /*noHeader=*\nAllow: /\n\n# Sitemap\nSitemap: https://jv.dk/sitemap\nSitemap: https://jv.dk/advertorials/sitemap.xml\nSitemap: https://jv.dk/kandidattest/sitemap.xml"
-  },
-  "jyllands-posten.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://www.jyllands-posten.dk/ai.txt                                                                            ###\n########################################################################################################################\n\nUser-agent: msnbot\nCrawl-delay: 1\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: Eyeotabot\nDisallow: /\n\nUser-agent: SeznamBot\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Mediapartners-Google\nDisallow:\n\nUser-agent: *\nDisallow: /soeg/*\nDisallow: /incoming/\nDisallow: /import/\nDisallow: /jptest/\nDisallow: /rabatkode/user/*\nDisallow: /rabatkode/ajax/*\nDisallow: /rabatkode/clickout/*\nDisallow: /rabatkode/gotoshop/*\nDisallow: /rabatkode/*/show/*\nDisallow: /bestil/*\nDisallow: /checkout/*\n\nSitemap: https://jyllands-posten.dk/sitemapindex.xml\nSitemap: https://jyllands-posten.dk/annoncering/native/sitemap.xml"
   },
   "karupugeavis.dk": {
     "fetched": "2026-11-07T18:46:46Z",
@@ -626,10 +586,6 @@
   "kraka.dk": {
     "fetched": "2026-12-06T08:26:54Z",
     "body": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://kraka.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
-  },
-  "kristeligt-dagblad.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "# OpenAI\r\nUser-agent: GPTBot\r\nDisallow: /\r\nUser-agent: ChatGPT-User\r\nDisallow: /\r\n\r\n# Google AI Models (Opt-out, does not affect Googlebot)\r\nUser-agent: Google-Extended\r\nDisallow: /\r\n\r\n# Anthropic AI\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\nUser-agent: anthropic-ai\r\nDisallow: /\r\n\r\n# Perplexity AI\r\nUser-agent: PerplexityBot\r\nDisallow: /\r\n\r\n# Common Crawl (Broad data scraper)\r\nUser-agent: CCBot\r\nDisallow: /\r\n\r\n# Other disallowed scrapers/bots\r\nUser-agent: cohere-ai\r\nDisallow: /\r\nUser-agent: Bytespider\r\nDisallow: /\r\nUser-agent: OBot\r\nDisallow: /\r\nUser-agent: Diffbot\r\nDisallow: /\r\nUser-agent: FacebookBot\r\nDisallow: /\r\nUser-agent: (dot)bot\r\nDisallow: /\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n\r\n# Allowed Search Crawlers\r\nUser-agent: Googlebot\r\nAllow: /\r\n\r\nUser-agent: Bingbot\r\nAllow: /\r\n\r\n# Default Crawler Directives\r\nUser-agent: *\r\n\r\n# Allow assets for rendering\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n\r\n# Disallow core directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\n\r\n# Disallow specific files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n\r\n# Disallow paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: /search/\r\nDisallow: /user/register/\r\nDisallow: /user/password/\r\nDisallow: /user/login/\r\nDisallow: /user/logout/\r\nDisallow: /media/*\r\nDisallow: /user/*\r\n\r\n# Disallow paths (no clean URLs)\r\nDisallow: /index.php/admin/\r\nDisallow: /index.php/comment/reply/\r\nDisallow: /index.php/filter/tips\r\nDisallow: /index.php/node/add/\r\nDisallow: /index.php/search/\r\nDisallow: /index.php/user/password/\r\nDisallow: /index.php/user/register/\r\nDisallow: /index.php/user/login/\r\nDisallow: /index.php/user/logout/"
   },
   "kunmedierne.dk": {
     "fetched": "2026-11-08T06:27:52Z",
@@ -784,7 +740,7 @@
     "body": ""
   },
   "nyheder.tv2.dk": {
-    "fetched": "2026-11-07T06:28:05Z",
+    "fetched": "2026-12-07T08:26:48Z",
     "body": "User-agent: *\nAllow: /\n\n########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://tv2.dk/ai.txt                                                                                            ###\n########################################################################################################################\n\nUser-agent: AddSearchBot\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: aiHitBot\nUser-agent: Amazonbot\nUser-agent: Andibot\nUser-agent: anthropic-ai\nUser-agent: Applebot\nUser-agent: Applebot-Extended\nUser-agent: Awario\nUser-agent: bedrockbot\nUser-agent: bigsur.ai\nUser-agent: Brightbot 1.0\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGPT Agent\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: ClaudeBot\nUser-agent: CloudVertexBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Cotoyogi\nUser-agent: Crawlspace\nUser-agent: Datenbank Crawler\nUser-agent: DeepSeekBot\nUser-agent: Devin\nUser-agent: Diffbot\nUser-agent: DuckAssistBot\nUser-agent: Echobot Bot\nUser-agent: EchoboxBot\nUser-agent: Factset_spyderbot\nUser-agent: FirecrawlAgent\nUser-agent: FriendlyCrawler\nUser-agent: Gemini-Deep-Research\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: Google-Firebase\nUser-agent: GoogleAgent-Mariner\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: GPTBot\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: Kangaroo Bot\nUser-agent: LinerBot\nUser-agent: meta-externalagent\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalfetcher\nUser-agent: Meta-ExternalFetcher\nUser-agent: meta-webindexer\nUser-agent: MistralAI-User\nUser-agent: MistralAI-User/1.0\nUser-agent: MyCentralAIScraperBot\nUser-agent: netEstate Imprint Crawler\nUser-agent: NovaAct\nUser-agent: OAI-SearchBot\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: OpenAI\nUser-agent: Operator\nUser-agent: PanguBot\nUser-agent: Panscient\nUser-agent: panscient.com\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: PhindBot\nUser-agent: Poseidon Research Crawler\nUser-agent: QualifiedBot\nUser-agent: QuillBot\nUser-agent: quillbot.com\nUser-agent: SBIntuitionsBot\nUser-agent: Scrapy\nUser-agent: SemrushBot-OCOB\nUser-agent: SemrushBot-SWA\nUser-agent: ShapBot\nUser-agent: Sidetrade indexer bot\nUser-agent: TerraCotta\nUser-agent: Thinkbot\nUser-agent: TikTokSpider\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: WARDBot\nUser-agent: Webzio-Extended\nUser-agent: wpbot\nUser-agent: YaK\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: YouBot\nDisallow: /"
   },
   "oda.ft.dk": {
@@ -842,10 +798,6 @@
   "rudersdal.dk": {
     "fetched": "2026-12-06T21:51:23Z",
     "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.avif\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /core/*.webp\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.avif\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\nAllow: /profiles/*.webp\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /search?\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/search?\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n"
-  },
-  "science.ku.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": ""
   },
   "sjaellandske.sn.dk": {
     "fetched": "2026-12-06T21:51:23Z",
@@ -996,12 +948,8 @@
     "body": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://mariagerfjordposten.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
   },
   "www.a-r-c.dk": {
-    "fetched": "2026-11-07T06:28:05Z",
+    "fetched": "2026-12-07T08:26:48Z",
     "body": "User-agent: *\nDisallow: /wp/wp-admin/\nAllow: /wp/wp-admin/admin-ajax.php\n\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://a-r-c.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
-  },
-  "www.a4medier.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "User-Agent: *\nAllow: /\nDisallow: /netvaerk/preview/\n\nSitemap: https://www.a4medier.dk/sitemap.xml\nSitemap: https://www.a4medier.dk/news-sitemap.xml\n"
   },
   "www.aalborg.dk": {
     "fetched": "2026-12-06T13:27:06Z",
@@ -1070,10 +1018,6 @@
   "www.bryggebladet.dk": {
     "fetched": "2026-11-08T02:28:00Z",
     "body": "Sitemap: https://www.bryggebladet.dk/sitemap.xml\nUser-agent: *\nDisallow: /tmp/\n"
-  },
-  "www.bt.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "User-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: *\nDisallow: /preview/\n\nSitemap: https://www.bt.dk/news-sitemap.xml\n\n# Blocked 2026-09-23\nUser-agent: Amedia404Verify\nUser-agent: Amedia404Audit\nUser-agent: Amedia404AuditRecheck\nUser-agent: Amedia404Expand\nDisallow: /\n"
   },
   "www.building-supply.dk": {
     "fetched": "2026-11-07T08:26:57Z",
@@ -1198,10 +1142,6 @@
   "www.galtenfolkeblad.dk": {
     "fetched": "2026-12-06T08:26:54Z",
     "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n"
-  },
-  "www.gate21.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "User-agent: *\nDisallow:"
   },
   "www.genvindingsindustrien.dk": {
     "fetched": "2026-12-06T13:27:06Z",
@@ -1334,10 +1274,6 @@
   "www.kommunen.dk": {
     "fetched": "2026-12-06T08:26:54Z",
     "body": "User-Agent: *\nAllow: /\n\nSitemap: https://www.kommunen.dk/sitemap.xml\nSitemap: https://www.kommunen.dk/news-sitemap.xml\n"
-  },
-  "www.kristeligt-dagblad.dk": {
-    "fetched": "2026-11-07T07:07:55Z",
-    "body": "# OpenAI\r\nUser-agent: GPTBot\r\nDisallow: /\r\nUser-agent: ChatGPT-User\r\nDisallow: /\r\n\r\n# Google AI Models (Opt-out, does not affect Googlebot)\r\nUser-agent: Google-Extended\r\nDisallow: /\r\n\r\n# Anthropic AI\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\nUser-agent: anthropic-ai\r\nDisallow: /\r\n\r\n# Perplexity AI\r\nUser-agent: PerplexityBot\r\nDisallow: /\r\n\r\n# Common Crawl (Broad data scraper)\r\nUser-agent: CCBot\r\nDisallow: /\r\n\r\n# Other disallowed scrapers/bots\r\nUser-agent: cohere-ai\r\nDisallow: /\r\nUser-agent: Bytespider\r\nDisallow: /\r\nUser-agent: OBot\r\nDisallow: /\r\nUser-agent: Diffbot\r\nDisallow: /\r\nUser-agent: FacebookBot\r\nDisallow: /\r\nUser-agent: (dot)bot\r\nDisallow: /\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n\r\n# Allowed Search Crawlers\r\nUser-agent: Googlebot\r\nAllow: /\r\n\r\nUser-agent: Bingbot\r\nAllow: /\r\n\r\n# Default Crawler Directives\r\nUser-agent: *\r\n\r\n# Allow assets for rendering\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n\r\n# Disallow core directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\n\r\n# Disallow specific files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n\r\n# Disallow paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: /search/\r\nDisallow: /user/register/\r\nDisallow: /user/password/\r\nDisallow: /user/login/\r\nDisallow: /user/logout/\r\nDisallow: /media/*\r\nDisallow: /user/*\r\n\r\n# Disallow paths (no clean URLs)\r\nDisallow: /index.php/admin/\r\nDisallow: /index.php/comment/reply/\r\nDisallow: /index.php/filter/tips\r\nDisallow: /index.php/node/add/\r\nDisallow: /index.php/search/\r\nDisallow: /index.php/user/password/\r\nDisallow: /index.php/user/register/\r\nDisallow: /index.php/user/login/\r\nDisallow: /index.php/user/logout/"
   },
   "www.kt.dtu.dk": {
     "fetched": "2026-12-06T13:27:06Z",
