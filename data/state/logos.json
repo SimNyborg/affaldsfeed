@@ -79,8 +79,8 @@
   },
   "amagerliv": {
     "file": "amagerliv.png",
-    "src": "https://amagerliv.dk/assets/1793874506/kodus/jfm-brands/brands/amagerliv/favicons/apple-icon-57x57.png",
-    "checked": "2026-11-07T18:46:46Z",
+    "src": "https://amagerliv.dk/assets/1796626154/kodus/jfm-brands/brands/amagerliv/favicons/apple-icon-57x57.png",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "amtsavisen": {
@@ -170,7 +170,7 @@
   "billundonline": {
     "file": "billundonline.jpg",
     "src": "https://billundonline.dk/wp-content/uploads/LOGO_RGB_MAIL-110x110.jpg",
-    "checked": "2026-11-07T18:46:46Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "biogas-danmark": {
@@ -206,7 +206,7 @@
   "bornholms-tidende": {
     "file": "bornholms-tidende.png",
     "src": "https://tidende.dk/dist/favicon-32x32.png",
-    "checked": "2026-11-07T18:46:46Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "borsen": {
@@ -338,7 +338,7 @@
   "dansk-producentansvar": {
     "file": "dansk-producentansvar.png",
     "src": "https://producentansvar.dk/wp-content/themes/dpa/assets/favicons/favicon-32x32.png",
-    "checked": "2026-11-07T06:28:05Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "dansk-retursystem": {
@@ -350,7 +350,7 @@
   "danske-kommuner": {
     "file": "danske-kommuner.png",
     "src": "https://danskekommuner.dk/media/ppcmm5r3/favicon-dk-resize.png?width=57&height=57&format=noformat&v=1da4a07e9f51330",
-    "checked": "2026-11-07T07:07:55Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "danske-regioner": {
@@ -554,7 +554,7 @@
   "farsoeavis": {
     "file": "farsoeavis.png",
     "src": "https://farsoeavis.dk/wp-content/uploads/2021/11/favicon.png",
-    "checked": "2026-11-07T18:46:46Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "favrskov-forsyning": {
@@ -734,7 +734,7 @@
   "galtenfolkeblad": {
     "file": "galtenfolkeblad.png",
     "src": "https://www.galtenfolkeblad.dk/sites/default/files/favicons/favicon-32x32.png",
-    "checked": "2026-11-07T18:46:46Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "gate-21": {
@@ -782,7 +782,7 @@
   "greenpeace-danmark": {
     "file": "greenpeace-danmark.png",
     "src": "https://www.greenpeace.org/denmark/wp-content/themes/planet4-master-theme/images/favicon-32x32.png",
-    "checked": "2026-11-07T08:26:57Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "greve-kommune": {
@@ -1010,7 +1010,7 @@
   "jammerbugtposten": {
     "file": "jammerbugtposten.png",
     "src": "https://www-static.jammerbugtposten.dk/wp-content/uploads/2019/02/Favicon.png",
-    "checked": "2026-11-07T18:46:46Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "jv": {
@@ -1034,7 +1034,7 @@
   "kanalfrederikshavn": {
     "file": "kanalfrederikshavn.ico",
     "src": "https://www.kanalfrederikshavn.dk/typo3conf/ext/kanal_frederikshavn/Resources/Public/Icons/favicon.ico",
-    "checked": "2026-11-08T02:28:00Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "kefm": {
@@ -1064,7 +1064,7 @@
   "kl": {
     "file": "kl.png",
     "src": "https://www.kl.dk/media/dlrehepm/kl-favicon.png?width=57&height=57&format=noformat&v=1dc1668400a50e0",
-    "checked": "2026-11-07T06:28:05Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "klar-forsyning": {
@@ -1243,8 +1243,8 @@
   },
   "mariagerfjordposten": {
     "file": "mariagerfjordposten.png",
-    "src": "https://www-static.mariagerfjordposten.dk/wp-content/uploads/2022/10/favicon_.png",
-    "checked": "2026-11-07T18:46:46Z",
+    "src": "https://www-static.mariagerfjordposten.dk/wp-content/uploads/2022/10/favicon_.png?media=1796456588",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "middelfart-affald": {
@@ -1278,16 +1278,16 @@
     "error": null
   },
   "migogaalborg": {
-    "file": "migogaalborg.png",
-    "src": "https://migogaalborg.dk/wp-content/uploads/2025/02/cropped-favicon-32x32.png",
-    "checked": "2026-11-07T18:46:46Z",
-    "error": null
+    "file": null,
+    "src": null,
+    "checked": "2026-12-08T04:25:14Z",
+    "error": "HTTP 415"
   },
   "migogaarhus": {
-    "file": "migogaarhus.png",
-    "src": "https://migogaarhus.dk/wp-content/uploads/2025/02/cropped-favicon-32x32.png",
-    "checked": "2026-11-07T18:46:46Z",
-    "error": null
+    "file": null,
+    "src": null,
+    "checked": "2026-12-08T04:25:14Z",
+    "error": "HTTP 415"
   },
   "migogesbjerg": {
     "file": "migogesbjerg.png",
@@ -1364,13 +1364,13 @@
   "netavisen-sjaelland": {
     "file": "netavisen-sjaelland.png",
     "src": "https://netavisen-sjaelland.dk/side/wp-content/uploads/netavisen-sjaelland-icon-512x512-150x150.png",
-    "checked": "2026-11-08T02:28:00Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "netavisen-sjaelland--frederikssundposten-dk": {
     "file": "netavisen-sjaelland--frederikssundposten-dk.png",
     "src": "https://netavisen-sjaelland.dk/side/wp-content/uploads/netavisen-sjaelland-icon-512x512-150x150.png",
-    "checked": "2026-11-08T02:28:00Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": "springes over: robots.txt utilgængelig (ConnectionError)"
   },
   "netavisengrindsted-dk": {
@@ -1526,7 +1526,7 @@
   "refa": {
     "file": "refa.png",
     "src": "https://www.refa.dk/wp-content/uploads/2020/08/favicon-32x32-1.png",
-    "checked": "2026-11-07T08:26:57Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "regeringen": {
@@ -1676,7 +1676,7 @@
   "sonderborgnyt": {
     "file": "sonderborgnyt.png",
     "src": "https://www.sonderborgnyt.dk/wp-content/uploads/fbrfg/favicon-32x32.png",
-    "checked": "2026-11-07T18:46:46Z",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "sonfor": {
@@ -1765,8 +1765,8 @@
   },
   "tjekfredensborg": {
     "file": "tjekfredensborg.png",
-    "src": "https://tjekfredensborg.dk/favicon.ico",
-    "checked": "2026-11-08T02:28:00Z",
+    "src": "https://tjekfredensborg.dk/wp-content/uploads/2025/06/cropped-Logo-site-ikon-lytter-3-32x32.png",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "toender-forsyning": {
@@ -1909,8 +1909,8 @@
   },
   "viborg-folkeblad": {
     "file": "viborg-folkeblad.png",
-    "src": "https://viborg-folkeblad.dk/assets/1793874506/kodus/jfm-brands/brands/viborg/favicons/apple-icon-57x57.png",
-    "checked": "2026-11-07T18:46:46Z",
+    "src": "https://viborg-folkeblad.dk/assets/1796626154/kodus/jfm-brands/brands/viborg/favicons/apple-icon-57x57.png",
+    "checked": "2026-12-08T04:25:14Z",
     "error": null
   },
   "viborg-kommune": {
