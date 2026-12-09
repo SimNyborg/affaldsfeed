@@ -14,8 +14,8 @@
   "aalborg-kommune": {
     "file": "aalborg-kommune.png",
     "src": "https://www.aalborg.dk/favicon.ico",
-    "checked": "2026-11-08T08:29:05Z",
-    "error": null
+    "checked": "2026-12-09T02:35:48Z",
+    "error": "springes over: HTTP 503"
   },
   "aarhus-kommune": {
     "file": null,
@@ -55,8 +55,8 @@
   },
   "albertslund-kommune": {
     "file": "albertslund-kommune.jpg",
-    "src": "https://albertslund.dk/media/1714794/ak_logo_vandret_m-2.jpg?rxy=0.08903682700144513,0.45244774228576595&width=57&height=57&format=noformat&v=1dac6451a431d20",
-    "checked": "2026-11-08T08:29:05Z",
+    "src": "https://albertslund.dk/media/1714794/ak_logo_vandret_m-2.jpg?rxy=0.08903682700144513,0.45244774228576595&width=57&height=57&format=noformat&v=1dac63456ba4d20",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "albertslundnyt": {
@@ -110,7 +110,7 @@
   "assens-forsyning": {
     "file": "assens-forsyning.png",
     "src": "https://www.assensforsyning.dk/Files/Templates/Designs/Rapido/assens/favicon.png",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "assens-kommune": {
@@ -379,8 +379,8 @@
   },
   "din-forsyning": {
     "file": "din-forsyning.png",
-    "src": "https://dinforsyning.dk/Files/Images/System_Graphics/Fav/apple-icon-57x57.png",
-    "checked": "2026-11-08T10:17:32Z",
+    "src": "https://www.dinforsyning.dk/favicons/favicon-96x96.png?v=20260924",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "ditikast-brande": {
@@ -476,7 +476,7 @@
   "egedal-kommune": {
     "file": "egedal-kommune.webp",
     "src": "https://cdn.moliri.dk/image/moliri-public/egedalkommune/thumbnail?filename=Egedal-Kommune-Favicon.png&folderPath=Logoer+grafik+kampagner%2fDesignguide+kun+for+intern+grafiker&width=80",
-    "checked": "2026-11-08T08:29:05Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "ekstrabladet-dk": {
@@ -578,7 +578,7 @@
   "faxe-kommune": {
     "file": "faxe-kommune.ico",
     "src": "https://www.faxekommune.dk/themes/custom/fds_faxe_theme/favicon.ico",
-    "checked": "2026-11-08T08:29:05Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "ffv": {
@@ -644,7 +644,7 @@
   "forsyningen": {
     "file": "forsyningen.png",
     "src": "https://www.forsyningen.dk/assets/favicons/favicon-32x32.png",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "forsyningstilsynet": {
@@ -752,7 +752,7 @@
   "gladsaxe-kommune": {
     "file": "gladsaxe-kommune.webp",
     "src": "https://cdn.moliri.dk/image/moliri-public/gladsaxekommune/thumbnail?filename=favicon.png&folderPath=Generelt&width=80",
-    "checked": "2026-11-08T08:29:05Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "gladsaxenetnyt": {
@@ -818,7 +818,7 @@
   "halsnaes-forsyning": {
     "file": "halsnaes-forsyning.png",
     "src": "https://hnf.dk/sites/hnf.dk/themes/octo/img/icons/favicon-32x32.png",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "halsnaes-kommune": {
@@ -956,7 +956,7 @@
   "htk-forsyning": {
     "file": "htk-forsyning.webp",
     "src": "https://htkforsyning.dk/wp-content/uploads/2025/12/cropped-HTK-FAV-32x32.png",
-    "checked": "2026-11-08T10:17:32Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "hvidovre-kommune": {
@@ -1106,7 +1106,7 @@
   "kolding-kommune": {
     "file": "kolding-kommune.webp",
     "src": "https://cdn.moliri.dk/image/moliri-public/koldingkommune/thumbnail?filename=favicon-1.png&folderPath=Forside&width=80",
-    "checked": "2026-11-08T08:29:05Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "kommunen": {
@@ -1178,7 +1178,7 @@
   "lejre-kommune": {
     "file": "lejre-kommune.webp",
     "src": "https://cdn.lejre.dk/lejrekommune/Media/639239403044979737/lejre-favicon.png?width=32&height=32",
-    "checked": "2026-11-08T08:29:05Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "lejremagasinet": {
@@ -1256,7 +1256,7 @@
   "middelfart-kommune": {
     "file": "middelfart-kommune.webp",
     "src": "https://cdn.middelfart.dk/middelfartkommune/Media/638513669494478524/fav.png?width=32&height=32",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "midtfynsposten": {
@@ -1340,7 +1340,7 @@
   "naestved-kommune": {
     "file": "naestved-kommune.png",
     "src": "https://www.naestved.dk/media/etnla20k/naestved-kommune-favicon-1.png?width=57&height=57&format=noformat&v=1da2c37bdc3cc40",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "neravisen": {
@@ -1448,7 +1448,7 @@
   "nyborg-forsyning": {
     "file": "nyborg-forsyning.webp",
     "src": "https://www.nfs.as/wp-content/uploads/2020/06/web-icon-72.png",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "nyborg-kommune": {
@@ -1514,7 +1514,7 @@
   "randers-kommune": {
     "file": "randers-kommune.png",
     "src": "https://www.randers.dk/favicon.ico",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "randersugeavis-dk": {
@@ -1592,7 +1592,7 @@
   "rudersdal-kommune": {
     "file": "rudersdal-kommune.png",
     "src": "https://rudersdal.dk/profiles/rud_profile/themes/diamond/assets/shortcut-icons/favicon-32x32.png",
-    "checked": "2026-11-08T08:29:05Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "samsoe-kommune": {
@@ -1616,7 +1616,7 @@
   "silkeborg-forsyning": {
     "file": "silkeborg-forsyning.png",
     "src": "https://www.silkeborgforsyning.dk/Files/Templates/Designs/SF2019/\\img\\Icons\\Fav/favicon-96x96.png",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "silkeborg-kommune": {
@@ -1688,7 +1688,7 @@
   "soroe-kommune": {
     "file": "soroe-kommune.webp",
     "src": "https://cdn.soroe.dk/soroekommune/Media/638156797744394224/fav-icon.png?width=32&height=32",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "stevns-kommune": {
@@ -1724,7 +1724,7 @@
   "taarnby-kommune": {
     "file": "taarnby-kommune.png",
     "src": "https://www.taarnby.dk/media/5zmlkunq/logo-without-name.png",
-    "checked": "2026-11-08T17:01:59Z",
+    "checked": "2026-12-09T02:35:48Z",
     "error": null
   },
   "taenk": {

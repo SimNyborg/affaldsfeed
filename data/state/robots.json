@@ -119,14 +119,6 @@
     "fetched": "2026-12-08T08:27:04Z",
     "body": ""
   },
-  "cdn.glostrup.dk": {
-    "fetched": "2026-11-09T00:52:42Z",
-    "body": ""
-  },
-  "cdn.gribskov.dk": {
-    "fetched": "2026-11-09T00:52:42Z",
-    "body": ""
-  },
   "cdn.halsnaes.dk": {
     "fetched": "2026-11-09T06:28:43Z",
     "body": ""
@@ -151,12 +143,16 @@
     "fetched": "2026-12-08T08:27:04Z",
     "body": ""
   },
+  "cdn.lejre.dk": {
+    "fetched": "2026-12-09T02:35:48Z",
+    "body": ""
+  },
   "cdn.middelfart.dk": {
-    "fetched": "2026-11-08T17:01:59Z",
+    "fetched": "2026-12-09T02:35:48Z",
     "body": ""
   },
   "cdn.moliri.dk": {
-    "fetched": "2026-12-05T07:41:35Z",
+    "fetched": "2026-12-09T02:35:48Z",
     "body": ""
   },
   "cdn.norddjurs.dk": {
@@ -171,12 +167,8 @@
     "fetched": "2026-11-09T07:56:57Z",
     "body": ""
   },
-  "cdn.rk.dk": {
-    "fetched": "2026-11-08T17:01:59Z",
-    "body": ""
-  },
   "cdn.soroe.dk": {
-    "fetched": "2026-11-08T17:01:59Z",
+    "fetched": "2026-12-09T02:35:48Z",
     "body": ""
   },
   "cdn.stevns.dk": {
@@ -185,10 +177,6 @@
   },
   "cdn.vallensbaek.dk": {
     "fetched": "2026-12-08T16:40:53Z",
-    "body": ""
-  },
-  "cdn.vesthimmerland.dk": {
-    "fetched": "2026-11-08T17:01:59Z",
     "body": ""
   },
   "cdn.vordingborg.dk": {
@@ -258,6 +246,10 @@
   "dbrs.dk": {
     "fetched": "2026-12-08T13:27:26Z",
     "body": "########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://dbrs.dk/ai.txt                                                                                           ###\n########################################################################################################################\n\n# JFM - AI content usage and crawler policy\n# Rights reserved for AI training and text/data mining\n# except where permitted by law or an explicit agreement.\n# See the website's applicable legal terms.\n\n# Shared AI training opt-out (IETF draft, October 2026)\nUser-agent: __usage_ai-training\nDisallow: /\n\n# AI training and dataset collection\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: anthropic-ai\nUser-agent: Claude-Web\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: meta-externalagent\nUser-agent: Bytespider\nUser-agent: cohere-ai\nUser-agent: PiplBot\nUser-agent: ChatGPT-User\nUser-agent: FacebookBot\nDisallow: /\n\n# Search engines\nUser-agent: *\nDisallow: /editors/signature/*\nDisallow: /contimo/layout/native\nDisallow: /*noHeader=*\nAllow: /\n\n# Sitemap\nSitemap: https://dbrs.dk/sitemap\nSitemap: https://dbrs.dk/advertorials/sitemap.xml\nSitemap: https://dbrs.dk/kandidattest/sitemap.xml"
+  },
+  "dinforsyning.dk": {
+    "fetched": "2026-12-09T02:35:48Z",
+    "body": "User-agent: *\nDisallow: /umbraco/\nSitemap: https://www.dinforsyning.dk/sitemap.xml"
   },
   "ditbrande.dk": {
     "fetched": "2026-12-08T06:27:54Z",
@@ -604,7 +596,7 @@
     "body": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://mariagerfjordposten.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
   },
   "middelfart.dk": {
-    "fetched": "2026-11-08T17:01:59Z",
+    "fetched": "2026-12-09T02:35:48Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://middelfart.dk/sitemap.xml\n"
   },
   "midtfynsposten.dk": {
@@ -688,7 +680,7 @@
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://norddjurs.dk/sitemap.xml\n"
   },
   "nordjyske.dk": {
-    "fetched": "2026-12-07T15:15:21Z",
+    "fetched": "2026-12-09T02:35:48Z",
     "body": "# Search engines\r\nUser-agent: *\r\nAllow: /\r\nDisallow: /assets/\r\n\r\n# Common Crawl\r\nUser-agent: CCBot\r\nDisallow: /\r\n\r\n# OpenAI modeltræning\r\nUser-agent: GPTBot\r\nDisallow: /\r\n\r\n# Anthropic, ældre token\r\nUser-agent: anthropic-ai\r\nDisallow: /\r\n\r\n# Anthropic modeltræning\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\n\r\n# ByteDance\r\nUser-agent: Bytespider\r\nDisallow: /\r\n\r\n# Meta AI-crawler\r\nUser-agent: Meta-ExternalAgent\r\nDisallow: /\r\n\r\n# Apple: fravalg af modeltræning\r\nUser-agent: Applebot-Extended\r\nDisallow: /\r\n\r\n# Google-Extended\r\nUser-agent: Google-Extended\r\nDisallow: /\r\n\r\nSitemap: https://nordjyske.dk/sitemap.xml\r\nSitemap: https://nordjyske.dk/news-sitemap.xml\r\n"
   },
   "nordsoeposten.dk": {
@@ -696,7 +688,7 @@
     "body": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://nordsoeposten.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
   },
   "nordvaerk.dk": {
-    "fetched": "2026-12-07T15:15:21Z",
+    "fetched": "2026-12-09T02:35:48Z",
     "body": ""
   },
   "nordvestnyt.sn.dk": {
@@ -956,7 +948,7 @@
     "body": "User-agent: * \nDisallow: /app_browsers/\nDisallow: /app_code/\nDisallow: /app_data/\nDisallow: /app_plugins/\nDisallow: /bin/\nDisallow: /cdn-cgi/\nDisallow: /config/\nDisallow: /controllers/\nDisallow: /config/\nDisallow: /css/\nDisallow: /images/\nDisallow: /obj/\nDisallow: /properties/\nDisallow: /robots/\nDisallow: /scripts/\nDisallow: /umbraco/\nDisallow: /umbraco_client/\nDisallow: /views/\nDisallow: /pdfversion\nUser-agent: Sogou web spider\nCrawl-delay: 10\nDisallow: /\nsitemap:https://www.assens.dk/sitemap.xml\nUser-agent: *\n\n# Bloker filer\nDisallow: /*.pdf\nDisallow: /*.doc\nDisallow: /*.docx\nDisallow: /*.xls\nDisallow: /*.xlsx\nDisallow: /*.ppt\nDisallow: /*.pptx\nDisallow: /*.asp\nDisallow: /*_asp\nDisallow: /*.aspx\nDisallow: /*_aspx\n\n\n# Bloker parametre\nDisallow: /*utm_source=\nDisallow: /*utm_medium=\nDisallow: /*fbclid=\nDisallow: /*trk=\nDisallow: /*flush=\nDisallow: /*term=\nDisallow: /*infoId=\nDisallow: /*fileID=\nDisallow: /*center=\n\n# Bloker forkortede URL'er\nDisallow: /*.../*\n\n# Bloker soegning fra tidligere hjemmeside\nDisallow: /soeg?q=\n\n# Bloker sektioner fra tidligere hjemmeside\nDisallow: /vaer-aktiv/\nDisallow: /sub-url/\nDisallow: /media/\n\n# Bloker sektioner fra nuvaerende hjemmeside\nDisallow: /borger/trafik-og-veje/aktuelt-lige-nu/aktuelt-vejarbejde/\nDisallow: /borger/job-og-ledighed/job-paa-saerlige-vilkaar/ledige-fleksjob/\nDisallow: /demokrati-og-indflydelse/hoeringer-og-afgoerelser/\nDisallow: /om-os/udvikling-og-strategi/by-land-og-kultur/miljoe-og-teknik/vaadomraade-og-lavbundsprojekter/\n\n"
   },
   "www.assensforsyning.dk": {
-    "fetched": "2026-11-08T17:01:59Z",
+    "fetched": "2026-12-09T02:35:48Z",
     "body": "Sitemap: https://www.assensforsyning.dk/Sitemap.xml\r\nUser-agent: *\r\nDisallow: /Files/Papirkurv/\r\n\r\nDisallow: /*?cartcmd=*"
   },
   "www.au.dk": {
@@ -1007,6 +999,10 @@
     "fetched": "2026-12-08T13:27:26Z",
     "body": "# Standard rules\nUser-agent: *\nDisallow: /episerver/\nDisallow: /siteassets/*\n\n# AI crawlers — eksplicit adgang\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: CCBot\nAllow: /\n\nSitemap: https://www.danskerhverv.dk/sitemap.xml"
   },
+  "www.dinforsyning.dk": {
+    "fetched": "2026-12-09T02:35:48Z",
+    "body": "User-agent: *\nDisallow: /umbraco/\nSitemap: https://www.dinforsyning.dk/sitemap.xml"
+  },
   "www.ditkarup.dk": {
     "fetched": "2026-12-08T06:27:54Z",
     "body": "User-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\n# OpenAI (ChatGPT)\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: PiplBot\nDisallow: /\n\nUser-agent: SERankingBacklinksBot\nDisallow: / \n\nUser-agent: heritrix\nDisallow:\n\nSitemap: https://ditkarup.dk/sitemap\n"
@@ -1026,10 +1022,6 @@
   "www.dragoer.dk": {
     "fetched": "2026-12-08T13:27:26Z",
     "body": "    # robots.txt, www.dragoer.dk/\n\nUser-Agent: *\nAllow: /DependencyHandler.axd\nDisallow: /aspnet_client/\nDisallow: /bin/\nDisallow: /config/\nDisallow: /umbraco/\nDisallow: /umbraco_client/\nDisallow: /usercontrols/\nDisallow: /*.axd\nSitemap: https://www.dragoer.dk/sitemap.xml"
-  },
-  "www.dtu.dk": {
-    "fetched": "2026-11-09T00:52:42Z",
-    "body": "User-agent: *\r\nDisallow: /sitecore/\r\nDisallow: /sitecore modules/\r\nDisallow: /layouts/\r\nDisallow: /upload/\r\nDisallow: /english/sitecore/\r\nDisallow: /dtu/\r\nDisallow: /institutter/\r\nDisallow: /centre/\r\nDisallow: /sites/ \r\nDisallow: /subsites/\r\nDisallow: /andre_universitetsenheder/\r\nDisallow: /andre/\r\nDisallow: /webservice/\r\nDisallow: /functions/\r\nDisallow: /resultat\r\nDisallow: /english/resultat\r\nSitemap: https://www.dtu.dk/sitemap.xml\r\nCrawl-delay: 10\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /sitecore/\r\nDisallow: /sitecore modules/\r\nDisallow: /layouts/\r\nDisallow: /upload/\r\nDisallow: /english/sitecore/\r\nDisallow: /dtu/\r\nDisallow: /institutter/\r\nDisallow: /centre/\r\nDisallow: /sites/ \r\nDisallow: /subsites/\r\nDisallow: /andre_universitetsenheder/\r\nDisallow: /andre/\r\nDisallow: /webservice/\r\nDisallow: /functions/\r\nDisallow: /resultat\r\nDisallow: /english/resultat\r\nSitemap: https://www.dtu.dk/sitemap.xml\r\nCrawl-delay: 1000\r\n\r\nUser-agent: GPTBot\r\nDisallow: /sitecore/\r\nDisallow: /sitecore modules/\r\nDisallow: /layouts/\r\nDisallow: /upload/\r\nDisallow: /english/sitecore/\r\nDisallow: /dtu/\r\nDisallow: /institutter/\r\nDisallow: /centre/\r\nDisallow: /sites/ \r\nDisallow: /subsites/\r\nDisallow: /andre_universitetsenheder/\r\nDisallow: /andre/\r\nDisallow: /webservice/\r\nDisallow: /functions/\r\nDisallow: /resultat\r\nDisallow: /english/resultat\r\nSitemap: https://www.dtu.dk/sitemap.xml\r\nCrawl-delay: 1000\r\n\r\nUser-agent: GoogleOther\r\nDisallow: /sitecore/\r\nDisallow: /sitecore modules/\r\nDisallow: /layouts/\r\nDisallow: /upload/\r\nDisallow: /english/sitecore/\r\nDisallow: /dtu/\r\nDisallow: /institutter/\r\nDisallow: /centre/\r\nDisallow: /sites/ \r\nDisallow: /subsites/\r\nDisallow: /andre_universitetsenheder/\r\nDisallow: /andre/\r\nDisallow: /webservice/\r\nDisallow: /functions/\r\nDisallow: /resultat\r\nDisallow: /english/resultat\r\nSitemap: https://www.dtu.dk/sitemap.xml\r\nCrawl-delay: 1000\r\n"
   },
   "www.eea.europa.eu": {
     "fetched": "2026-12-08T13:27:26Z",
@@ -1340,8 +1332,8 @@
     "body": "User-agent: *\n"
   },
   "www.nyborg.dk": {
-    "fetched": "2026-12-07T15:15:21Z",
-    "body": ""
+    "fetched": "2026-12-09T02:35:48Z",
+    "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.nyborg.dk/sitemap.xml"
   },
   "www.odder.dk": {
     "fetched": "2026-12-08T16:40:53Z",
@@ -1424,7 +1416,7 @@
     "body": "User-agent: * \nDisallow: /app_browsers/\nDisallow: /app_code/\nDisallow: /app_data/\nDisallow: /app_plugins/\nDisallow: /bin/\nDisallow: /cdn-cgi/\nDisallow: /config/\nDisallow: /controllers/\nDisallow: /config/\nDisallow: /css/\nDisallow: /images/\nDisallow: /obj/\nDisallow: /properties/\nDisallow: /robots/\nDisallow: /scripts/\nDisallow: /umbraco/\nDisallow: /umbraco_client/\nDisallow: /views/\nDisallow: /pdfversion\nUser-agent: Sogou web spider\nCrawl-delay: 10\nDisallow: /\nsitemap:https://www.silkeborg.dk/sitemap.xml\n"
   },
   "www.silkeborgforsyning.dk": {
-    "fetched": "2026-11-08T17:01:59Z",
+    "fetched": "2026-12-09T02:35:48Z",
     "body": "User-agent: *\r\nDisallow: /Files/Papirkurv/\r\n\r\nDisallow: /*?cartcmd=*"
   },
   "www.skanderborg.dk": {
