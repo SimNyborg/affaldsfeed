@@ -6,10 +6,10 @@
     "error": null
   },
   "aabenraa-kommune": {
-    "file": "aabenraa-kommune.jpg",
-    "src": "https://aabenraa.dk/media/ihllrwpl/logojpg.jpg?width=57&height=57&format=noformat&v=1da79107bc0ee10",
-    "checked": "2026-11-08T08:29:05Z",
-    "error": null
+    "file": null,
+    "src": null,
+    "checked": "2026-12-09T13:27:55Z",
+    "error": "blokeret af robots.txt"
   },
   "aalborg-kommune": {
     "file": "aalborg-kommune.png",
@@ -26,19 +26,19 @@
   "aau": {
     "file": "aau.png",
     "src": "https://www.aau.dk/apple-touch-icon.png",
-    "checked": "2026-11-08T08:29:05Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "aeroe-forsyning": {
     "file": "aeroe-forsyning.jpg",
     "src": "https://aeroeforsyning.dk/images/touch-device-1.jpg",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "aeroe-kommune": {
     "file": "aeroe-kommune.webp",
     "src": "https://cdn.moliri.dk/image/moliri-public/aeroekommune/thumbnail?filename=KOMMUNEV%c3%85BEN_RGB_favicon.png&folderPath=Billeder+-+%c3%86r%c3%b8+Kommune%2f%c3%86r%c3%b8+Kommune+info+A-%c3%85%2flogo&width=80",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "affaldplus": {
@@ -116,7 +116,7 @@
   "assens-kommune": {
     "file": "assens-kommune.webp",
     "src": "https://cdn.moliri.dk/image/moliri-public/assenskommune/thumbnail?filename=Assens_Kommune_favicon.png&folderPath=Assens_dk%2fStabene%2fOrganisation+og+Strategi%2fGrafik&width=80",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "au": {
@@ -146,13 +146,13 @@
   "avisen2770-dk": {
     "file": "avisen2770-dk.png",
     "src": "https://avisen2770.dk/wp-content/uploads/2025/03/cropped-logo-2-e1740940263597-32x32.png",
-    "checked": "2026-11-07T07:07:55Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "avisendanmark-dk": {
     "file": "avisendanmark-dk.png",
-    "src": "https://avisendanmark.dk/assets/1793874506/kodus/jfm-brands/brands/danmark/favicons/apple-icon-57x57.png",
-    "checked": "2026-11-07T08:26:57Z",
+    "src": "https://avisendanmark.dk/assets/1796735861/kodus/jfm-brands/brands/danmark/favicons/apple-icon-57x57.png",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "berlingske": {
@@ -164,7 +164,7 @@
   "billund-kommune": {
     "file": "billund-kommune.ico",
     "src": "https://www.billund.dk/dist/assets/favicon.ico",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "billundonline": {
@@ -180,10 +180,10 @@
     "error": null
   },
   "blokhus-dk": {
-    "file": "blokhus-dk.webp",
-    "src": "https://blokhus.dk/wp-content/uploads/2022/11/cropped-Blokhus-Medier_logo-01-e1653469425962.png-1-32x32.webp",
-    "checked": "2026-11-07T08:26:57Z",
-    "error": null
+    "file": null,
+    "src": null,
+    "checked": "2026-12-09T13:27:55Z",
+    "error": "HTTP 415"
   },
   "bornholm-kommune": {
     "file": "bornholm-kommune.webp",
@@ -223,14 +223,14 @@
   },
   "brandebladet": {
     "file": "brandebladet.png",
-    "src": "https://www.brandebladet.dk/sites/default/files/favicons/favicon-96x96.png?tnyr2s",
-    "checked": "2026-11-08T02:28:00Z",
+    "src": "https://www.brandebladet.dk/sites/default/files/favicons/favicon-96x96.png?tp3new",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "broendby-kommune": {
     "file": "broendby-kommune.png",
     "src": "https://www.brondby.dk/media/konjk1wr/android-chrome-192x192.png?width=57&height=57&format=noformat&v=1db789a46f3a170",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "broenderslev-kommune": {
@@ -980,7 +980,7 @@
   "ikast-brande-kommune": {
     "file": "ikast-brande-kommune.png",
     "src": "https://ikast-brande.dk/media/xamdge4j/favi-ikast-brande.png?width=57&height=57&format=noformat&v=1db97e9d4600bc0",
-    "checked": "2026-11-09T06:28:43Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "information-dk": {
@@ -1004,7 +1004,7 @@
   "jammerbugt-kommune": {
     "file": "jammerbugt-kommune.png",
     "src": "https://www.jammerbugt.dk/favicon.ico",
-    "checked": "2026-11-09T06:28:43Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "jammerbugtposten": {
@@ -1388,7 +1388,7 @@
   "noah": {
     "file": "noah.ico",
     "src": "https://noah.dk/themes/noah/favicons/favicon.ico",
-    "checked": "2026-11-09T06:28:43Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "nomi4s": {
@@ -1472,7 +1472,7 @@
   "odense-renovation": {
     "file": "odense-renovation.png",
     "src": "https://www.odenserenovation.dk/favicon-32x32.png",
-    "checked": "2026-11-09T07:56:57Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "odsherred-kommune": {
@@ -1598,7 +1598,7 @@
   "samsoe-kommune": {
     "file": "samsoe-kommune.webp",
     "src": "https://cdn.moliri.dk/image/moliri-public/samsoekommune/thumbnail?filename=favicon.png&folderPath=undefined&width=80",
-    "checked": "2026-11-09T08:30:23Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "samsoposten": {
@@ -1610,7 +1610,7 @@
   "sdu": {
     "file": "sdu.png",
     "src": "https://www.sdu.dk/resources/images/sdu/icon57.png",
-    "checked": "2026-11-09T08:30:23Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "silkeborg-forsyning": {
@@ -1640,7 +1640,7 @@
   "skanderborg-kommune": {
     "file": "skanderborg-kommune.png",
     "src": "https://www.skanderborg.dk/Admin/Public/GetImage.ashx?Image=/Files/Templates/Designs/bleau-solutionset/assets/images/faviconTop.ico&Width=16&Height=16&Crop=5&format=png",
-    "checked": "2026-11-09T08:30:23Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "skattebetalerne": {
@@ -1658,7 +1658,7 @@
   "skivefolkeblad": {
     "file": "skivefolkeblad.png",
     "src": "https://skivefolkeblad.dk/images/favicons/apple-icon-57x57.png",
-    "checked": "2026-11-09T08:30:23Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "skjerntarm-ugeblad-dk": {
@@ -1862,7 +1862,7 @@
   "vand-og-affald": {
     "file": "vand-og-affald.png",
     "src": "https://www.vandogaffald.dk/favicon-32x32.png?v=LNMfCangPRhZ7Yi-KlLuirw2p6WVIGq9_okqVnpaDTs",
-    "checked": "2026-11-09T08:30:23Z",
+    "checked": "2026-12-09T13:27:55Z",
     "error": null
   },
   "varde-kommune": {
