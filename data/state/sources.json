@@ -2376,8 +2376,8 @@
     "backfill_runs": 0
   },
   "miljoestyrelsen": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 8,
@@ -2388,8 +2388,8 @@
     "backfill_runs": 0
   },
   "naestved-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2460,8 +2460,8 @@
     "backfill_runs": 0
   },
   "nomi4s": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 2,
@@ -2472,8 +2472,8 @@
     "backfill_runs": 0
   },
   "norddjurs-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2484,8 +2484,8 @@
     "backfill_runs": 0
   },
   "nordfyns-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2520,8 +2520,8 @@
     "backfill_runs": 0
   },
   "nordjyske": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 6,
@@ -2544,8 +2544,8 @@
     "backfill_runs": 0
   },
   "nordvaerk": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 9,
@@ -2556,8 +2556,8 @@
     "backfill_runs": 0
   },
   "norfors": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 3,
@@ -2581,19 +2581,19 @@
   },
   "nyborg-kommune": {
     "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-10T06:51:09Z",
+    "fails": 1,
+    "last_error": "https://www.nyborg.dk/sitemap.xml: HTTP 403",
     "items_30d": 0,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "odder-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -2604,8 +2604,8 @@
     "backfill_runs": 0
   },
   "odense-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2616,8 +2616,8 @@
     "backfill_runs": 0
   },
   "odense-renovation": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 6,
@@ -2628,8 +2628,8 @@
     "backfill_runs": 0
   },
   "odsherred-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -2700,8 +2700,8 @@
     "backfill_runs": 0
   },
   "provas": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2712,8 +2712,8 @@
     "backfill_runs": 0
   },
   "randers-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2736,8 +2736,8 @@
     "backfill_runs": 0
   },
   "regeringen": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2748,8 +2748,8 @@
     "backfill_runs": 0
   },
   "ren-forsyning-mariagerfjord": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 5,
@@ -2772,8 +2772,8 @@
     "backfill_runs": 0
   },
   "revas": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2796,8 +2796,8 @@
     "backfill_runs": 0
   },
   "rigsrevisionen": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2808,8 +2808,8 @@
     "backfill_runs": 0
   },
   "ringkoebing-skjern-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2820,8 +2820,8 @@
     "backfill_runs": 0
   },
   "roedovre-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2832,8 +2832,8 @@
     "backfill_runs": 0
   },
   "roskilde-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2844,8 +2844,8 @@
     "backfill_runs": 0
   },
   "ruc": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2856,8 +2856,8 @@
     "backfill_runs": 0
   },
   "rudersdal-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -2868,8 +2868,8 @@
     "backfill_runs": 0
   },
   "samsoe-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 2,
@@ -2892,8 +2892,8 @@
     "backfill_runs": 0
   },
   "sdu": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -2916,8 +2916,8 @@
     "backfill_runs": 0
   },
   "silkeborg-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2928,8 +2928,8 @@
     "backfill_runs": 0
   },
   "sjaellandske-medier": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 19,
@@ -2940,8 +2940,8 @@
     "backfill_runs": 0
   },
   "skanderborg-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2952,8 +2952,8 @@
     "backfill_runs": 0
   },
   "skattebetalerne": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2988,8 +2988,8 @@
     "backfill_runs": 0
   },
   "solroed-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -3024,8 +3024,8 @@
     "backfill_runs": 0
   },
   "soroe-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -3036,8 +3036,8 @@
     "backfill_runs": 0
   },
   "stevns-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -3048,8 +3048,8 @@
     "backfill_runs": 0
   },
   "stiften": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -3060,8 +3060,8 @@
     "backfill_runs": 0
   },
   "struer-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -3072,8 +3072,8 @@
     "backfill_runs": 0
   },
   "svendborg-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -3084,8 +3084,8 @@
     "backfill_runs": 0
   },
   "syddjurs-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -3096,8 +3096,8 @@
     "backfill_runs": 0
   },
   "taarnby-kommune": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -3120,8 +3120,8 @@
     "backfill_runs": 0
   },
   "teknik-og-miljoe": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -3144,8 +3144,8 @@
     "backfill_runs": 0
   },
   "teknologisk-institut": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -3168,8 +3168,8 @@
     "backfill_runs": 0
   },
   "thy-forsyning": {
-    "last_ok": "2026-12-09",
-    "last_attempt": "2026-12-09T16:37:22Z",
+    "last_ok": "2026-12-10",
+    "last_attempt": "2026-12-10T06:51:09Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,

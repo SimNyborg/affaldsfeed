@@ -173,8 +173,7 @@
   },
   "https://nordjyske.dk/sitemap.xml": {
     "sitemaps": [
-      "https://nordjyske.dk/sitemaps/2026/2026-12-07/2026-12-13.xml",
-      "https://nordjyske.dk/sitemaps/2026/2026-11-30/2026-12-06.xml"
+      "https://nordjyske.dk/sitemaps/2026/2026-12-07/2026-12-13.xml"
     ]
   },
   "https://nordsoeposten.dk/feed/": {
@@ -228,8 +227,8 @@
     "last_modified": "Wed, 09 Dec 2026 13:15:24 GMT"
   },
   "https://ruc.dk/sitemap.xml": {
-    "etag": "W/\"cd112986e1c7fc31b061cdf644729bce\"",
-    "last_modified": "Wed, 09 Dec 2026 14:30:20 GMT"
+    "etag": "W/\"eb964d91c0a46e054540fbe6cea62a5a\"",
+    "last_modified": "Wed, 09 Dec 2026 19:30:22 GMT"
   },
   "https://sonfor.dk/feed/": {
     "etag": "\"7f29225460ad0361d5603dec474a12a5\"",
@@ -338,8 +337,8 @@
     "last_modified": "Wed, 09 Dec 2026 14:31:45 GMT"
   },
   "https://www.rudersdal.dk/sitemap.xml": {
-    "etag": "W/\"75d874e6fe640ce9334e2406900a4f01\"",
-    "last_modified": "Tue, 08 Dec 2026 21:40:23 GMT"
+    "etag": "W/\"de32e5abfa1931271071d8c43168e9ea\"",
+    "last_modified": "Wed, 09 Dec 2026 21:41:11 GMT"
   },
   "https://www.samsoposten.dk/da/pages/45-forside": {
     "etag": "W/\"c78fc77ac6fab91d6f1db6b29d7bb245\""

@@ -236,13 +236,13 @@
   "broenderslev-kommune": {
     "file": "broenderslev-kommune.webp",
     "src": "https://cdn.moliri.dk/image/moliri-public/bronderslevkommune/thumbnail?filename=favicon_white.png&folderPath=Logoer&width=80",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "bryggebladet-dk": {
     "file": "bryggebladet-dk.ico",
     "src": "https://www.bryggebladet.dk/favicon.ico",
-    "checked": "2026-11-08T02:28:00Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "bt-dk": {
@@ -254,13 +254,13 @@
   "building-supply-dk": {
     "file": "building-supply-dk.ico",
     "src": "https://f.nordiskemedier.dk/favicon/building.ico",
-    "checked": "2026-11-07T08:26:57Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "byensnyt": {
-    "file": "byensnyt.webp",
-    "src": "https://byensnyt.dk/wp-content/uploads/2026/02/ByensNyt-logo-500x500-1-50x50.png?x50433",
-    "checked": "2026-11-08T02:28:00Z",
+    "file": "byensnyt.png",
+    "src": "https://byensnyt.dk/wp-content/uploads/2026/02/ByensNyt-logo-500x500-1-50x50.png?x29088",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "byggeri-arkitektur-dk": {
@@ -278,13 +278,13 @@
   "cbs": {
     "file": "cbs.png",
     "src": "https://www.cbs.dk/themes/custom/campus/assets/shortcut-icons/favicon-32x32.png?v=2",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "cepos": {
     "file": "cepos.png",
     "src": "https://cepos.dk/favicon/favicon-32x32.png",
-    "checked": "2026-11-07T08:26:57Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "cirkulaer": {
@@ -302,7 +302,7 @@
   "concito": {
     "file": "concito.ico",
     "src": "https://concito.dk/files/CONCITO_logo_fingeraftryk.ico",
-    "checked": "2026-11-07T08:26:57Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "dagbladet-holstebro-struer": {
@@ -326,7 +326,7 @@
   "dansk-erhverv": {
     "file": "dansk-erhverv.webp",
     "src": "https://www.danskerhverv.dk/favicon-32x32.png",
-    "checked": "2026-11-07T08:26:57Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "dansk-fjernvarme": {
@@ -356,7 +356,7 @@
   "danske-regioner": {
     "file": "danske-regioner.png",
     "src": "https://www.regioner.dk/media/qjep5ump/favicon-57x57.png",
-    "checked": "2026-11-07T08:26:57Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "danwatch": {
@@ -422,19 +422,19 @@
   "ditry": {
     "file": "ditry.png",
     "src": "https://ditry.dk/images/favicons/apple-icon-57x57.png",
-    "checked": "2026-11-08T02:28:00Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "ditsalling": {
     "file": "ditsalling.png",
     "src": "https://ditsalling.dk/images/favicons/apple-icon-57x57.png",
-    "checked": "2026-11-08T06:27:52Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "ditvinderup": {
     "file": "ditvinderup.png",
     "src": "https://ditvinderup.dk/images/favicons/apple-icon-57x57.png",
-    "checked": "2026-11-08T06:27:52Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "dn": {
@@ -452,7 +452,7 @@
   "dtu": {
     "file": "dtu.ico",
     "src": "https://www.dtu.dk/favicon.ico",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "dtu-kemiteknik": {
@@ -482,7 +482,7 @@
   "ekstrabladet-dk": {
     "file": "ekstrabladet-dk.png",
     "src": "https://ekstrabladet.dk/favicon.png",
-    "checked": "2026-11-07T08:26:57Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "emballagefokus": {
@@ -492,10 +492,10 @@
     "error": null
   },
   "energiwatch": {
-    "file": "energiwatch.png",
-    "src": "https://energiwatch.dk/favicons/energiwatch.dk/favicon-32x32.png",
-    "checked": "2026-11-07T08:26:57Z",
-    "error": null
+    "file": null,
+    "src": null,
+    "checked": "2026-12-10T06:51:09Z",
+    "error": "HTTP 404"
   },
   "energnist": {
     "file": "energnist.webp",
@@ -524,7 +524,7 @@
   "faaborg-midtfyn-kommune": {
     "file": "faaborg-midtfyn-kommune.png",
     "src": "https://www.fmk.dk/favicon.ico",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "faellesavisen": {
@@ -536,7 +536,7 @@
   "fagbladet3f-dk": {
     "file": "fagbladet3f-dk.webp",
     "src": "https://fagbladet3f.dk/wp-content/uploads/2024/05/cropped-favicon-32x32.png",
-    "checked": "2026-11-07T08:26:57Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "fanoe-kommune": {
@@ -566,7 +566,7 @@
   "favrskov-kommune": {
     "file": "favrskov-kommune.png",
     "src": "https://favrskov.dk/sites/favrskov.dk/themes/custom/favrskov/favicon.ico",
-    "checked": "2026-11-09T00:52:42Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "faxe-forsyning": {
@@ -1892,7 +1892,7 @@
   "vesthimmerlands-forsyning": {
     "file": "vesthimmerlands-forsyning.png",
     "src": "https://vesthimmerlandsforsyning.dk/Admin/Public/GetImage.ashx?Image=/Files/Images/Graphics/Fav/logo.png&Format=png&Width=57&Height=57&Crop=6&DoNotUpscale=1",
-    "checked": "2026-11-09T18:45:54Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "vesthimmerlands-kommune": {
@@ -1928,7 +1928,7 @@
   "videnskab": {
     "file": "videnskab.webp",
     "src": "https://videnskab.dk/wp-content/uploads/2026/10/videnskabdk-125x125.png.webp",
-    "checked": "2026-11-09T18:45:54Z",
+    "checked": "2026-12-10T06:51:09Z",
     "error": null
   },
   "vodskovavis": {
