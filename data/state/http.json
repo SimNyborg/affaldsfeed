@@ -10,8 +10,8 @@
     "last_modified": "Tue, 01 Dec 2026 07:20:30 GMT"
   },
   "https://altomfuresoe.dk/feed/": {
-    "etag": "\"424873a4f708df531d05858c685357eb\"",
-    "last_modified": "Fri, 11 Dec 2026 06:25:34 GMT"
+    "etag": "\"a3417d5507f5ef7091dbe326fe15600e\"",
+    "last_modified": "Fri, 11 Dec 2026 07:08:56 GMT"
   },
   "https://argo.dk/feed/": {
     "etag": "\"b5d5143121cb3d7348cebf2b828ef64d\"",
@@ -21,11 +21,11 @@
     "last_modified": "Tue, 08 Dec 2026 09:29:05 GMT"
   },
   "https://billundonline.dk/feed/": {
-    "etag": "\"4b6214d5fb9a3b2be8b2827195edded8\"",
-    "last_modified": "Fri, 11 Dec 2026 05:52:05 GMT"
+    "etag": "\"32696e0b183bf68b3b2453885674b1f5\"",
+    "last_modified": "Fri, 11 Dec 2026 08:10:30 GMT"
   },
   "https://bornholmnyt.dk/feed/": {
-    "last_modified": "Thu, 10 Dec 2026 18:45:43 GMT"
+    "last_modified": "Fri, 11 Dec 2026 05:45:55 GMT"
   },
   "https://brammingposten.dk/feed/": {
     "etag": "\"90c4174afbbeeb0977ab596018f94c36\"",
@@ -47,12 +47,11 @@
     ]
   },
   "https://dagensbyggeri.dk/feed/?s=affald": {
-    "etag": "\"4d21d09c32e674e429448afbb665510d-gzip\"",
-    "last_modified": "Fri, 11 Dec 2026 06:28:36 GMT"
+    "etag": "\"35bdeb176de4eb94de7acdc2d1528f58-gzip\"",
+    "last_modified": "Fri, 11 Dec 2026 08:18:55 GMT"
   },
   "https://danskretursystem.dk/feed/": {
-    "etag": "\"a17f9c6c4a4b1ca860edd5ce8cbf0207-gzip\"",
-    "last_modified": "Thu, 10 Dec 2026 16:34:06 GMT"
+    "etag": "\"f535a6c472c919a3f1e5fe0c63ef9af1-gzip\""
   },
   "https://danwatch.dk/feed/": {
     "etag": "W/\"2e3e03d04dda4a740c98375614d5db07\"",
@@ -79,7 +78,8 @@
     "last_modified": "Fri, 31 Jul 2026 11:08:20 GMT"
   },
   "https://faellesavisen.dk/feed/": {
-    "etag": "\"c99e2e3d87a53421e6524cfa88f024d5-gzip\""
+    "etag": "\"c99e2e3d87a53421e6524cfa88f024d5-gzip\"",
+    "last_modified": "Thu, 10 Dec 2026 18:18:22 GMT"
   },
   "https://farsoeavis.dk/feed/": {
     "etag": "\"23869995463392184e6d4a7448244b68\"",
@@ -111,11 +111,11 @@
     "last_modified": "Fri, 11 Dec 2026 01:07:19 GMT"
   },
   "https://ing.dk/rss": {
-    "etag": "\"1796971024-gzip\"",
-    "last_modified": "Fri, 11 Dec 2026 06:37:04 GMT"
+    "etag": "\"1796977685-gzip\"",
+    "last_modified": "Fri, 11 Dec 2026 08:28:05 GMT"
   },
   "https://jammerbugtposten.dk/feed/": {
-    "etag": "\"rss-chimp-016307fed1544255710b022fe18842e8a648cf7e64d6b09b7fd37f9f5939c927-gzip\""
+    "etag": "\"rss-chimp-cf3a8c56074f6221df31d647c524f12a57dba316c0f1bd2cccfab452159a85eb-gzip\""
   },
   "https://klimaraadet.dk/da/rss.xml": {
     "etag": "\"1796887535-gzip\"",
@@ -132,31 +132,31 @@
     ]
   },
   "https://mariagerfjordposten.dk/feed/": {
-    "etag": "\"rss-chimp-0e0213a21c50d8fbd100f5b11f84db84b60407d595c97d482ce964ba1aaa6765-gzip\""
+    "etag": "\"rss-chimp-c2fe0ea24e04363d2eea17483f0f8a34e6ef20b0440dfe6bf3b279daa840cd67-gzip\""
   },
   "https://midtvendsysselavis.dk/feed/": {
     "etag": "\"d020d7abca5fa317bfe11b416ed8b4ec\"",
     "last_modified": "Wed, 09 Dec 2026 11:42:54 GMT"
   },
   "https://migogaalborg.dk/feed/": {
-    "etag": "\"73d87d61c39835ac04aec877c24ebda5\"",
-    "last_modified": "Thu, 10 Dec 2026 20:00:30 GMT"
+    "etag": "\"59915cd11b01a1389536c341ac6699bf\"",
+    "last_modified": "Fri, 11 Dec 2026 07:59:11 GMT"
   },
   "https://migogaarhus.dk/feed/": {
-    "etag": "\"a33ff92d6720f25a72478e63d36b0625\"",
-    "last_modified": "Thu, 10 Dec 2026 20:37:05 GMT"
+    "etag": "\"377bf6bc4cbc91f8d29e8901271dfc78\"",
+    "last_modified": "Fri, 11 Dec 2026 08:29:12 GMT"
   },
   "https://migogesbjerg.dk/feed/": {
-    "etag": "\"329d5fbb7bc7fc36238b82a1791afabd\"",
-    "last_modified": "Thu, 10 Dec 2026 23:11:57 GMT"
+    "etag": "\"8d0be86b9afe216e1e543d7d92015330\"",
+    "last_modified": "Fri, 11 Dec 2026 08:06:40 GMT"
   },
   "https://migogkbh.dk/feed/": {
-    "etag": "\"11841ddd9035785d6fd29315f82af336\"",
-    "last_modified": "Fri, 11 Dec 2026 05:27:09 GMT"
+    "etag": "\"a41e65b967db2f2a47021a5730778aba\"",
+    "last_modified": "Fri, 11 Dec 2026 08:24:52 GMT"
   },
   "https://migogodense.dk/feed/": {
-    "etag": "\"6c5f0a7ae49db3fc2199a66c4a03de42\"",
-    "last_modified": "Thu, 10 Dec 2026 18:00:41 GMT"
+    "etag": "\"2cc27f1cfabe5c660b21a350ac7f6943\"",
+    "last_modified": "Fri, 11 Dec 2026 08:15:58 GMT"
   },
   "https://migogvejen.dk/": {
     "last_modified": "Fri, 11 Dec 2026 06:38:47 GMT"
@@ -166,7 +166,7 @@
     "last_modified": "Thu, 10 Dec 2026 21:11:09 GMT"
   },
   "https://nibeavis.dk/?format=feed&type=rss": {
-    "last_modified": "Fri, 11 Dec 2026 06:39:00 GMT"
+    "last_modified": "Fri, 11 Dec 2026 08:29:39 GMT"
   },
   "https://noah.dk/rss.xml": {
     "etag": "\"1796968138\"",
@@ -178,8 +178,8 @@
     ]
   },
   "https://nordsoeposten.dk/feed/": {
-    "etag": "\"a28958bb6f06093a62f71a298a66e3d2-gzip\"",
-    "last_modified": "Fri, 11 Dec 2026 06:28:13 GMT"
+    "etag": "\"f4f3be4250ce9747d3cfb2760495dcd9-gzip\"",
+    "last_modified": "Fri, 11 Dec 2026 07:39:24 GMT"
   },
   "https://pingvinnyt.dk/feed/": {
     "etag": "\"1048-66243d78c3e66\"",
@@ -220,8 +220,8 @@
     "last_modified": "Fri, 11 Dec 2026 00:10:44 GMT"
   },
   "https://renosyd.dk/feed": {
-    "etag": "\"b3afa20f2682dae0652da99c84f2375b\"",
-    "last_modified": "Thu, 10 Dec 2026 11:31:22 GMT"
+    "etag": "\"7aba1781fb4a45016e9fe894a3b8f518\"",
+    "last_modified": "Fri, 11 Dec 2026 07:13:27 GMT"
   },
   "https://rgo.dk/feed/": {
     "etag": "\"2035e4166c16eae877380157e2f4ca4c-gzip\"",
@@ -232,48 +232,48 @@
     "last_modified": "Thu, 10 Dec 2026 10:45:19 GMT"
   },
   "https://sonfor.dk/feed/": {
-    "etag": "\"7f29225460ad0361d5603dec474a12a5\"",
-    "last_modified": "Wed, 09 Dec 2026 12:42:56 GMT"
+    "etag": "\"077d6a9ea83869124caa95a23fdddf6d\"",
+    "last_modified": "Fri, 11 Dec 2026 08:14:18 GMT"
   },
   "https://taenk.dk/rss.xml": {
-    "etag": "W/\"1796970705\"",
-    "last_modified": "Fri, 11 Dec 2026 06:31:45 GMT"
+    "etag": "W/\"1796977809\"",
+    "last_modified": "Fri, 11 Dec 2026 08:30:09 GMT"
   },
   "https://tjekfredensborg.dk/feed/": {
-    "etag": "\"da49db6e1fef187de68eab29c8e1f278-gzip\"",
-    "last_modified": "Thu, 10 Dec 2026 23:04:00 GMT"
+    "etag": "\"2b8587982c531ef2c1b6ab6e127265a1-gzip\"",
+    "last_modified": "Fri, 11 Dec 2026 06:54:10 GMT"
   },
   "https://vardekommune.dk/feed/": {
-    "last_modified": "Thu, 10 Dec 2026 15:25:30 GMT"
+    "last_modified": "Fri, 11 Dec 2026 06:50:37 GMT"
   },
   "https://vesthimmerlandsavis.dk/feed/": {
-    "etag": "\"82f7a12f398a48a5abc21c17612fd6d4\"",
-    "last_modified": "Thu, 10 Dec 2026 19:07:39 GMT"
+    "etag": "\"1a76654125ce6e705d5034f33cd27c2d\"",
+    "last_modified": "Fri, 11 Dec 2026 08:01:31 GMT"
   },
   "https://www.altinget.dk/forsyning/rss": {
-    "last_modified": "Fri, 11 Dec 2026 05:47:37 GMT"
+    "last_modified": "Fri, 11 Dec 2026 07:50:32 GMT"
   },
   "https://www.altinget.dk/klima/rss": {
-    "last_modified": "Fri, 11 Dec 2026 05:48:13 GMT"
+    "last_modified": "Fri, 11 Dec 2026 07:48:18 GMT"
   },
   "https://www.altinget.dk/kommunal/rss": {
-    "last_modified": "Fri, 11 Dec 2026 05:48:13 GMT"
+    "last_modified": "Fri, 11 Dec 2026 07:48:18 GMT"
   },
   "https://www.altinget.dk/miljoe/rss": {
-    "last_modified": "Fri, 11 Dec 2026 05:50:37 GMT"
+    "last_modified": "Fri, 11 Dec 2026 07:51:02 GMT"
   },
   "https://www.avisen.dk/rss.aspx": {
-    "last_modified": "Tue, 11 Dec 2018 06:32:08 GMT"
+    "last_modified": "Tue, 11 Dec 2018 08:27:25 GMT"
   },
   "https://www.berlingske.dk/content/rss": {
-    "etag": "\"n9p4h146ya80p\""
+    "etag": "\"mg6rcx0znw7t9\""
   },
   "https://www.biogas.dk/feed/": {
     "etag": "\"dd3c40a25e84356bb5e8a24d6239f1ee\"",
     "last_modified": "Thu, 10 Dec 2026 10:20:45 GMT"
   },
   "https://www.brandebladet.dk/rss.xml": {
-    "last_modified": "Fri, 11 Dec 2026 06:23:35 GMT"
+    "last_modified": "Fri, 11 Dec 2026 06:49:10 GMT"
   },
   "https://www.cbs.dk/sitemap.xml": {
     "etag": "\"8ca106138e195e7af856d72c511590e0\"",
@@ -308,16 +308,16 @@
     ]
   },
   "https://www.greenpeace.org/denmark/feed/": {
-    "etag": "W/\"662c69f11b2c884b20baaaf14720dcaf\"",
-    "last_modified": "Thu, 10 Dec 2026 10:03:06 GMT"
+    "etag": "W/\"4394c66033a46b4abf061fbc1b7cbe0a\"",
+    "last_modified": "Fri, 11 Dec 2026 07:34:54 GMT"
   },
   "https://www.hofor.dk/feed/": {
     "etag": "\"e55e48b0d65b16a3238f9215566e2f89\"",
     "last_modified": "Thu, 10 Dec 2026 12:30:53 GMT"
   },
   "https://www.hornsherredlokalavis.dk/feed/": {
-    "etag": "\"1da1-662439a634924\"",
-    "last_modified": "Thu, 10 Dec 2026 08:45:52 GMT"
+    "etag": "\"1da2-662576570bccc\"",
+    "last_modified": "Fri, 11 Dec 2026 08:22:43 GMT"
   },
   "https://www.kk.dk/sitemap.xml?page=1": {
     "etag": "\"1796970600\"",
@@ -335,8 +335,8 @@
     "last_modified": "Wed, 02 Dec 2026 09:09:03 GMT"
   },
   "https://www.norden.org/da/rss.xml": {
-    "etag": "W/\"1796971142\"",
-    "last_modified": "Fri, 11 Dec 2026 06:39:02 GMT"
+    "etag": "W/\"1796977785\"",
+    "last_modified": "Fri, 11 Dec 2026 08:29:45 GMT"
   },
   "https://www.nordhavn-avis.dk/feed/": {
     "etag": "\"c88a7aebeeae164df385838f302d268f\"",
@@ -346,8 +346,8 @@
     "last_modified": "Thu, 10 Dec 2026 10:49:17 GMT"
   },
   "https://www.refa.dk/feed/": {
-    "etag": "\"8115300e387490b86283972f3246f36e\"",
-    "last_modified": "Thu, 10 Dec 2026 12:59:04 GMT"
+    "etag": "\"68f459f01ea7422f882048f006469e1c\"",
+    "last_modified": "Fri, 11 Dec 2026 07:27:26 GMT"
   },
   "https://www.rudersdal.dk/sitemap.xml": {
     "etag": "W/\"ea309716ae7665467736a9f54afb04fb\"",
