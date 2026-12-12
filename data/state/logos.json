@@ -1418,7 +1418,7 @@
   "nordisk-ministerraad": {
     "file": null,
     "src": null,
-    "checked": "2026-12-04T16:58:36Z",
+    "checked": "2026-12-12T08:26:56Z",
     "error": "HTTP 404"
   },
   "nordjyske": {
@@ -1532,8 +1532,8 @@
   "regeringen": {
     "file": "regeringen.png",
     "src": "https://regeringen.dk/media/kwkldl3h/favicon-32x32.png?rmode=pad&width=32&height=32&format=png&bgcolor=transparent&v=1db9e3463f9e0d0",
-    "checked": "2026-11-09T07:56:57Z",
-    "error": null
+    "checked": "2026-12-12T08:26:56Z",
+    "error": "timeout"
   },
   "ren-forsyning-mariagerfjord": {
     "file": null,
@@ -1562,7 +1562,7 @@
   "rigsrevisionen": {
     "file": "rigsrevisionen.webp",
     "src": "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/F/5/favicon.png?width=32&height=32",
-    "checked": "2026-11-09T07:56:57Z",
+    "checked": "2026-12-12T08:26:56Z",
     "error": null
   },
   "ringkoebing-skjern-kommune": {
@@ -1580,13 +1580,13 @@
   "roskilde-kommune": {
     "file": "roskilde-kommune.png",
     "src": "https://www.roskilde.dk/favicon.ico",
-    "checked": "2026-11-09T08:30:23Z",
+    "checked": "2026-12-12T08:26:56Z",
     "error": null
   },
   "ruc": {
     "file": "ruc.png",
     "src": "https://ruc.dk/profiles/ruc_profile/themes/school/assets/shortcut-icons/apple-touch-icon-76x76.png",
-    "checked": "2026-11-09T08:30:23Z",
+    "checked": "2026-12-12T08:26:56Z",
     "error": null
   },
   "rudersdal-kommune": {
@@ -1604,7 +1604,7 @@
   "samsoposten": {
     "file": "samsoposten.png",
     "src": "https://www.samsoposten.dk/icon.png",
-    "checked": "2026-11-09T08:30:23Z",
+    "checked": "2026-12-12T08:26:56Z",
     "error": null
   },
   "sdu": {
@@ -1622,7 +1622,7 @@
   "silkeborg-kommune": {
     "file": "silkeborg-kommune.webp",
     "src": "https://cdn.moliri.dk/image/moliri-public/silkeborgkommune/thumbnail?filename=apple-touch-icon.png&folderPath=Silkeborgdk%2fDesignproces&width=80",
-    "checked": "2026-11-09T08:30:23Z",
+    "checked": "2026-12-12T08:26:56Z",
     "error": null
   },
   "sjaellandske-medier": {
