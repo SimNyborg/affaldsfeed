@@ -24,7 +24,7 @@
     "body": "# If the Joomla site is installed within a folder\n# eg www.example.com/joomla/ then the robots.txt file\n# MUST be moved to the site root\n# eg www.example.com/robots.txt\n# AND the joomla folder name MUST be prefixed to all of the\n# paths.\n# eg the Disallow rule for the /administrator/ folder MUST\n# be changed to read\n# Disallow: /joomla/administrator/\n#\n# For more information about the robots.txt standard, see:\n# https://www.robotstxt.org/orig.html\n\nUser-agent: *\nAllow: /*.js*\nAllow: /*.css*\nAllow: /*.png*\nAllow: /*.jpg*\nAllow: /*.gif*\n\nDisallow: /administrator/\nDisallow: /bin/\nDisallow: /cache/\nDisallow: /cli/\n\nDisallow: /includes/\nDisallow: /installation/\nDisallow: /language/\nDisallow: /layouts/\nDisallow: /libraries/\nDisallow: /logs/\n\n\nDisallow: /tmp/\n"
   },
   "affald.middelfart.dk": {
-    "fetched": "2026-12-05T07:41:35Z",
+    "fetched": "2026-12-12T07:42:56Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://affald.middelfart.dk/sitemap.xml\n"
   },
   "affaldoggenbrug.middelfart.dk": {
@@ -124,7 +124,7 @@
     "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\n#User-agent: ChatGPT-User\n# Disallow: /\n\nSitemap: https://byensnyt.dk/sitemap_index.xml"
   },
   "byggeri-arkitektur.dk": {
-    "fetched": "2026-12-04T16:58:36Z",
+    "fetched": "2026-12-12T07:42:56Z",
     "body": "User-agent: Yandex\nUser-agent: baiduspider\nUser-agent: baiduspider+\nUser-agent: Baiduspider+\nUser-agent: Baiduspider\nUser-agent: SemrushBot\nUser-agent: AhrefsBot\nUser-agent: ahrefs.com\nUser-agent: Mediatoolkitbot\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: *\nCrawl-delay: 10\nAllow: /\n"
   },
   "bygtek.dk": {
@@ -184,7 +184,7 @@
     "body": ""
   },
   "cdn.moliri.dk": {
-    "fetched": "2026-12-10T06:51:09Z",
+    "fetched": "2026-12-12T07:42:56Z",
     "body": ""
   },
   "cdn.norddjurs.dk": {
@@ -312,7 +312,7 @@
     "body": "User-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\n# OpenAI (ChatGPT)\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: PiplBot\nDisallow: /\n\nUser-agent: SERankingBacklinksBot\nDisallow: / \n\nUser-agent: heritrix\nDisallow:\n\nSitemap: https://ditvinderup.dk/sitemap\n"
   },
   "dl2phipa8wx75.cloudfront.net": {
-    "fetched": "2026-12-04T16:58:36Z",
+    "fetched": "2026-12-12T07:42:56Z",
     "body": ""
   },
   "egedalkommune.dk": {
@@ -360,11 +360,11 @@
     "body": "    # robots.txt, fanoe.dk/\n\nUser-Agent: *\nAllow: /DependencyHandler.axd\nDisallow: /aspnet_client/\nDisallow: /bin/\nDisallow: /config/\nDisallow: /umbraco/\nDisallow: /umbraco_client/\nDisallow: /usercontrols/\nDisallow: /*.axd\nSitemap: https://faneo.dk/sitemap.xml"
   },
   "fanoeposten.dk": {
-    "fetched": "2026-12-04T16:58:36Z",
+    "fetched": "2026-12-12T07:42:56Z",
     "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://fanoeposten.dk/wp-sitemap.xml\n\nSitemap: https://fanoeposten.dk/sitemap.xml\n\nUser-agent: *\nDisallow: /wp-content/uploads/wpo/wpo-plugins-tables-list.json\n"
   },
   "fanøposten.dk": {
-    "fetched": "2026-12-04T16:58:36Z",
+    "fetched": "2026-12-12T07:42:56Z",
     "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://fanoeposten.dk/wp-sitemap.xml\n\nSitemap: https://fanoeposten.dk/sitemap.xml\n\nUser-agent: *\nDisallow: /wp-content/uploads/wpo/wpo-plugins-tables-list.json\n"
   },
   "farsoeavis.dk": {
@@ -1124,7 +1124,7 @@
     "body": "########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://nordjyske.dk/ai.txt                                                                                      ###\n########################################################################################################################\n\nUser-agent: *\nDisallow: /announcement/management\nDisallow: /browser-support.html\nDisallow: /comment/activate.html\nDisallow: /comment/update.html\nDisallow: /competence/import\nDisallow: /error\nDisallow: /frame\nDisallow: /job/import\nDisallow: /log-out.html\nDisallow: /machine/import\nAllow: /newsletter/\nDisallow: /newsletter\nDisallow: /newsletter/subscriber/update.html\nDisallow: /newsletter/confirmSubscribe.html\nDisallow: /newsletter/confirmUnsubscribe.html\nDisallow: /newsletter/view.html\nDisallow: /product/import\nDisallow: /supplement/management\nDisallow: /trckr\nDisallow: /user/management\nDisallow: /xml/schemes\nDisallow: /js/notbot.js\nDisallow: /void/\n\nUser-agent: Meltwater\nDisallow: /\nUser-agent: MeltwaterNews\nDisallow: /\n\n# Common crawl\nUser-agent: CCBot\nDisallow: /\n\n# OpenAI (ChatGPT)\nUser-agent: GPTBot\nDisallow: /\n\n# OpenAI (ChatGPT realtime search)\nUser-agent: ChatGPT-User\nDisallow: /\n\n# Anthropic\nUser-agent: anthropic-ai\nDisallow: /\n\n# Google (only AI crawler)\nUser-agent: Google-Extended\nDisallow: /\n\nSitemap: /sitemap.xml"
   },
   "www.esbjerg.dk": {
-    "fetched": "2026-12-05T07:41:35Z",
+    "fetched": "2026-12-12T07:42:56Z",
     "body": ""
   },
   "www.fanoe.dk": {
@@ -1184,7 +1184,7 @@
     "body": "﻿User-agent: *\r\nSitemap: https://{HTTP_HOST}/sitemap.xml"
   },
   "www.ft.dk": {
-    "fetched": "2026-12-04T16:58:36Z",
+    "fetched": "2026-12-12T07:42:56Z",
     "body": ""
   },
   "www.furesoe.dk": {
