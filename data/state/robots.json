@@ -184,7 +184,7 @@
     "body": ""
   },
   "cdn.moliri.dk": {
-    "fetched": "2026-12-12T07:42:56Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": ""
   },
   "cdn.norddjurs.dk": {
@@ -211,6 +211,10 @@
     "fetched": "2026-12-09T02:35:48Z",
     "body": ""
   },
+  "cdn.stevns.dk": {
+    "fetched": "2026-12-13T08:26:41Z",
+    "body": ""
+  },
   "cdn.vallensbaek.dk": {
     "fetched": "2026-12-08T16:40:53Z",
     "body": ""
@@ -228,7 +232,7 @@
     "body": ""
   },
   "cdn2.gopublic.dk": {
-    "fetched": "2026-12-07T08:26:48Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": ""
   },
   "cepos.dk": {
@@ -871,8 +875,12 @@
     "fetched": "2026-12-12T06:28:33Z",
     "body": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\n# OpenAI (ChatGPT)\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: PiplBot\nDisallow: /\n\nUser-agent: SERankingBacklinksBot\nDisallow: / \n\nUser-agent: heritrix\nDisallow:\n\nSitemap: https://skivefolkeblad.dk/sitemap\n"
   },
+  "skjerntarm-ugeblad.dk": {
+    "fetched": "2026-12-13T08:26:41Z",
+    "body": "\n<!DOCTYPE HTML>\n\n<html><head>\n<title>Skjern . Tarm . Nyheder | 404 | Skjern-Tarm Ugeblad</title>\n<meta http-equiv=\"Content-Security-Policy\" content=\"block-all-mixed-content\">\n<meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/>\n<meta http-equiv=\"content-language\" content=\"da\">\n\n  \n<meta name=\"description\" content=\"Siden findes ikke\">\n<meta name=\"keywords\" content=\"\">\n<meta name=\"copyright\" content=\"Tarm Bogtryk AS\">\n<meta name=\"author\" content=\"Skjern-Tarm Ugeblad ApS\">\n<meta name=\"robots\" content=\"noindex, nofollow\">\n\n<link rel=\"shortcut icon\" href=\"img/favicon.ico\">\n\n<link rel=\"stylesheet\" href=\"css/tb_style_default.css\" type=\"text/css\">\n<link rel=\"stylesheet\" href=\"css/tb_style_skjerntarmugeblad.css\" type=\"text/css\">\n<link rel=\"Stylesheet\" href=\"css/jquery-ui-1.8.17.custom.css\" type=\"text/css\" />\t\n\n<script type=\"text/javascript\" src=\"js/tb_script.js\"></script>\n<script type=\"text/javascript\" src=\"js/jquery-1.7.1.min.js\"></script>\n<script type=\"text/javascript\" src=\"js/jquery-ui-1.8.17.custom.min.js\"></script>\n<script type=\"text/javascript\" src=\"js/jquery.ui.datepicker-da.js\"></script>\n\t\n\n\n</head>\n<body>\n\n<div id=\"fb-root\"></div>\n<script>(function(d, s, id) {\n  var js, fjs = d.getElementsByTagName(s)[0];\n  if (d.getElementById(id)) return;\n  js = d.createElement(s); js.id = id;\n  js.src = \"//connect.facebook.net/da_DK/all.js#xfbml=1\";\n  fjs.parentNode.insertBefore(js, fjs);\n}(document, 'script', 'facebook-jssdk'));</script>\n\n<div style=\"position: relative; background-color: #b4b4b4; margin: auto; width:960px; height:100%\">\n<div style=\"position:absolute; left: 960px; width: 20px; height:100%; background:url(img/bordershadowr.gif) repeat-y top right;\" ></div>\n<div style=\"position:absolute; left: -20px; width: 20px; height:100%; background:url(img/bordershadowl.gif) repeat-y top left;\" ></div>\n\n<div id=\"mainframe\" style=\"position: relative; float:left; background-color: #ffffff; width:960px; border-left: 0px solid #D2D2D2; border-right: 0px solid #D2D2D2;\">\n\n<div style=\"position:absolute; left: 960px; width: 20px; height:100%; background:url(img/bordershadowr.gif) repeat-y top right;\" ></div>\n<div style=\"position:absolute; left: -20px; width: 20px; height:100%; background:url(img/bordershadowl.gif) repeat-y top left;\" ></div>\n\n\n<div id=\"cbl\"></div><div id=\"cbr\"></div>\n<div id=\"header\"></div>\n<div id=\"ct\"></div><div id=\"cl\"></div><div id=\"cr\"></div>\n<div id=\"cb\"></div><div id=\"clb\"></div><div id=\"crb\"></div>\n\t<div id=\"adressinfo\">\n<a href ='?p=gkort'>Skjern-Tarm Ugeblad p&#229; kort</a><br>\n\t<b>Skjern-Tarm Ugeblad ApS &nbsp; | &nbsp; Trykkerivej 6 &nbsp; | &nbsp; 6880 Tarm &nbsp; | &nbsp; CVR 26145619 &nbsp; | &nbsp; <a href='content/STU_salgs-og-leveringsbetingelser.pdf' target='_blank'>Salgs- og leveringbetingelser</a></b>\n\t</div>\n\n<div id=\"medlemmer\">\n\n<!--\n     \t\t<div class=\"mbox\" style=\"width: 165px\">\n\t\t\t<img onMouseOver= \"this.style.cursor = 'pointer'\" onclick=\"window.location = 'http://www.jfmedier.dk'\" width=\"162\" src=\"img/jfm.gif\">\n\t\t\t</img><br>\n\t\t\tSamarbejdspartner med <br><a href=\"http://www.jfmedier.dk\">Jysk Fynske Medier</a>\n\t\t\t</div>\n-->\n            \n            \n\n    \t\t\n\n\n     \t\t<div class=\"mbox\" style=\"width: 145px\">\n\n\t\t\t<img style=\"position:absolute; top: -1px;\" onMouseOver= \"this.style.cursor = 'pointer'\" onclick=\"window.location = 'http://www.danske-lokalaviser.dk'\" src=\"img/DL_ny.png\">\n\t\t\t</img>\n\t\t\t<span style=\"position:relative; top: 35px; left: 35px;\">\n\t\t\tMedlem af <br><a href=\"http://www.danske-lokalaviser.dk\">Danske Lokalaviser</a>\n\t\t\t</span>\n        \n\t\t\t</div>       \n\n</div>\n\n\n\t<div id=\"topborder\">Skjern-Tarm Ugeblad kan læses her på siden fra kl. 14 på udgivelsesdagen</div>\n<div id=\"copyright\">Copyright &copy; Tarm Bogtryk A/S&nbsp;.&nbsp;<a href=\"//www.tarm-bogtryk.dk\">www.tarm-bogtryk.dk</a></div>\n\n<!-- \n<script type=\"text/javascript\" src=\"http://s7.addthis.com/js/250/addthis_widget.js#pub=xa-4ae770de7d9e0a8e\"></script>\n<a class=\"addthis_button\" style=\"position:absolute; right: 25px; top:160px; \" href=\"http://www.addthis.com/bookmark.php?v=250&amp;pub=xa-4ae770de7d9e0a8e\"><img src=\"http://s7.addthis.com/static/btn/v2/lg-bookmark-en.gif\" width=\"125\" height=\"16\" alt=\"Bookmark and Share\" style=\"border:0\"/></a>\n -->\n\n<img id=\"logo\" src=\"img/logo.gif\"></img>\n\n\t<div id=\"uge\">\n<b>Uge 50</b> &nbsp;<br>søndag den 13. december 2026\t</div>\n\n   \t<div id=\"menu\" onmouseover=\"menu()\" onmouseout=\"menu()\">\n\n        \t<a target=''  href ='?p=index'>Forsiden<span class='mbrc'></span><span class='mblc'></span><span class='mbf'></span></a><a target=''  href ='?p=priser'>Priser<span class='mbrc'></span><span class='mblc'></span></a><a target=''  href ='?p=daekning'>D&#230;kning<span class='mbrc'></span><span class='mblc'></span></a><a target=''  href ='?p=indleveringstider'>Indleveringstider<span class='mbrc'></span><span class='mblc'></span></a><a target=''  href ='?p=teknisk-info'>Teknisk info<span class='mbrc'></span><span class='mblc'></span></a><a target=''  href ='?p=redaktion'>Redaktion<span class='mbrc'></span><span class='mblc'></span></a><a target='_blank'  href ='?p=avisarkiv'>Avisarkiv<span class='mbrc'></span><span class='mblc'></span><span class='mbl'></span></a>            \n            \n            \n            \n\t</div>\n\n<div id=\"col1\">\n\n\n<div class=\"box\"><div class=\"header\">Kontortider</div>\n\nMandag til torsdag kl. 8.00-16.00<div class=\"hdel\"></div>\nFredag kl. 8.00-14.00\n</div>\n\n<div class=\"box\"><div class=\"header\">Kontakt</div>\nTelefon 9737 1444<div class=\"hdel\"></div>\nAnnoncer: <br /><script>document.write(setema('ktarm-bogtryk dgrafisk'))</script>\n<div class=\"hdel\"></div>\nRedaktion: <br /><script>document.write(setema('ktarm-bogtryk dredaktionen'))</script>\n<div class=\"hdel\"></div>\nSalg: <br/>\nTelefon 9737 1444<br/>\n<script>document.write(setema('ktarm-bogtryk dlaila'))</script>\n\n\n\n\t\t</div>\n\n<div class=\"hdel\"></div>\n\t\n\t<br>\n\t\t<div style=\"font-weight:bold;font-size:12px\">\n\tHar De ikke modtaget Skjern-Tarm Ugeblad kontakt venligst 99 12 83 31 torsdag mellem kl.15.00 og 19.00 eller gå på budnet.dk, hvor reklamationen kan tastes i højre kolonne. <br>avisen - <a style=\"font-size:12px\" target=\"_blank\" href=\"https://www.budnet.dk/66/reklamationer\"><b>klik her</b></a>\n</div>\n\t<br>\n\t<div class=\"hdel\"></div>\n\t\n<div style=\"width:100%; text-align:center; margin-top:10px;margin-bottom:10px;\">\n<!--<a href=\"http://get.adobe.com/dk/reader/\"><img style=\"border:0px\" src=\"img/get_adobe_reader.gif\"></a>-->\n<!--<a href=\"http://get.adobe.com/flashplayer/\"><img style=\"border:0px\" src=\"img/160x41_get_flashplayer.gif\"></a> -->\n</div>\n\n</div>\n\n\n\n<div id=\"col2\">\n\t<h1>Ups...</h1><br>\n<h2>Siden kunne ikke findes</h2>\nSiden du klikkede dig ind på er flyttet, ændret eller midlertidig ude af drift!\nHvis du har skrevet sidens adresse i adresselinjen, skal du sørge for, at adressen er stavet korrekt.\n<br></div>\n\n\n<div id=\"col3\">\n\n<!--\n\t\t<div id=\"fag\" class=\"box\" style=\"overflow:hidden; background-color: white\">\n<div class=\"lct\"></div><div class=\"rct\"></div>\n\t\t\t<SCRIPT type=text/javascript>var ffMode = \"smal\";</SCRIPT> <SCRIPT src=\"http://www.folkogfag.dk/ffembed.js\" type=text/javascript></SCRIPT>\n\t\t<style>.w150  {width: 202px; border: 1px solid #999999;}.w150 .ipM { width: 196px;}.w150 .ipbM {position: relative; left: 138px;}</style>\n\t\t\t<div class=\"lcb\"></div><div class=\"rcb\"></div>\n\t\t</div>\n\n\t\t<div class=\"box\">\n\t\t\t<div class=\"header\">Vejret</div>\n\t\t\t\t<i>(korrektur info: se link for info vedr. gratis vejr)</i>:<br><br>\n<a href=\"http://freemeteo.com/default.asp?pid=183&la=1\">freemeteo.com</a>\n\t\t</div>\n\n\n\t\t<div class=\"box\">\n\t\t\t<div class=\"header\">Google Adds</div>\n<i>(korrektur info: se link for info vedr. google annoncer)</i>:<br><br>\n<a href=\"https://www.google.com/adsense/login/da/?hl=da&gsessionid=oJIRHz-e5yOW_ffkYKl6Lw\">google annoncer</a>\n\t\t</div>\n\n\n\n-->\n\t\t<div id=\"links\" class=\"box\">\n\t\t\t<div class=\"header\">Lokale links</div>\n\t\t\t\t<!-- <a href=\"http://www.lokus.dk/?address_string=Trykkerivej%206,%206680%20Tarm\">LOKUS.dk</a>\n\t\t\t\t<a href=\"http://www.tarm-handel.dk\">Tarm Handelsforening</a>\n\t\t\t\t<a href=\"http://www.tarm-bynet.dk\">tarm-bynet.dk</a>\n                    -->\n\t\t\t\t<a href=\"//www.tarm-bogtryk.dk\" target=\"_blank\">Tarm Bogtryk</a>\n                <a href=\"//www.facebook.com/tarmbogtryk\" target=\"_blank\">facebook/tarmbogtryk</a>\n                 <a href=\"//www.skjernhandelsforening.dk\" target=\"_blank\">Skjern Handelsforening</a>\n                <a href=\"//www.tarm-handel.dk\" target=\"_blank\">Tarm Handelsforening</a>  \n\t\t\t\t<a href=\"//www.facebook.com/skjerntarmhandel\" target=\"_blank\">facebook/skjerntarmhandel</a>  \n\t\t\t\n\t\t</div>\n<br>\n\n\n<div class=\"hdel\"></div>\n\n<div class=\"fb-like-box\" style=\"width:100%; height:65px; overflow:hidden\" data-href=\"//www.facebook.com/tarmbogtryk\" data-colorscheme=\"light\" data-show-faces=\"false\" data-header=\"true\" data-stream=\"false\" data-show-border=\"true\"></div>\n\n<div class=\"hdel\"></div>\n\n<div style=\"cursor:url('cursor/osxhand.cur'),pointer; padding-top:20px\" onclick=\"window.location='https://www.tarm-bogtryk.dk/turistguide'\">\n\t<center>\n\t<img class=\"afoto\" style=\"width:180px;margin-bottom:-15px; margin-top:-5px; border:3px solid #585654\" src=\"content/img/turistguide_forside2026.jpg\" /><br />\n\t<br />\n\t<p style=\"color:#585654;font-size:14px\"><b>Turistguide 2026</b><br /><span style=\"letter-spacing:1px;font-size:12px\"> RINGKØBING FJORD SYD</span></p>\n\t</center>\n</div>\n\n\n\n</div>\n\n\n<div class=\"hdel\" id=\"marginb\" style=\"position: relative; left: 25px; width: 908px; height: 100px; float:left\"></div>\n\n</div>\n</div>  <!--end center page -->\n\n\n\n</body>\n</html>\n\n"
+  },
   "solrod.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://solrod.dk/sitemap.xml\n"
   },
   "sonfor.dk": {
@@ -936,11 +944,11 @@
     "body": "# version: 2025-03-07\n\nUser-agent: *\nSitemap: https://www.tvsyd.dk/sitemap.xml\nSitemap: https://www.tvsyd.dk/sitemap-news.xml\nSitemap: https://www.tvsyd.dk/sitemap-recent.xml\nDisallow: /cp/\nDisallow: /cp\nDisallow: /livewire/update\nDisallow: /api/events\nAllow: /\n\n# Block AI Training Crawlers\n\n# OpenAI\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\n# Anthropic\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\n# Common Crawl\nUser-agent: CCBot\nDisallow: /\n\n# Cohere\nUser-agent: cohere-ai\nDisallow: /\n\n# Google AI\nUser-agent: Google-Extended\nDisallow: /\n\n# Perplexity\nUser-agent: PerplexityBot\nDisallow: /\n\n# Apple\nUser-agent: Applebot-Extended\nDisallow: /\n\n# Block SEO Crawlers\n\n# Block AhrefsBot\nUser-agent: AhrefsBot\nDisallow: /\n\n# Block SemrushBot\nUser-agent: SemrushBot\nDisallow: /\n\n# Block DataForSeoBot\nUser-agent: DataForSeoBot\nDisallow: /\n\n# Block OpenindexBot\nUser-agent: OpenindexBot\nDisallow: /\n\n# Block MJ12bot\nUser-agent: MJ12bot\nDisallow: /\n\n# Block SentiBot\nUser-agent: SentiBot\nDisallow: /\n"
   },
   "ugeavisen.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://ugeavisen.dk/ai.txt                                                                                      ###\n########################################################################################################################\n\n# JFM - AI content usage and crawler policy\n# Rights reserved for AI training and text/data mining\n# except where permitted by law or an explicit agreement.\n# See the website's applicable legal terms.\n\n# Shared AI training opt-out (IETF draft, October 2026)\nUser-agent: __usage_ai-training\nDisallow: /\n\n# AI training and dataset collection\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: anthropic-ai\nUser-agent: Claude-Web\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: meta-externalagent\nUser-agent: Bytespider\nUser-agent: cohere-ai\nUser-agent: PiplBot\nUser-agent: ChatGPT-User\nUser-agent: FacebookBot\nDisallow: /\n\n# Search engines\nUser-agent: *\n\nDisallow: /contimo/layout/native\nDisallow: /*noHeader=*\nAllow: /\n\n# Sitemap\nSitemap: https://ugeavisen.dk/sitemap\nSitemap: https://ugeavisen.dk/advertorials/sitemap.xml\n"
   },
   "vafo.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "########################################################################################################################\n### AI crawler reference                                                                                             ###\n### The link below provides instructions to what kind of content can be used to train AI models on this website      ###\n### https://vafo.dk/ai.txt                                                                                           ###\n########################################################################################################################\n\n# JFM - AI content usage and crawler policy\n# Rights reserved for AI training and text/data mining\n# except where permitted by law or an explicit agreement.\n# See the website's applicable legal terms.\n\n# Shared AI training opt-out (IETF draft, October 2026)\nUser-agent: __usage_ai-training\nDisallow: /\n\n# AI training and dataset collection\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: anthropic-ai\nUser-agent: Claude-Web\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: meta-externalagent\nUser-agent: Bytespider\nUser-agent: cohere-ai\nUser-agent: PiplBot\nUser-agent: ChatGPT-User\nUser-agent: FacebookBot\nDisallow: /\n\n# Search engines\nUser-agent: *\nDisallow: /editors/signature/*\nDisallow: /contimo/layout/native\nDisallow: /*noHeader=*\nAllow: /\n\n# Sitemap\nSitemap: https://vafo.dk/sitemap\nSitemap: https://vafo.dk/advertorials/sitemap.xml\nSitemap: https://vafo.dk/kandidattest/sitemap.xml"
   },
   "vardekommune.dk": {
@@ -984,8 +992,12 @@
     "body": "User-agent: Semrushbot-SA\nAllow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: *\nDisallow: /wp/wp-admin/\nAllow: /wp/wp-admin/admin-ajax.php\n\nSitemap: https://videnskab.dk/sitemap_index.xml\n"
   },
   "vodskovavis.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": ""
+  },
+  "weekendavisen.dk": {
+    "fetched": "2026-12-13T08:26:41Z",
+    "body": "User-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: *\nDisallow: /preview/\n\nSitemap: https://www.weekendavisen.dk/news-sitemap.xml\n\n# Blocked 2026-09-23\nUser-agent: Amedia404Verify\nUser-agent: Amedia404Audit\nUser-agent: Amedia404AuditRecheck\nUser-agent: Amedia404Expand\nDisallow: /\n"
   },
   "www-static.jammerbugtposten.dk": {
     "fetched": "2026-12-08T04:25:14Z",
@@ -1100,7 +1112,7 @@
     "body": "User-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\n# OpenAI (ChatGPT)\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: PiplBot\nDisallow: /\n\nUser-agent: SERankingBacklinksBot\nDisallow: / \n\nUser-agent: heritrix\nDisallow:\n\nSitemap: https://ditkjellerup.dk/sitemap\n"
   },
   "www.dkteknikogmiljoe.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "User-Agent: *\nAllow: /\nDisallow: /*?_rsc=\nDisallow: /*&_rsc=\n\nSitemap: https://www.dkteknikogmiljoe.dk/sitemap.xml\nSitemap: https://www.dkteknikogmiljoe.dk/news-sitemap.xml\n"
   },
   "www.dn.dk": {
@@ -1532,7 +1544,7 @@
     "body": "User-agent: *\r\nDisallow: /Files/Papirkurv/\r\nUser-agent: *\r\n\r\nDisallow: /Files/sundhed/Det-kommunale-sundhedscenter/\r\nDisallow: /Files/sundhed/GenoptrAening/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/byraadet/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/byraadets-spoergetid/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/byraadets-konstituerende-moede/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/oekonomiudvalget/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/miljoe--og-planudvalget/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/socialudvalget/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/kultur--sundheds--og-beskaeftigelsesudvalget/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/undervisnings--og-boerneudvalget/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/folkeoplysningsudvalget/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/handicapraadet/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/handicapraadet-2018-2021/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/integrationsraadet/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/seniorraadet/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/seniorraadet-1/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/direktionen/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/hovedmedudvalget/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/midlertidigt-medarbejder-udvalg-faelleden/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17--stk--4-udvalg-baeredygtig-og-cirkulaer-kommune/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17--stk--4-udvalg-om-projekt-faellesskabets-hus/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17--stk--4-udvalg-psykiatri/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17--stk--4-udvalg-skolekapacitet-i-hoerning/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/beskaeftigelsesraadet-lbr/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§17--stk--4-udvalg-administrations--og-idraetscenter-paa-faelleden/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17--stk--4-udvalg-om-bosaetningsstrategi-og-infrastruktur/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17--stk--4-udvalg-byernes-vaekst/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17--stk-4-udvalg-campus-og-hoejvangen/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17--stk--4-udvalg-om-skanderborg-midtby-og-soelund/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/foelgegruppen-til-§17--stk--4-udvalget-om-skanderborg-midtby-og-soelund/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17--stk--4-udvalg-dyrehaven-og-fremtidens-festival/\r\nDisallow: /politik-og-faellesskab/dagsordener-og-referater/§-17-stk--4-udvalg-turisme/\r\n\r\nDisallow: /*?cartcmd=*"
   },
   "www.skive.dk": {
-    "fetched": "2026-12-11T13:27:30Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.skive.dk/sitemap.xml\n"
   },
   "www.sn.dk": {
@@ -1540,7 +1552,7 @@
     "body": "# AI crawler reference\n# The link below states what content may be used to train AI models on this website\n# https://www.sn.dk/ai.txt\n\nSitemap: https://www.sn.dk/sitemap.xml\n\n# Search engines\nUser-agent: *\nAllow: /\nDisallow: /soeg\n\n# Facebook link previews\nUser-agent: facebookexternalhit\nAllow: /\n\n# Common crawl\nUser-agent: CCBot\nDisallow: /\n\n# OpenAI (ChatGPT training)\nUser-agent: GPTBot\nDisallow: /\n\n# OpenAI (ChatGPT realtime search)\nUser-agent: ChatGPT-User\nDisallow: /\n\n# Anthropic\nUser-agent: anthropic-ai\nDisallow: /\n\n# Anthropic\nUser-agent: ClaudeBot\nDisallow: /\n\n# Keenable (AI search index)\nUser-agent: KeenableBot\nDisallow: /\n\n# Keenable (AI search index)\nUser-agent: Keenable-User\nDisallow: /\n\n# Unknown operator\nUser-agent: AionBot\nDisallow: /\n"
   },
   "www.solrod.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.solrod.dk/sitemap.xml\n"
   },
   "www.sonderborgnyt.dk": {
@@ -1552,7 +1564,7 @@
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.soroe.dk/sitemap.xml\n"
   },
   "www.stevns.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.stevns.dk/sitemap.xml\n"
   },
   "www.struer.dk": {
@@ -1560,15 +1572,15 @@
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.struer.dk/sitemap.xml\n"
   },
   "www.svendborg.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "Sitemap: https://www.svendborg.dk/sitemap.xml"
   },
   "www.syddjurs.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "    # robots.txt, www.syddjurs.dk\n\nUser-Agent: *\nAllow: /DependencyHandler.axd\nDisallow: /aspnet_client/\nDisallow: /bin/\nDisallow: /config/\nDisallow: /umbraco/\nDisallow: /umbraco_client/\nDisallow: /usercontrols/\nDisallow: /*.axd\nSitemap: https://www.syddjurs.dk/sitemap.xml"
   },
   "www.taarnby.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "User-Agent:  *\nNOINDEX:  /aspnet_client/\nDisallow:  /bin/\nDisallow:  /config/\nDisallow:  /data/\nNOINDEX,NOFOLLOW:  /macroScripts/\nDisallow:  /umbraco/\nDisallow:  /umbraco_client/\nDisallow:  /usercontrols/\nDisallow:  /xslt/\nDisallow:  /?morecontrast=1\nDisallow:  /?morecontrast=0\nDisallow:  /?accessibility=1\nDisallow:  /?accessibility=0\nSitemap:  /sitemap.xml"
   },
   "www.tekniskfokus.dk": {
@@ -1576,19 +1588,19 @@
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://elektronikfokus.dk/inx_sitemap.xml"
   },
   "www.teknologisk.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "Sitemap: https://www.teknologisk.dk/sitemap.xml\r\n\r\nUser-agent: *\r\nDisallow: /_/custom/itcert/\r\n\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n"
   },
   "www.thisted.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.thisted.dk/sitemap.xml\n"
   },
   "www.thyforsyning.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": ""
   },
   "www.toender.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "User-Agent: *\nSitemap: https://www.toender.dk/sitemap.xml"
   },
   "www.tonfor.dk": {
@@ -1656,15 +1668,19 @@
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.vordingborg.dk/sitemap.xml\n"
   },
   "www.voreslokalavis.dk": {
-    "fetched": "2026-12-12T06:28:33Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "##################################################\n# robots.txt for voreslokalavis.dk\n##################################################\n\n# Disallow /admin from CmsAdmin\nUser-agent: *\nDisallow: /admin\n\n# Custom robots txt from CmsAdmin\nUser-agent: *\r\nDisallow: /admin\n\n# Default sitemap from CmsAdmin\nSitemap: https://www.voreslokalavis.dk/sitemap.xml"
+  },
+  "www.weekendavisen.dk": {
+    "fetched": "2026-12-13T08:26:41Z",
+    "body": "User-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: *\nDisallow: /preview/\n\nSitemap: https://www.weekendavisen.dk/news-sitemap.xml\n\n# Blocked 2026-09-23\nUser-agent: Amedia404Verify\nUser-agent: Amedia404Audit\nUser-agent: Amedia404AuditRecheck\nUser-agent: Amedia404Expand\nDisallow: /\n"
   },
   "xn--stvendsysselfolkeblad-pfc.dk": {
     "fetched": "2026-12-13T00:04:42Z",
     "body": ""
   },
   "zetland.dk": {
-    "fetched": "2026-12-01T06:28:37Z",
+    "fetched": "2026-12-13T08:26:41Z",
     "body": "# Search engines and link previews are welcome. Our content must not be used to train AI\n# models or to generate AI answers. The Content-Signal lines express that as a reservation\n# of rights under Article 4 of EU Directive 2019/790 (https://contentsignals.org).\n\nUser-agent: Googlebot\nUser-agent: Bingbot\nUser-agent: Twitterbot\nUser-agent: LinkedInBot\nUser-agent: facebookexternalhit\nContent-Signal: search=yes, ai-input=no, ai-train=no\nAllow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: *\nContent-Signal: search=yes, ai-input=no, ai-train=no\nDisallow: /\n\nSitemap: https://www.zetland.dk/sitemap.xml\n"
   }
 }
