@@ -7,3 +7,5 @@
 {"id":"af9eab4858bc","summary_sha":"20267f066329","ok":true,"problem":null,"checked_at":"2026-12-15T06:26:04Z","by":"claude-routine"}
 {"id":"8d030183d316","summary_sha":"3c9b6c2d3043","ok":true,"problem":null,"checked_at":"2026-12-15T06:26:04Z","by":"claude-routine"}
 {"id":"b213d794777a","summary_sha":"407bd7f96689","ok":true,"problem":null,"checked_at":"2026-12-15T06:26:04Z","by":"claude-routine"}
+{"id":"88490a3c6bfb","summary_sha":"9358f8b379ad","ok":false,"problem":"Kommissionens plan nævnes ikke i titel eller teaser; kilden skriver kun EU","checked_at":"2026-12-15T13:25:51Z","by":"claude-routine"}
+{"id":"204826715ca9","summary_sha":"56ab213d91aa","ok":true,"problem":null,"checked_at":"2026-12-15T13:25:51Z","by":"claude-routine"}
