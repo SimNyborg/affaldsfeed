@@ -8,7 +8,7 @@
   "aabenraa-kommune": {
     "file": null,
     "src": null,
-    "checked": "2026-12-09T13:27:55Z",
+    "checked": "2026-12-16T18:55:45Z",
     "error": "blokeret af robots.txt"
   },
   "aalborg-kommune": {
@@ -180,10 +180,10 @@
     "error": null
   },
   "blokhus-dk": {
-    "file": null,
-    "src": null,
-    "checked": "2026-12-09T13:27:55Z",
-    "error": "HTTP 415"
+    "file": "blokhus-dk.webp",
+    "src": "https://blokhus.dk/wp-content/uploads/2022/11/cropped-Blokhus-Medier_logo-01-e1653469425962.png-1-32x32.webp",
+    "checked": "2026-12-16T18:55:45Z",
+    "error": null
   },
   "bornholm-kommune": {
     "file": "bornholm-kommune.webp",
