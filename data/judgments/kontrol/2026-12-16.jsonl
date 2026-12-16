@@ -5,3 +5,9 @@
 {"id":"7fd1233f758d","summary_sha":"ec96273f3c83","ok":true,"problem":null,"checked_at":"2026-12-16T06:26:23Z","by":"claude-routine"}
 {"id":"deca7d77c2da","summary_sha":"25f4ae7dbf95","ok":true,"problem":null,"checked_at":"2026-12-16T06:26:23Z","by":"claude-routine"}
 {"id":"530bf57a2699","summary_sha":"53500dff941e","ok":true,"problem":null,"checked_at":"2026-12-16T06:26:23Z","by":"claude-routine"}
+{"id":"27c4358b6392","summary_sha":"2976cac50fc5","ok":false,"problem":"Kønnet 'hun' står ikke i kilden, som skriver 'du'","checked_at":"2026-12-16T08:26:15Z","by":"claude-routine"}
+{"id":"460990a7fbcd","summary_sha":"2d0bd8248b0c","ok":true,"problem":null,"checked_at":"2026-12-16T08:26:15Z","by":"claude-routine"}
+{"id":"4a2e7eb727b6","summary_sha":"9b6fd527ab5e","ok":true,"problem":null,"checked_at":"2026-12-16T08:26:15Z","by":"claude-routine"}
+{"id":"ea0a6e90ead8","summary_sha":"18fc35a60573","ok":true,"problem":null,"checked_at":"2026-12-16T08:26:15Z","by":"claude-routine"}
+{"id":"dc7acd255b39","summary_sha":"4c3157a993a5","ok":false,"problem":"Kilden taler om et forslag; resuméet gør det til nye regler","checked_at":"2026-12-16T08:26:15Z","by":"claude-routine"}
+{"id":"41f2e19cc486","summary_sha":"5f9d2c6c6824","ok":true,"problem":null,"checked_at":"2026-12-16T08:26:15Z","by":"claude-routine"}
