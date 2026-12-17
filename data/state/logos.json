@@ -492,10 +492,10 @@
     "error": null
   },
   "energiwatch": {
-    "file": null,
-    "src": null,
-    "checked": "2026-12-10T06:51:09Z",
-    "error": "HTTP 404"
+    "file": "energiwatch.ico",
+    "src": "https://energiwatch.dk/favicon.ico",
+    "checked": "2026-12-17T07:16:36Z",
+    "error": null
   },
   "energnist": {
     "file": "energnist.webp",
