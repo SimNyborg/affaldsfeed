@@ -3,7 +3,7 @@
     "last_modified": "Tue, 15 Dec 2026 14:59:48 GMT"
   },
   "https://aeroeforsyning.dk/nyheder/affaldshaandtering": {
-    "last_modified": "Fri, 18 Dec 2026 12:40:47 GMT"
+    "last_modified": "Fri, 18 Dec 2026 21:57:34 GMT"
   },
   "https://afld.dk/feed/": {
     "etag": "\"6244378b5251d20c32f8e6703ec0018c\"",
@@ -40,8 +40,8 @@
     "last_modified": "Fri, 18 Dec 2026 02:12:47 GMT"
   },
   "https://ctwatch.dk/sitemapindex.xml": {
-    "etag": "\"63bd742c55de9ab78f29b293660394df-1\"",
-    "last_modified": "Thu, 17 Dec 2026 02:12:18 GMT",
+    "etag": "\"cc25c72eea2cb0196cd022537fed1122-1\"",
+    "last_modified": "Fri, 18 Dec 2026 02:13:00 GMT",
     "sitemaps": [
       "https://ctwatch.dk/sitemap1.xml"
     ]
@@ -105,7 +105,7 @@
     "last_modified": "Fri, 11 Dec 2026 10:53:33 GMT"
   },
   "https://htkforsyning.dk/nyheder/": {
-    "etag": "\"3-1797547091;gz\""
+    "etag": "\"172-1797610314;gz\""
   },
   "https://hvidovrenyt.dk/": {
     "last_modified": "Fri, 18 Dec 2026 10:31:57 GMT"
@@ -287,10 +287,6 @@
     "etag": "\"cff5839ccc9471be659d76c96d8eb18f-gzip\"",
     "last_modified": "Fri, 18 Dec 2026 12:15:24 GMT"
   },
-  "https://www.fh.dk/sitemap.xml": {
-    "etag": "\"1797597601\"",
-    "last_modified": "Fri, 18 Dec 2026 12:40:01 GMT"
-  },
   "https://www.fredericia.dk/sitemap.xml": {
     "etag": "\"c184d0e1a28640c14e3a23c91335ed42-gzip\"",
     "last_modified": "Fri, 18 Dec 2026 12:25:37 GMT"
@@ -316,15 +312,15 @@
     "last_modified": "Fri, 18 Dec 2026 11:00:12 GMT"
   },
   "https://www.kk.dk/sitemap.xml?page=1": {
-    "etag": "\"1797597001\"",
-    "last_modified": "Fri, 18 Dec 2026 12:30:01 GMT"
+    "etag": "\"1797630300\"",
+    "last_modified": "Fri, 18 Dec 2026 21:45:00 GMT"
   },
   "https://www.kk.dk/sitemap.xml?page=2": {
-    "etag": "\"1797597001\"",
-    "last_modified": "Fri, 18 Dec 2026 12:30:01 GMT"
+    "etag": "\"1797630300\"",
+    "last_modified": "Fri, 18 Dec 2026 21:45:00 GMT"
   },
   "https://www.ku.dk/ifro/om-instituttet/nyheder": {
-    "etag": "\"874fe4f88098a75bddff2d0e92dde761\""
+    "etag": "\"f8df918e2a07e0e23a7ad58bac0c23b3\""
   },
   "https://www.mitlejre.dk/feed/": {
     "etag": "\"30b03e7c16915633afce846a98d391cb\"",
