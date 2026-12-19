@@ -160,6 +160,7 @@
 {"id":"0150a5ebf0ab","url":"","title":"","source":"stiften","first_seen":"2026-12-17T23:37:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"015199b46401","url":"","title":"","source":"frdb","first_seen":"2026-12-12T13:27:07Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"0153a9f8e069","url":"","title":"","source":"jv","first_seen":"2026-12-01T13:27:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"0154afaf9cba","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"0157c1233684","url":"https://bornholmnyt.dk/hvor-mange-skal-knaekke-foer-danmark-tager-mobning-alvorligt/","title":"Hvor mange skal knække, før vi tager mobning alvorligt?","source":"bornholmnyt","first_seen":"2026-12-13T13:25:08Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"015aff415ff1","url":"","title":"","source":"nordjyske","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"015ebdf028fe","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-10T06:28:12Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -528,6 +529,7 @@
 {"id":"04cde50ed800","url":"","title":"","source":"borsen","first_seen":"2026-12-09T02:35:48Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"04d2a4d88c5b","url":"https://pingvinnyt.dk/velfaerd/elprisen-tager-det-stoerste-dyk-siden-april/?utm_source=rss&utm_medium=rss&utm_campaign=elprisen-tager-det-stoerste-dyk-siden-april","title":"Elprisen tager det største dyk siden april","source":"pingvinnyt","first_seen":"2026-12-13T13:25:08Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"04d7508ee29c","url":"https://www.avisen.dk/falsk-betjent-fik-aeldre-kvindes-dankort-og-pinkode_845980.aspx","title":"Falsk betjent fik ældre kvindes dankort og pinkode på Østerbro","source":"avisen","first_seen":"2026-12-11T00:07:36Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"04d7eee4b23f","url":"","title":"","source":"cleantech-watch","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"none","score":0,"decision":"afvist","hits":["veto: tilmeld*"],"reason":"veto: tilmeld*"}}
 {"id":"04d82be5b883","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-03T06:28:52Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"04db9714eece","url":"https://nibeavis.dk/lokalt/nibe/8725-nibes-bedste-herrer-sejrede-i-malfest","title":"Nibes bedste herrer sejrede i målfest","source":"nibeavis","first_seen":"2026-12-14T05:03:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"04e09313eb46","url":"","title":"","source":"nordjyske","first_seen":"2026-12-01T13:27:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -694,6 +696,7 @@
 {"id":"067e7f14f726","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-11T00:07:36Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"068016bc1607","url":"","title":"","source":"jv","first_seen":"2026-12-04T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"0681cfc39917","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-08T04:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"06859d6fc146","url":"","title":"","source":"dbrs","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":1,"decision":"afvist","hits":["svag: biogas*"],"reason":"for få affaldsord"}}
 {"id":"068655b4abe7","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-18T21:57:21Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"0688c12a82b5","url":"https://jammerbugtposten.dk/begravelsen-finder-sted-fra-gjoel-kirke-den-16-december/","title":"Begravelsen finder sted fra Gjøl Kirke den 16. december","source":"jammerbugtposten","first_seen":"2026-12-11T13:27:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"068934b04d21","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-02T16:07:05Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -803,6 +806,7 @@
 {"id":"0764807fe125","url":"","title":"","source":"stiften","first_seen":"2026-12-17T14:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"076487452efa","url":"","title":"","source":"kobenhavnliv","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"07689cbcc2e1","url":"","title":"","source":"vafo","first_seen":"2026-12-08T16:40:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"076aae3fcb7a","url":"","title":"","source":"helsingordagblad","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"076acd708e0b","url":"https://www.avisen.dk/19-aarig-fik-faengsel-for-brand-paa-gasvaerksvej-paa_845722.aspx","title":"19-årig fik fængsel for brand på Gasværksvej på Vesterbro","source":"avisen","first_seen":"2026-12-02T16:07:05Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"076b9728fcb2","url":"","title":"","source":"fyens","first_seen":"2026-12-11T13:27:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"076bb24b05a3","url":"","title":"","source":"nordjyske","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -2195,6 +2199,7 @@
 {"id":"1349fdd151ae","url":"","title":"","source":"jv","first_seen":"2026-12-07T13:27:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"134a4e0c802f","url":"","title":"","source":"berlingske","first_seen":"2026-12-12T06:28:33Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"134dcbbb623c","url":"","title":"","source":"helsingordagblad","first_seen":"2026-12-16T06:27:51Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"13554728b60c","url":"https://altomfuresoe.dk/den-gamle-golfbane-skovrideren-satte-tommelskruerne-paa/","title":"Den Gamle Golfbane – Skovrideren satte tommelskruerne på","source":"altomfuresoe","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"1355860bb188","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-03T06:28:52Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"13585377b075","url":"","title":"","source":"fyens","first_seen":"2026-12-09T02:35:48Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"135853a0a5e2","url":"","title":"","source":"videnskab","first_seen":"2026-12-04T07:54:17Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -2695,6 +2700,7 @@
 {"id":"17b0b1b350a8","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-10T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"17b123ec9949","url":"https://migogkbh.dk/roeveri-mod-guldsmed-politiet-spaerrer-af-paa-noerrebrogade/","title":"Røveri mod guldsmed: Politiet spærrer af på Nørrebrogade","source":"migogkbh","first_seen":"2026-12-17T14:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"17b1ba7a5337","url":"","title":"","source":"borsen","first_seen":"2026-12-05T13:27:08Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"17b1c2a23443","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"17b335043df0","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"17b3d4353ad0","url":"https://tjekfredensborg.dk/2026/12/kapitel-18-holger-foelte-det-som-om-ti-sommerfugle-gjorde-bjoernegymnastik-i-hans-mave/","title":"Kapitel 18: Holger følte det, som om ti sommerfugle gjorde bjørnegymnastik i hans mave","source":"tjekfredensborg","first_seen":"2026-12-17T23:37:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"17b679109710","url":"","title":"","source":"frdb","first_seen":"2026-12-04T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -4417,6 +4423,7 @@
 {"id":"2680bc7a9469","url":"","title":"","source":"borsen","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"26859b3dea28","url":"","title":"","source":"amagerliv","first_seen":"2026-12-16T13:27:24Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"26874dd31ab9","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-17T23:37:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"2687c88f4b26","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"268918535ffe","url":"","title":"","source":"berlingske","first_seen":"2026-12-02T08:28:10Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"268c7db603de","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-10T06:51:09Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"268e6b29e643","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-09T08:26:48Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -5292,6 +5299,7 @@
 {"id":"2e663c8d3598","url":"","title":"","source":"borsen","first_seen":"2026-12-17T19:44:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"2e6cee1b6e30","url":"","title":"","source":"borsen","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"2e6d0563f8fa","url":"","title":"","source":"nordjyske","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"2e6df375c6f5","url":"","title":"","source":"dbrs","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"2e712c749b00","url":"","title":"","source":"tv2-nyheder","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"2e729a204a4c","url":"","title":"","source":"stiften","first_seen":"2026-12-08T16:40:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"2e771b2a1705","url":"","title":"","source":"frederiksbergliv","first_seen":"2026-12-13T13:25:08Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -6167,6 +6175,7 @@
 {"id":"35eb8ab76722","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-08T16:40:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"35ec1afb37af","url":"https://bornholmnyt.dk/flere-tilfaelde-af-haervaerk-4/","title":"Flere tilfælde af hærværk","source":"bornholmnyt","first_seen":"2026-12-17T14:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"35ed8e585a60","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"35ef4b87efcf","url":"https://altomfuresoe.dk/skovhusets-fremtid-er-paa-plads-frivillige-skal-drive-vaerket/","title":"Skovhusets fremtid er på plads – Frivillige skal drive værket","source":"altomfuresoe","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"35ef8f988cbc","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"35f470486976","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-18T18:05:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"35f85cdd8fb2","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-01T06:28:37Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -6588,6 +6597,7 @@
 {"id":"39a2c848acc0","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-08T16:40:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"39a6d67219f1","url":"https://www.avisen.dk/fyns-politi-advarer-mod-farligt-haervaerk-paa-stilla_846039.aspx","title":"Fyns Politi advarer mod farligt hærværk på stilladser i Odense","source":"avisen","first_seen":"2026-12-14T08:26:52Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"39a8290834cf","url":"","title":"","source":"jv","first_seen":"2026-12-08T04:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"39acd710e30a","url":"https://www.brandebladet.dk/tidligere-landinspektoer-henning-jensen-holdt-paa-en-hemmelighed-i-knap-50-aar","title":"Tidligere landinspektør Henning Jensen holdt på en hemmelighed i knap 50 år","source":"brandebladet","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"39aded7ea701","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-04T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"39b411527f32","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-10T06:51:09Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"39b47f0ee3c9","url":"","title":"","source":"nordjyske","first_seen":"2026-12-03T06:28:52Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -6720,6 +6730,7 @@
 {"id":"3ae032d36b5f","url":"","title":"","source":"fyens","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3ae666a53feb","url":"","title":"","source":"borsen","first_seen":"2026-12-12T06:28:33Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3ae68a13cedc","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"3ae6b43a1e55","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3ae7a81f43d2","url":"","title":"","source":"stiften","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3aeb2a734612","url":"https://nordsoeposten.dk/skovl-selv-er-et-nyt-tiltag-hos-tornby-moertelvaerk/","title":"Skovl selv er et nyt tiltag hos Tornby Mørtelværk","source":"nordsoeposten","first_seen":"2026-12-04T06:27:35Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3aee3b2b9db2","url":"","title":"","source":"jv","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -7238,6 +7249,7 @@
 {"id":"3fbe65ac1431","url":"","title":"","source":"helsingordagblad","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3fbfb79616fa","url":"https://farsoeavis.dk/i-farsoe-faar-du-dine-juleoensker-opfyldt-5/?pk_campaign=feed&pk_kwd=i-farsoe-faar-du-dine-juleoensker-opfyldt-5","title":"I Farsø får du dine juleønsker opfyldt","source":"farsoeavis","first_seen":"2026-12-06T06:27:16Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3fc00d71cb75","url":"","title":"","source":"kobenhavnliv","first_seen":"2026-12-17T00:55:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"3fc1124ef5f4","url":"","title":"","source":"dagbladet-holstebro-struer","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3fc12b15e9ca","url":"","title":"","source":"dagbladet-holstebro-struer","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3fc24b1a0ec8","url":"","title":"","source":"stiften","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"3fc4a332826f","url":"","title":"","source":"jv","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -7915,6 +7927,7 @@
 {"id":"459ce5e008a4","url":"","title":"","source":"stiften","first_seen":"2026-12-05T23:14:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"459dc98fd79f","url":"","title":"","source":"viborg-folkeblad","first_seen":"2026-12-04T23:54:39Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"459ea3e06726","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-09T02:35:48Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"45a705e04716","url":"","title":"","source":"kobenhavnliv","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"45a809d2a7e8","url":"","title":"","source":"fyens","first_seen":"2026-12-08T13:27:26Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"45adb28392f7","url":"","title":"","source":"kobenhavnliv","first_seen":"2026-12-02T13:28:57Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"45adf550c505","url":"","title":"","source":"fyens","first_seen":"2026-12-06T13:27:06Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -9560,6 +9573,7 @@
 {"id":"53bb1b6218b2","url":"","title":"","source":"fyens","first_seen":"2026-12-17T13:27:55Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"53bb313d9923","url":"https://www.sonderborgnyt.dk/med-plads-ved-julebordet-behoever-ingen-at-sidde-alene-juleaften/","title":"Med plads ved julebordet behøver ingen at sidde alene juleaften","source":"sonderborgnyt","first_seen":"2026-12-14T06:27:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"53bd8f919d2a","url":"","title":"","source":"borsen","first_seen":"2026-12-15T06:27:34Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"53bee05ae782","url":"","title":"","source":"faa","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"53c04bf55f23","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-01T10:53:03Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"53cc9fc75b94","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-13T13:25:08Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"53d2bd27d515","url":"","title":"","source":"vafo","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -11356,6 +11370,7 @@
 {"id":"632ac43bdd33","url":"","title":"","source":"altinget","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"632f0746e3c8","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-06T08:26:54Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"632f7acc6706","url":"https://www.avisen.dk/hvert-ottende-dm-medlem-har-oplevet-seksuel-chikane_846043.aspx","title":"Hvert ottende DM-medlem har oplevet seksuel chikane på arbejdspladsen","source":"avisen","first_seen":"2026-12-15T16:46:59Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"632f8e2ddc39","url":"","title":"","source":"kommunen","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"633033fb3374","url":"","title":"","source":"jv","first_seen":"2026-12-18T05:17:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6335e7a90921","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-14T06:27:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"63372540adba","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -11462,11 +11477,13 @@
 {"id":"6417913a5cb7","url":"","title":"","source":"frdb","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6417a2bd7e02","url":"","title":"","source":"viborg-folkeblad","first_seen":"2026-12-08T04:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6417f284fa84","url":"","title":"","source":"faa","first_seen":"2026-12-12T06:28:33Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"64186c622758","url":"","title":"","source":"helsingordagblad","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6418a3a133a1","url":"","title":"","source":"nordjyske","first_seen":"2026-12-07T15:15:21Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6419cb73c490","url":"https://tjekfredensborg.dk/2026/12/kapitel-5-han-var-en-gammel-pirat-der-boevsede-og-pruttede-hele-tiden/","title":"Kapitel 5: Han var en gammel pirat, der bøvsede og pruttede hele tiden","source":"tjekfredensborg","first_seen":"2026-12-04T23:54:39Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"641a0fa78729","url":"","title":"","source":"jv","first_seen":"2026-12-07T13:27:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"641ab877251a","url":"","title":"","source":"borsen","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"641c8905a8c2","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-09T13:27:55Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"641ef05b9fc0","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"641f42f46bae","url":"https://neravisen.dk/julemarked-i-traeden-lokalt-haandvaerk-fra-2010","title":"Julemarked i Træden siden 2010","source":"neravisen","first_seen":"2026-12-01T10:53:03Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"642268ddbe15","url":"","title":"","source":"jv","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"64266d8fc232","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-17T23:37:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -11488,6 +11505,7 @@
 {"id":"6442ec636f99","url":"","title":"","source":"fyens","first_seen":"2026-12-11T13:27:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"644341823865","url":"","title":"","source":"ugeavisen","first_seen":"2026-12-14T13:27:12Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6444f6a05741","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"64483eecc722","url":"","title":"","source":"hsfo","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6448b0afc3f4","url":"","title":"","source":"jv","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6448e52916ec","url":"","title":"","source":"fyens","first_seen":"2026-12-12T13:27:07Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"644bf7fa7ce0","url":"","title":"","source":"fyens","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -12193,6 +12211,7 @@
 {"id":"6a0c9cef8837","url":"","title":"","source":"dagbladet-holstebro-struer","first_seen":"2026-12-10T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6a10a25b072c","url":"","title":"","source":"jv","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6a121d59beb2","url":"","title":"","source":"fyens","first_seen":"2026-12-04T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"6a13f85cd592","url":"https://hasserisavis.dk/faa-mere-ud-af-formuen-det-handler-ikke-kun-om-afkast/","title":"Få mere ud af formuen: Det handler ikke kun om afkast","source":"hasserisavis","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6a1476fe89a9","url":"","title":"","source":"fyens","first_seen":"2026-12-13T00:04:42Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6a1c2c73f6a9","url":"","title":"","source":"nordjyske","first_seen":"2026-12-11T06:27:47Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"6a1c67eba9b5","url":"","title":"","source":"dbrs","first_seen":"2026-12-03T06:28:52Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -13970,6 +13989,7 @@
 {"id":"794b3d21aba3","url":"","title":"","source":"frdb","first_seen":"2026-12-05T23:14:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"794b40847e30","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-07T15:15:21Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"794c00e42c37","url":"","title":"","source":"frederiksbergliv","first_seen":"2026-12-14T13:27:12Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"794fcf768a64","url":"","title":"","source":"kobenhavnliv","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"795022a012fe","url":"https://migogodense.dk/jada-kommer-til-odense/","title":"Afslører største turné i seks år: Jada kommer til Odense","source":"migogodense","first_seen":"2026-12-02T16:07:05Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"79502a22febb","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-08T04:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"795545749016","url":"","title":"","source":"borsen","first_seen":"2026-12-11T06:27:47Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -14931,6 +14951,7 @@
 {"id":"81395ca17ca3","url":"","title":"","source":"dagbladet-holstebro-struer","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"813a33a72f58","url":"","title":"","source":"berlingske","first_seen":"2026-12-05T06:27:57Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"813c1964aea3","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-17T00:55:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"813de10f0e00","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"813fdb7df9fc","url":"","title":"","source":"dagbladet-holstebro-struer","first_seen":"2026-12-17T13:27:55Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"8140a5e58e7b","url":"","title":"","source":"stiften","first_seen":"2026-12-08T04:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"81429c7ed90e","url":"","title":"","source":"nordjyske","first_seen":"2026-12-04T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -16090,6 +16111,7 @@
 {"id":"8b8a8d569d01","url":"","title":"","source":"jv","first_seen":"2026-12-17T06:28:07Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"8b8ab7fb871f","url":"https://migogaalborg.dk/kort-misbrugt-for-knap-50-000-kroner/","title":"Mareridtstur i pirattaxa: Kort misbrugt for knap 50.000 kroner","source":"migogaalborg","first_seen":"2026-12-08T16:40:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"8b8ae2a68630","url":"","title":"","source":"energy-supply","first_seen":"2026-12-10T06:28:12Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"8b8cda1bb845","url":"https://altomfuresoe.dk/politisk-talent-genvalgt-som-folketingskandidsat/","title":"Politisk talent genvalgt som folketingskandidsat","source":"altomfuresoe","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"8b8de7ca89ac","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-08T04:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"8b904dd6b3e8","url":"","title":"","source":"ugeavisen","first_seen":"2026-12-01T13:27:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"8b911d8dab62","url":"","title":"","source":"kobenhavnliv","first_seen":"2026-12-06T21:51:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -16940,6 +16962,7 @@
 {"id":"92ca09841e3e","url":"","title":"","source":"viborg-folkeblad","first_seen":"2026-12-11T06:27:47Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"92cb2e4f24cb","url":"","title":"","source":"borsen","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"92cbff367d86","url":"https://tjekfredensborg.dk/2026/12/waouh-findes-der-et-juletrae-mere-spektalaert-end-dette/","title":"Waouh! Kampfly kunne ses som perfekt juletræ fra denne vinkel","source":"tjekfredensborg","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"92cd28224072","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"92cd798b5853","url":"","title":"","source":"viborg-folkeblad","first_seen":"2026-12-03T08:27:37Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"92ce6f50ccf4","url":"","title":"","source":"nordjyske","first_seen":"2026-12-10T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"92d0c378bdae","url":"","title":"","source":"viborg-folkeblad","first_seen":"2026-12-02T16:07:05Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -17079,6 +17102,7 @@
 {"id":"9400deaf7ba3","url":"","title":"","source":"hsfo","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"94033b36e807","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-16T13:27:24Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"940ca37845b4","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-10T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"940d90eb478c","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"940e2f44f8d9","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-06T21:51:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"94124baeb52c","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-08T13:27:26Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9415cbbed31e","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-15T16:46:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -17278,6 +17302,7 @@
 {"id":"95be48ee58c8","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-04T23:54:39Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"95c10d40a945","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-14T13:27:12Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"95c2c17423d3","url":"https://hoeringsportalen.dk/Hearing/Details/71956","title":"Bekendtgørelse om ændring af bekendtgørelse om registrering af køretøjer","source":"hoeringsportalen","first_seen":"2026-12-11T15:00:28Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"95c5008327fa","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"95ca178ce03e","url":"","title":"","source":"stiften","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"95cbc8c68f6f","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-15T08:27:16Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"95cbe2e45f07","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-04T16:58:36Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -17698,6 +17723,7 @@
 {"id":"99b0940439c0","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"99b1dca9feb9","url":"","title":"","source":"hsfo","first_seen":"2026-12-16T13:27:24Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"99b24fee3dbf","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-07T06:27:46Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"99b2ab688564","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"99b3d6f7d8fd","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"99b3f2f1a7f0","url":"","title":"","source":"hsfo","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"99bb949dcced","url":"","title":"","source":"viborg-folkeblad","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -18069,6 +18095,7 @@
 {"id":"9ca83b239a39","url":"","title":"","source":"dbrs","first_seen":"2026-12-12T06:28:33Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9ca902468baf","url":"","title":"","source":"borsen","first_seen":"2026-12-08T16:40:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9caec364b442","url":"https://www.fh.dk/nyheder/kundepriserne-for-2027-foelger-inflationen","title":"Kundepriserne for 2027 følger inflationen","source":"forsyning-helsingoer","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"9cb6ee5a7179","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9cbbdc3451aa","url":"","title":"","source":"stiften","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9cbfb6c3a80c","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-04T16:58:36Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9cc286e122b1","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-02T16:07:05Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -18195,6 +18222,7 @@
 {"id":"9dd6d5e1ab31","url":"","title":"","source":"faa","first_seen":"2026-12-02T13:28:57Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9dd741beaa8e","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-02T16:07:05Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9dd78ad57b27","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-17T13:27:55Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"9dd893da8342","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9ddb7287bf3d","url":"","title":"","source":"viborg-folkeblad","first_seen":"2026-12-02T16:07:05Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9ddcb9998f21","url":"https://migogaarhus.dk/stor-politiaktion-i-aarhus-3/","title":"Stor politiaktion i Aarhus: Fandt hash, kanonslag og hundredvis af puffbars","source":"migogaarhus","first_seen":"2026-12-10T06:28:12Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"9ddf57f65e1e","url":"https://netavisen-sjaelland.dk/nyheder/bilist-ramte-hus-med-en-promille-paa-over-to/","title":"Bilist ramte hus med en promille på over to","source":"netavisen-sjaelland","first_seen":"2026-12-18T06:28:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -19191,6 +19219,7 @@
 {"id":"a6f4fb9aa934","url":"","title":"","source":"borsen","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"a6f5c3763a31","url":"","title":"","source":"nordjyske","first_seen":"2026-12-11T06:27:47Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"a6f7e0160099","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"a6f9172391cb","url":"https://altomfuresoe.dk/farum-badminton-har-vendt-saesonen-paa-hovedet/","title":"Farum Badminton har vendt sæsonen på hovedet","source":"altomfuresoe","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"a700917d0cb4","url":"","title":"","source":"nordjyske","first_seen":"2026-12-09T02:35:48Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"a700f02b324f","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-15T08:27:16Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"a70194d35a7e","url":"","title":"","source":"fyens","first_seen":"2026-12-16T13:27:24Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -19912,6 +19941,7 @@
 {"id":"ad6b1679f135","url":"","title":"","source":"stiften","first_seen":"2026-12-11T13:27:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"ad6ccecdb884","url":"","title":"","source":"nordjyske","first_seen":"2026-12-16T06:27:51Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"ad7209893a10","url":"","title":"","source":"tv2-nyheder","first_seen":"2026-12-04T07:54:17Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"ad72242a9650","url":"https://bornholmnyt.dk/gomorgen-bornholm-686/","title":"Go’morgen, Bornholm…","source":"bornholmnyt","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"ad73990fe769","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-11T15:00:28Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"ad7990266320","url":"","title":"","source":"dagbladet-holstebro-struer","first_seen":"2026-12-01T13:27:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"ad79cd5aefa6","url":"","title":"","source":"nordjyske","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -20371,6 +20401,7 @@
 {"id":"b14cd26c2ecb","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-04T16:58:36Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b151b6ef72f6","url":"https://www.avisen.dk/tisvilde-hegn-ganloese-ore-og-hannenov-skov-kan-bliv_846064.aspx","title":"Tisvilde Hegn, Ganløse Ore og Hannenov Skov kan blive naturnationalparker","source":"avisen","first_seen":"2026-12-15T06:27:34Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b151cf563be4","url":"","title":"","source":"berlingske","first_seen":"2026-12-06T13:27:06Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"b1520b836bb1","url":"https://billundonline.dk/19-december-kend-dit-kommunalbestyrelsesmedlem-en-julekalender-i-25-afsnit/","title":"19. december – Kend dit kommunalbestyrelsesmedlem – en julekalender i 25 afsnit","source":"billundonline","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b159260bf310","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-05T13:27:08Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b15b10aab481","url":"","title":"","source":"jv","first_seen":"2026-12-17T19:44:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b15bdb987983","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-03T06:28:52Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -20416,6 +20447,7 @@
 {"id":"b1bcc6e1dc07","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b1bdfc7ab46d","url":"","title":"","source":"nordjyske","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b1bf18db1702","url":"","title":"","source":"fyens","first_seen":"2026-12-17T06:28:07Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"b1c5059e2fc6","url":"","title":"","source":"hsfo","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b1c6c15d2be5","url":"","title":"","source":"amagerliv","first_seen":"2026-12-17T13:27:55Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b1c7e50db9ea","url":"","title":"","source":"dbrs","first_seen":"2026-12-14T13:27:12Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b1cf1cf095c0","url":"https://billundonline.dk/politiet-undersoeger-mistaenkeligt-forhold-i-vesterhede/","title":"Politiet undersøger mistænkeligt forhold i Vesterhede","source":"billundonline","first_seen":"2026-12-15T08:27:16Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -20559,6 +20591,7 @@
 {"id":"b31981a176ef","url":"https://www.frederikssund.dk/service/Nyheder/2026/December/indstil-aarets-ildsjaele-og-udoevere-til-aarets-idraets--fritids--og-lederprisfest","title":"Indstil ildsjæle og udøvere til årets idræts-, fritids- og lederprisfest","source":"frederikssund-kommune","first_seen":"2026-12-11T13:27:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b31a816b2531","url":"","title":"","source":"jv","first_seen":"2026-12-07T13:27:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b31f6b8d976a","url":"","title":"","source":"hsfo","first_seen":"2026-12-18T05:17:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"b321536ea24d","url":"","title":"","source":"borsen","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b327fe2ef408","url":"https://www.hornsherredlokalavis.dk/ny-bog-julen-hos-mormor/","title":"Ny bog: Julen hos mormor","source":"hornsherredlokalavis","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b328a34d3599","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-03T06:28:52Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b32c855bea42","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-10T06:28:12Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -20576,6 +20609,7 @@
 {"id":"b341db783130","url":"https://nibeavis.dk/lokalt/nibe/8730-nibe-star-sammen-mod-kraeft","title":"Nibe står sammen mod kræft","source":"nibeavis","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b342082277a6","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-17T14:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b343fa4d9329","url":"","title":"","source":"tv2-nyheder","first_seen":"2026-12-04T07:54:17Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"b348751e2e63","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b34a08ca998e","url":"","title":"","source":"jv","first_seen":"2026-12-15T13:27:21Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b34b0ac0eb4d","url":"","title":"","source":"borsen","first_seen":"2026-12-01T10:53:03Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"b34bad893143","url":"","title":"","source":"hsfo","first_seen":"2026-12-16T13:27:24Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -21921,6 +21955,7 @@
 {"id":"bf11de7b3afb","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-01T08:27:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"bf131f772da5","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-13T00:04:42Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"bf1748b8080f","url":"","title":"","source":"hsfo","first_seen":"2026-12-04T06:27:35Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"bf18dbc21fc6","url":"","title":"","source":"faa","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"bf19403e4558","url":"https://hoeringsportalen.dk/Hearing/Details/71971","title":"Udkast til bekendtgørelse om delegation af forsknings-, uddannelses- og digitaliseringsministerens beføjelser til Uddannelses- og Forskningsstyrelsen og om regulering af klageadgang","source":"hoeringsportalen","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"normal","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"bf21eeb1db1c","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-16T08:03:17Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"bf22237be0b7","url":"https://migogesbjerg.dk/for-andet-aar-i-traek-esbjerg-er-ikke-med-paa-omdiskuteret-liste/","title":"For andet år i træk: Esbjerg er ikke med på omdiskuteret liste","source":"migogesbjerg","first_seen":"2026-12-01T08:27:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -22723,6 +22758,7 @@
 {"id":"c616f527be86","url":"","title":"","source":"fyens","first_seen":"2026-12-01T13:27:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c617f2a13a26","url":"","title":"","source":"frederiksbergliv","first_seen":"2026-12-07T13:27:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c61d17062f7b","url":"","title":"","source":"hsfo","first_seen":"2026-12-17T13:27:55Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"c61e855f1b2e","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c61f480d486d","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-08T13:27:26Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c62565d43399","url":"","title":"","source":"hsfo","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c62b70675ab7","url":"","title":"","source":"nordjyske","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -22786,6 +22822,7 @@
 {"id":"c6a26e874382","url":"https://nordsoeposten.dk/hjoerring-futsal-klub-er-i-plus-efter-dramatisk-sejr-over-hundested-ik/","title":"Hjørring Futsal Klub er i plus efter dramatisk sejr over Hundested IK","source":"nordsoeposten","first_seen":"2026-12-13T00:04:42Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6a29a72fb35","url":"","title":"","source":"vafo","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6a74efb19ae","url":"","title":"","source":"nordjyske","first_seen":"2026-12-07T15:15:21Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"c6a81396b331","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6a8934b9293","url":"","title":"","source":"stiften","first_seen":"2026-12-02T06:28:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6aaa26f5a3e","url":"https://bornholmnyt.dk/flere-vaelger-feriehus-naar-familien-samles-til-jul-paa-bornholm/","title":"Flere vælger feriehus, når familien samles til jul på Bornholm","source":"bornholmnyt","first_seen":"2026-12-18T06:28:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6ac012e8d25","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-13T08:26:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -22818,6 +22855,7 @@
 {"id":"c6f078a58790","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-04T23:54:39Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6f1b374532d","url":"","title":"","source":"stiften","first_seen":"2026-12-08T16:40:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6f21c54095f","url":"","title":"","source":"fyens","first_seen":"2026-12-12T06:28:33Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"c6f2294de092","url":"","title":"","source":"berlingske","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6f3376478c2","url":"","title":"","source":"stiften","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6f4d9d66ed7","url":"","title":"","source":"kobenhavnliv","first_seen":"2026-12-11T13:27:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"c6f89d7ec6b4","url":"","title":"","source":"frederiksbergliv","first_seen":"2026-12-11T13:27:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -23274,6 +23312,7 @@
 {"id":"cab4a1d52929","url":"","title":"","source":"fyens","first_seen":"2026-12-08T04:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"cab4f07bb7b7","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-15T16:46:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"cab5083e6cb6","url":"https://nordsoeposten.dk/erhverv-hjoerring-har-faaet-56-nye-medlemmer-i-2026/","title":"Erhverv Hjørring har fået 56 nye medlemmer i 2026","source":"nordsoeposten","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"cab87e87e910","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"cab891b2b4c5","url":"https://farsoeavis.dk/min-koebmand-i-ullits-er-lukket/?pk_campaign=feed&pk_kwd=min-koebmand-i-ullits-er-lukket","title":"Min Købmand i Ullits er lukket","source":"farsoeavis","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"cabb13fa0e1e","url":"","title":"","source":"amtsavisen","first_seen":"2026-12-04T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"cabc83b92d36","url":"","title":"","source":"fyens","first_seen":"2026-12-11T06:27:47Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -23878,6 +23917,7 @@
 {"id":"d001e6b64a1a","url":"https://migogesbjerg.dk/endnu-mere-mad-nu-udvider-ian-med-nyt-koncept-i-esbjerg/","title":"Endnu mere mad: Nu udvider Ian med nyt koncept i Esbjerg","source":"migogesbjerg","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d001e710b7c0","url":"https://nordsoeposten.dk/eu-vil-fjerne-barrierer-for-fiskeopdraet/","title":"EU vil fjerne barrierer for fiskeopdræt","source":"nordsoeposten","first_seen":"2026-12-14T08:26:52Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d0037b39b455","url":"","title":"","source":"nordjyske","first_seen":"2026-12-14T13:27:12Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"d003f3e9c7c3","url":"","title":"","source":"hsfo","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d004543cb23d","url":"","title":"","source":"dbrs","first_seen":"2026-12-07T13:27:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d004bb90dd2f","url":"","title":"","source":"stiften","first_seen":"2026-12-06T21:51:23Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d0097fd5073b","url":"","title":"","source":"stiften","first_seen":"2026-12-02T16:07:05Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -24333,6 +24373,7 @@
 {"id":"d3b954577e32","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-11T00:07:36Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d3b9612d655f","url":"https://nordsoeposten.dk/stoejberg-vil-betale-varmeregningen-for-en-heldig-dansker/","title":"Støjberg vil betale varmeregningen for en heldig dansker","source":"nordsoeposten","first_seen":"2026-12-13T08:26:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d3b966825f1c","url":"","title":"","source":"faa","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"d3bb3bb501b2","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d3bce5a74577","url":"","title":"","source":"energy-supply","first_seen":"2026-12-07T08:26:48Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d3c17ee8f670","url":"https://migogodense.dk/fynsk-by-er-danmarks-fraekkeste/","title":"Se ALLE kåringerne her: Fynsk by er Danmarks frækkeste","source":"migogodense","first_seen":"2026-12-15T16:46:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d3c23afc7333","url":"","title":"","source":"berlingske","first_seen":"2026-12-09T08:26:48Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -24648,6 +24689,7 @@
 {"id":"d63f2e6f3aad","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-08T04:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d6476f6c1a69","url":"","title":"","source":"borsen","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d648cc85477c","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-11T06:27:47Z","why":{"filter":"strict","score":1,"decision":"afvist","hits":["svag: ressource*"],"reason":"for få affaldsord"}}
+{"id":"d64ab0967977","url":"","title":"","source":"bornholms-tidende","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d64f3c6c7e53","url":"","title":"","source":"dbrs","first_seen":"2026-12-04T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d651d5c0d2d5","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-16T06:27:51Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"d65d688d6158","url":"","title":"","source":"hsfo","first_seen":"2026-12-09T16:37:22Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -25667,6 +25709,7 @@
 {"id":"df41613037c8","url":"https://nordsoeposten.dk/martin-prentow-s-hjaelper-vi-de-unge-eller-faar-vi-bare-tallene-til-at-se-paenere-ud/","title":"Martin Prentow (S): Hjælper vi de unge, eller får vi bare tallene til at se pænere ud?","source":"nordsoeposten","first_seen":"2026-12-18T08:27:16Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"df4301b66ccd","url":"","title":"","source":"berlingske","first_seen":"2026-12-16T08:03:17Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"df4378fe5725","url":"","title":"","source":"helsingordagblad","first_seen":"2026-12-14T22:34:04Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"df4770c35480","url":"","title":"","source":"helsingordagblad","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"df47e007329f","url":"https://migogkbh.dk/gratis-lydboeger-fra-biblo-go-kan-laanes-i-30-dage/","title":"Gratis lydbøger fra Biblo GO kan lånes i 30 dage","source":"migogkbh","first_seen":"2026-12-17T23:37:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"df4f51d9cd7f","url":"","title":"","source":"nordjyske","first_seen":"2026-12-01T13:27:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"df5db2e981eb","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -26291,6 +26334,7 @@
 {"id":"e4df022406d0","url":"","title":"","source":"nordjyske","first_seen":"2026-12-08T04:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"e4e1bfa8fe24","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-10T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"e4ebb7f9f373","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-17T07:16:36Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"e4ebec652ef2","url":"","title":"","source":"borsen","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"e4ed5548b2ff","url":"","title":"","source":"frederiksbergliv","first_seen":"2026-12-17T00:55:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"e4f269eb34a0","url":"","title":"","source":"dbrs","first_seen":"2026-12-10T13:27:32Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"e4f2b7fb6e92","url":"","title":"","source":"stiften","first_seen":"2026-12-04T07:54:17Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -27564,6 +27608,7 @@
 {"id":"efa0970adebc","url":"","title":"","source":"stiften","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"efa2d34904d9","url":"","title":"","source":"nordjyske","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"efa30c534a2f","url":"","title":"","source":"fyens","first_seen":"2026-12-11T13:27:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"efa95ee2921a","url":"https://danwatch.dk/atp-og-kinesiske-statsfonde-ejer-distributor-af-russisk-gas-det-skriger-virkelig-til-himlen/","title":"ATP og kinesiske statsfonde ejer distributør af russisk gas: “Det skriger virkelig til himlen”","source":"danwatch","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"eface0a944dc","url":"","title":"","source":"fyens","first_seen":"2026-12-17T13:27:55Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"efb85ce19315","url":"","title":"","source":"hsfo","first_seen":"2026-12-08T13:27:26Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"efba76d69b04","url":"","title":"","source":"jv","first_seen":"2026-12-04T23:54:39Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -27898,6 +27943,7 @@
 {"id":"f28ff2bac20d","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-17T14:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f291a3819bcd","url":"","title":"","source":"nordjyske","first_seen":"2026-12-18T12:40:41Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f294500ceb82","url":"https://migogaalborg.dk/person-er-blevet-pakort-ved-aalborg/","title":"Al togtrafik indstilles: Person er blevet påkørt ved Aalborg","source":"migogaalborg","first_seen":"2026-12-05T07:41:35Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"f294e30aa048","url":"","title":"","source":"faa","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f29883654f5c","url":"","title":"","source":"ingenioeren","first_seen":"2026-12-11T13:27:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f29a4684bc42","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f29c696629d2","url":"","title":"","source":"tv2-regionerne","first_seen":"2026-12-03T13:28:30Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
@@ -28348,6 +28394,7 @@
 {"id":"f6881e6493c1","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-17T14:25:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f68c72ab4722","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-16T18:55:45Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f68d4179dbc0","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-17T23:37:14Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
+{"id":"f68e22fa63f2","url":"","title":"","source":"hsfo","first_seen":"2026-12-19T06:17:27Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f69466083dc6","url":"","title":"","source":"sjaellandske-medier","first_seen":"2026-12-15T16:46:59Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f69923ffff0f","url":"","title":"","source":"stiften","first_seen":"2026-12-19T01:15:53Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
 {"id":"f69a7964b75f","url":"https://mariagerfjordposten.dk/proeveboringen-ved-purhus-afsluttet/","title":"Prøveboringen ved Purhus er afsluttet: Nu fjernes det 55 meter høje boretårn","source":"mariagerfjordposten","first_seen":"2026-12-04T06:27:35Z","why":{"filter":"strict","score":0,"decision":"afvist","hits":[],"reason":"intet affaldsord"}}
