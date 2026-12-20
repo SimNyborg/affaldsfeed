@@ -1230,9 +1230,9 @@
     "error": "HTTP 404"
   },
   "magasinetkbh-dk": {
-    "file": "magasinetkbh-dk.png",
-    "src": "https://www.magasinetkbh.dk/sites/all/themes/custom/mkbh/assets/images/favicon/apple-touch-icon-57x57.png",
-    "checked": "2026-11-20T08:27:17Z",
+    "file": "magasinetkbh-dk.ico",
+    "src": "https://www.magasinetkbh.dk/favicon.ico?favicon.d4cb6861.ico",
+    "checked": "2026-12-20T08:27:31Z",
     "error": null
   },
   "mariagerfjord-kommune": {
@@ -1670,7 +1670,7 @@
   "solroed-kommune": {
     "file": null,
     "src": null,
-    "checked": "2026-12-13T08:26:41Z",
+    "checked": "2026-12-20T08:27:31Z",
     "error": "HTTP 404"
   },
   "sonderborgnyt": {
@@ -1730,7 +1730,7 @@
   "taenk": {
     "file": null,
     "src": null,
-    "checked": "2026-12-13T08:26:41Z",
+    "checked": "2026-12-20T08:27:31Z",
     "error": "blokeret af robots.txt"
   },
   "teknik-og-miljoe": {
@@ -1934,7 +1934,7 @@
   "vodskovavis": {
     "file": null,
     "src": null,
-    "checked": "2026-12-13T08:26:41Z",
+    "checked": "2026-12-20T08:27:31Z",
     "error": "HTTP 410"
   },
   "vordingborg-kommune": {
@@ -1964,7 +1964,7 @@
   "zetland-dk": {
     "file": null,
     "src": null,
-    "checked": "2026-12-13T08:26:41Z",
+    "checked": "2026-12-20T08:27:31Z",
     "error": "blokeret af robots.txt"
   }
 }
