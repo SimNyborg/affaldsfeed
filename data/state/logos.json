@@ -294,10 +294,10 @@
     "error": null
   },
   "cleantech-watch": {
-    "file": null,
-    "src": null,
-    "checked": "2026-12-14T06:27:27Z",
-    "error": "HTTP 404"
+    "file": "cleantech-watch.ico",
+    "src": "https://ctwatch.dk/favicon.ico",
+    "checked": "2026-12-21T06:27:57Z",
+    "error": null
   },
   "concito": {
     "file": "concito.ico",
