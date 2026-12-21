@@ -988,7 +988,7 @@
     "body": "User-Agent: *\nDisallow : /soeg/*\nSitemap: https://karrierebyviborg.dk/sitemap.xml"
   },
   "videnskab.dk": {
-    "fetched": "2026-12-20T04:56:23Z",
+    "fetched": "2026-12-21T15:11:40Z",
     "body": "User-agent: Semrushbot-SA\nAllow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: *\nDisallow: /wp/wp-admin/\nAllow: /wp/wp-admin/admin-ajax.php\n\nSitemap: https://videnskab.dk/sitemap_index.xml\n"
   },
   "vodskovavis.dk": {
