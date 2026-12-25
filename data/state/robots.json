@@ -28,7 +28,7 @@
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://affald.middelfart.dk/sitemap.xml\n"
   },
   "affaldoggenbrug.middelfart.dk": {
-    "fetched": "2026-12-23T06:28:52Z",
+    "fetched": "2026-12-25T06:27:48Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://affaldoggenbrug.middelfart.dk/sitemap.xml\n"
   },
   "affaldplus.dk": {
@@ -416,7 +416,7 @@
     "body": ""
   },
   "forsyningstilsynet.dk": {
-    "fetched": "2026-12-23T06:28:52Z",
+    "fetched": "2026-12-25T06:27:48Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://forsyningstilsynet.dk/sitemap.xml\n"
   },
   "frdb.dk": {
@@ -1404,7 +1404,7 @@
     "body": "    # robots.txt, www.mariagerfjord.dk/\n\nUser-Agent: *\nAllow: /DependencyHandler.axd\nDisallow: /aspnet_client/\nDisallow: /bin/\nDisallow: /config/\nDisallow: /umbraco/\nDisallow: /umbraco_client/\nDisallow: /usercontrols/\nDisallow: /*.axd\nSitemap: https://www.mariagerfjord.dk/sitemap.xml"
   },
   "www.middelfart.dk": {
-    "fetched": "2026-12-23T06:28:52Z",
+    "fetched": "2026-12-25T06:27:48Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.middelfart.dk/sitemap.xml\n"
   },
   "www.midtfynsposten.dk": {
@@ -1592,7 +1592,7 @@
     "body": "Sitemap: https://www.teknologisk.dk/sitemap.xml\r\n\r\nUser-agent: *\r\nDisallow: /_/custom/itcert/\r\n\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n"
   },
   "www.thisted.dk": {
-    "fetched": "2026-12-23T06:28:52Z",
+    "fetched": "2026-12-25T06:27:48Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.thisted.dk/sitemap.xml\n"
   },
   "www.thyforsyning.dk": {
@@ -1644,7 +1644,7 @@
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.vallensbaek.dk/sitemap.xml\n"
   },
   "www.vana.dk": {
-    "fetched": "2026-12-23T06:28:52Z",
+    "fetched": "2026-12-25T06:27:48Z",
     "body": ""
   },
   "www.vandogaffald.dk": {
