@@ -3,15 +3,15 @@
     "last_modified": "Tue, 15 Dec 2026 14:59:48 GMT"
   },
   "https://aeroeforsyning.dk/nyheder/affaldshaandtering": {
-    "last_modified": "Sat, 26 Dec 2026 13:27:52 GMT"
+    "last_modified": "Sat, 26 Dec 2026 20:51:40 GMT"
   },
   "https://afld.dk/feed/": {
     "etag": "\"93f8fea9e5bbebb562ffd80427962a6b\"",
     "last_modified": "Tue, 22 Dec 2026 10:45:16 GMT"
   },
   "https://altomfuresoe.dk/feed/": {
-    "etag": "\"cd905c09a42abcc96304e5b9777dbcf7\"",
-    "last_modified": "Sat, 26 Dec 2026 07:55:01 GMT"
+    "etag": "\"656b751864c3de2a56d7f90a8a6e7185\"",
+    "last_modified": "Sat, 26 Dec 2026 19:39:19 GMT"
   },
   "https://argo.dk/feed/": {
     "etag": "W/\"cfa8bfaa7538267aca8c2e9b70fab56b\"",
@@ -66,8 +66,8 @@
     "last_modified": "Sat, 26 Dec 2026 02:12:30 GMT"
   },
   "https://energiwatch.dk/sitemapindex.xml": {
-    "etag": "\"1116787e6e1047fe6915e5289a407ddb-1\"",
-    "last_modified": "Sat, 26 Dec 2026 02:12:33 GMT",
+    "etag": "\"2a1ee84afaf7273eab0926014b604f6e-1\"",
+    "last_modified": "Fri, 25 Dec 2026 02:12:40 GMT",
     "sitemaps": [
       "https://energiwatch.dk/sitemap2.xml",
       "https://energiwatch.dk/sitemap1.xml"
@@ -85,7 +85,7 @@
     "last_modified": "Sat, 26 Dec 2026 05:18:00 GMT"
   },
   "https://folkebladet.info/": {
-    "last_modified": "Sat, 26 Dec 2026 13:36:32 GMT"
+    "last_modified": "Sat, 26 Dec 2026 20:55:19 GMT"
   },
   "https://gate21.dk/feed/": {
     "etag": "W/\"95c19c6f29dc7df50288238c626d03b0\"",
@@ -107,11 +107,11 @@
     "etag": "\"6-1798060618;gz\""
   },
   "https://hvidovrenyt.dk/": {
-    "last_modified": "Sat, 26 Dec 2026 09:09:43 GMT"
+    "last_modified": "Sat, 26 Dec 2026 20:07:18 GMT"
   },
   "https://ing.dk/rss": {
-    "etag": "\"1798302124-gzip\"",
-    "last_modified": "Sat, 26 Dec 2026 16:22:04 GMT"
+    "etag": "\"1798316226-gzip\"",
+    "last_modified": "Sat, 26 Dec 2026 20:17:06 GMT"
   },
   "https://jammerbugtposten.dk/feed/": {
     "etag": "\"rss-chimp-b1ef5b1726ea8698686418671a722199f800e36a52d27aca2d201aaa13a26f1c-gzip\""
@@ -131,15 +131,15 @@
     ]
   },
   "https://mariagerfjordposten.dk/feed/": {
-    "etag": "\"rss-chimp-dd1134019739cecacd6d3f597d81c2d956f80152025770a2ff7f72b458bc53c8-gzip\""
+    "etag": "\"rss-chimp-97ac56b5a1d410b975f94d409467f430e935c6836353cbe0ed7adfb04752d636-gzip\""
   },
   "https://midtvendsysselavis.dk/feed/": {
     "etag": "\"7f0e236385400bee6c9a4672efb91841\"",
     "last_modified": "Wed, 23 Dec 2026 07:21:11 GMT"
   },
   "https://migogaalborg.dk/feed/": {
-    "etag": "\"f90e11b00b0dc3126d24b1bd3b824bae\"",
-    "last_modified": "Sat, 26 Dec 2026 15:56:18 GMT"
+    "etag": "\"9d40bf016d3f537fcebca35a65d83b4a\"",
+    "last_modified": "Sat, 26 Dec 2026 19:46:24 GMT"
   },
   "https://migogaarhus.dk/feed/": {
     "etag": "\"2c21bfe449d5a6561bd69672a8ed0112\"",
@@ -158,14 +158,14 @@
     "last_modified": "Thu, 24 Dec 2026 13:56:09 GMT"
   },
   "https://migogvejen.dk/": {
-    "last_modified": "Sat, 26 Dec 2026 13:36:52 GMT"
+    "last_modified": "Sat, 26 Dec 2026 21:02:59 GMT"
   },
   "https://netavisen-sjaelland.dk/feed/": {
     "etag": "\"534b5eb65c1bf3cf8fbed75f3030c66c\"",
     "last_modified": "Wed, 23 Dec 2026 10:54:51 GMT"
   },
   "https://nibeavis.dk/?format=feed&type=rss": {
-    "last_modified": "Sat, 26 Dec 2026 16:27:16 GMT"
+    "last_modified": "Sat, 26 Dec 2026 21:05:37 GMT"
   },
   "https://noah.dk/rss.xml": {
     "etag": "\"1798298356\"",
@@ -177,8 +177,8 @@
     ]
   },
   "https://nordsoeposten.dk/feed/": {
-    "etag": "\"2a7673c63f2e69f2ef11909b10176515-gzip\"",
-    "last_modified": "Sat, 26 Dec 2026 13:21:09 GMT"
+    "etag": "\"938fcd37eba6762bf278b6d9fc5ad17b-gzip\"",
+    "last_modified": "Sat, 26 Dec 2026 20:44:30 GMT"
   },
   "https://pingvinnyt.dk/feed/": {
     "etag": "\"e9a-663854fb0858a\"",
@@ -250,29 +250,29 @@
     "last_modified": "Sat, 26 Dec 2026 15:44:10 GMT"
   },
   "https://www.altinget.dk/forsyning/rss": {
-    "last_modified": "Sat, 26 Dec 2026 16:26:05 GMT"
+    "last_modified": "Sat, 26 Dec 2026 20:02:59 GMT"
   },
   "https://www.altinget.dk/klima/rss": {
-    "last_modified": "Sat, 26 Dec 2026 16:26:07 GMT"
+    "last_modified": "Sat, 26 Dec 2026 20:32:41 GMT"
   },
   "https://www.altinget.dk/kommunal/rss": {
-    "last_modified": "Sat, 26 Dec 2026 16:26:09 GMT"
+    "last_modified": "Sat, 26 Dec 2026 19:15:41 GMT"
   },
   "https://www.altinget.dk/miljoe/rss": {
-    "last_modified": "Sat, 26 Dec 2026 16:26:03 GMT"
+    "last_modified": "Sat, 26 Dec 2026 20:01:41 GMT"
   },
   "https://www.avisen.dk/rss.aspx": {
-    "last_modified": "Wed, 26 Dec 2018 16:26:14 GMT"
+    "last_modified": "Wed, 26 Dec 2018 21:02:58 GMT"
   },
   "https://www.berlingske.dk/content/rss": {
-    "etag": "\"fp7h1j6n1o87y\""
+    "etag": "\"edvg83xkj57vb\""
   },
   "https://www.biogas.dk/feed/": {
     "etag": "\"d00ec7ad1cd5adc6d94f822bded4997d\"",
     "last_modified": "Thu, 17 Dec 2026 13:59:34 GMT"
   },
   "https://www.brandebladet.dk/rss.xml": {
-    "last_modified": "Sat, 26 Dec 2026 13:30:25 GMT"
+    "last_modified": "Sat, 26 Dec 2026 18:00:22 GMT"
   },
   "https://www.cbs.dk/sitemap.xml": {
     "etag": "\"07783bdb1b8fe6f981c1d3228c1e4dcc\"",
@@ -287,8 +287,8 @@
     "last_modified": "Mon, 21 Dec 2026 15:15:22 GMT"
   },
   "https://www.fh.dk/sitemap.xml": {
-    "etag": "\"1798291809\"",
-    "last_modified": "Sat, 26 Dec 2026 13:30:09 GMT"
+    "etag": "\"1798318202\"",
+    "last_modified": "Sat, 26 Dec 2026 20:50:02 GMT"
   },
   "https://www.fredericia.dk/sitemap.xml": {
     "etag": "\"1c0749c6310e98203a64a7c9d916f845-gzip\"",
@@ -315,12 +315,12 @@
     "last_modified": "Sat, 26 Dec 2026 10:09:48 GMT"
   },
   "https://www.kk.dk/sitemap.xml?page=1": {
-    "etag": "\"1798289100\"",
-    "last_modified": "Sat, 26 Dec 2026 12:45:00 GMT"
+    "etag": "\"1798317901\"",
+    "last_modified": "Sat, 26 Dec 2026 20:45:01 GMT"
   },
   "https://www.kk.dk/sitemap.xml?page=2": {
-    "etag": "\"1798289100\"",
-    "last_modified": "Sat, 26 Dec 2026 12:45:00 GMT"
+    "etag": "\"1798317901\"",
+    "last_modified": "Sat, 26 Dec 2026 20:45:01 GMT"
   },
   "https://www.ku.dk/ifro/om-instituttet/nyheder": {
     "etag": "\"7f112dd4ca8330a0bc38fe2391b8e202\""
@@ -330,8 +330,8 @@
     "last_modified": "Sat, 12 Dec 2026 15:35:48 GMT"
   },
   "https://www.norden.org/da/rss.xml": {
-    "etag": "W/\"1798301226\"",
-    "last_modified": "Sat, 26 Dec 2026 16:07:06 GMT"
+    "etag": "W/\"1798319179\"",
+    "last_modified": "Sat, 26 Dec 2026 21:06:19 GMT"
   },
   "https://www.nordhavn-avis.dk/feed/": {
     "etag": "\"d7670a23965865728fb97d8cca1d232c\"",
@@ -349,7 +349,7 @@
     "last_modified": "Sat, 26 Dec 2026 10:55:23 GMT"
   },
   "https://www.samsoposten.dk/da/pages/45-forside": {
-    "etag": "W/\"b243596b3abcdfda523daa2485b10bd4\""
+    "etag": "W/\"73f3d71b332695d2d0847cddcafc5b6c\""
   },
   "https://www.sonderborgnyt.dk/feed/": {
     "etag": "W/\"270e992f8d74ec357154d1295a81ed04\"",
