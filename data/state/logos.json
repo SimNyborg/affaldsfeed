@@ -626,7 +626,7 @@
   "folketinget-oda": {
     "file": null,
     "src": null,
-    "checked": "2026-12-19T08:27:03Z",
+    "checked": "2026-12-26T08:27:05Z",
     "error": "HTTP 404"
   },
   "fors": {
@@ -1394,8 +1394,8 @@
   "nomi4s": {
     "file": null,
     "src": null,
-    "checked": "2026-12-19T08:27:03Z",
-    "error": "timeout"
+    "checked": "2026-12-26T08:27:05Z",
+    "error": "svaret er for stort (over 0.195 MB)"
   },
   "norddjurs-kommune": {
     "file": "norddjurs-kommune.ico",
@@ -1634,7 +1634,7 @@
   "sjaellandske-medier--sjnyheder-dk": {
     "file": null,
     "src": null,
-    "checked": "2026-12-19T08:27:03Z",
+    "checked": "2026-12-26T08:27:05Z",
     "error": "springes over: robots.txt utilgængelig (SSLError)"
   },
   "skanderborg-kommune": {
