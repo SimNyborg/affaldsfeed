@@ -832,7 +832,7 @@
     "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://randersugeavis.dk/sitemap_index.xml\n"
   },
   "regeringen.dk": {
-    "fetched": "2026-12-25T13:27:26Z",
+    "fetched": "2026-12-26T16:21:04Z",
     "body": "NOFOLLOW:  *\nNOINDEX:  /aspnet_client/\nDisallow:  /bin/\nDisallow:  /config/\nDisallow:  /data/\nNOINDEX,NOFOLLOW,  /macroScripts/\nDisallow:  /umbraco/\nDisallow:  /umbraco_client/\nDisallow:  /usercontrols/\nDisallow:  /xslt/\nDisallow:  /?morecontrast=1\nDisallow:  /?morecontrast=0\nDisallow:  /?accessibility=1\nDisallow:  /?accessibility=0\nSitemap:  /sitemap.xml"
   },
   "renosyd.dk": {
@@ -844,7 +844,7 @@
     "body": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://rgo.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
   },
   "rk.dk": {
-    "fetched": "2026-12-25T13:27:26Z",
+    "fetched": "2026-12-26T16:21:04Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://rk.dk/sitemap.xml\n"
   },
   "ruc.dk": {
@@ -1460,7 +1460,7 @@
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.odder.dk/sitemap.xml\n"
   },
   "www.odense.dk": {
-    "fetched": "2026-12-25T13:27:26Z",
+    "fetched": "2026-12-26T16:21:04Z",
     "body": "User-agent: SiteimproveBot-Crawler\r\nAllow: /\r\nUser-agent: Siteimprove\r\nAllow: /\r\nUser-agent: c51ce410c124a10e0db5e4b97fc2af39\r\nDisallow:\r\nUser-agent: *\r\nDisallow: /sitecore/login\r\nDisallow: /sitecore/content/globalconfig\r\nDisallow: /topmenu/\r\nDisallow: /Topmenu/\r\nDisallow: /sogning\r\nDisallow: /sitetools/sogning\r\nDisallow: /test\r\nDisallow: /Test\r\nDisallow: /upload/\r\nDisallow: /oxygensoftware\r\nDisallow: /me.txt\r\nDisallow: /-/media/\r\nDisallow: /~/media/\r\nDisallow: /data\r\nDisallow: /sitecore/content/testsite/home\r\nDisallow: /layouts/Services/\r\nSitemap: https://www.odense.dk/sitemap.aspx"
   },
   "www.odenserenovation.dk": {
@@ -1480,7 +1480,7 @@
     "body": "    User-agent: *\r\n    Allow: /\r\n    Disallow: /umbraco\r\n    Sitemap: https://www.provas.dk/sitemap"
   },
   "www.randers.dk": {
-    "fetched": "2026-12-25T13:27:26Z",
+    "fetched": "2026-12-26T16:21:04Z",
     "body": ""
   },
   "www.refa.dk": {
@@ -1496,19 +1496,19 @@
     "body": "Sitemap: https://www.renform.dk/Sitemap.xml\r\n\r\n"
   },
   "www.revas.dk": {
-    "fetched": "2026-12-25T13:27:26Z",
+    "fetched": "2026-12-26T16:21:04Z",
     "body": "Sitemap: https://www.revas.dk/Sitemap.xml\r\nUser-agent: *\r\nDisallow: /Files/Papirkurv/\r\n\r\nfsd\r\nDisallow: /*?cartcmd=*"
   },
   "www.rigsrevisionen.dk": {
-    "fetched": "2026-12-25T13:27:26Z",
+    "fetched": "2026-12-26T16:21:04Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.rigsrevisionen.dk/sitemap.xml\n"
   },
   "www.rk.dk": {
-    "fetched": "2026-12-25T13:27:26Z",
+    "fetched": "2026-12-26T16:21:04Z",
     "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.rk.dk/sitemap.xml\n"
   },
   "www.rksk.dk": {
-    "fetched": "2026-12-25T13:27:26Z",
+    "fetched": "2026-12-26T16:21:04Z",
     "body": "Disallow: /Edoc/*.pdf\n\r\n"
   },
   "www.roskilde.dk": {
