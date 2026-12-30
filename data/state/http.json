@@ -179,12 +179,12 @@
     ]
   },
   "https://nordsoeposten.dk/feed/": {
-    "etag": "\"a78218bca47d85bc44ce8537d5628bb4-gzip\"",
-    "last_modified": "Tue, 29 Dec 2026 19:01:46 GMT"
+    "etag": "\"baebbfd9281b256e536f99de7b8fe15a-gzip\"",
+    "last_modified": "Wed, 30 Dec 2026 06:34:43 GMT"
   },
   "https://pingvinnyt.dk/feed/": {
-    "etag": "\"eba-663c6aa2a4413\"",
-    "last_modified": "Tue, 29 Dec 2026 14:32:49 GMT"
+    "etag": "\"ebb-663d39b9035a7\"",
+    "last_modified": "Wed, 30 Dec 2026 05:59:19 GMT"
   },
   "https://plast.dk/feed/": {
     "last_modified": "Sun, 27 Dec 2026 20:24:08 GMT"
@@ -237,8 +237,8 @@
     "last_modified": "Wed, 23 Dec 2026 09:49:21 GMT"
   },
   "https://taenk.dk/rss.xml": {
-    "etag": "W/\"1798587975\"",
-    "last_modified": "Tue, 29 Dec 2026 23:46:15 GMT"
+    "etag": "W/\"1798612232\"",
+    "last_modified": "Wed, 30 Dec 2026 06:30:32 GMT"
   },
   "https://tjekfredensborg.dk/feed/": {
     "etag": "\"e4a00b7f4aea2d429903406caa1f912c-gzip\"",
@@ -333,8 +333,8 @@
     "last_modified": "Sat, 12 Dec 2026 15:35:48 GMT"
   },
   "https://www.norden.org/da/rss.xml": {
-    "etag": "W/\"1798587429\"",
-    "last_modified": "Tue, 29 Dec 2026 23:37:09 GMT"
+    "etag": "W/\"1798612509\"",
+    "last_modified": "Wed, 30 Dec 2026 06:35:09 GMT"
   },
   "https://www.nordhavn-avis.dk/feed/": {
     "etag": "\"cda76adb4273b68a78a6c29a4f0f85b6\"",
@@ -347,16 +347,12 @@
     "etag": "\"fba899bcd58a8c58f7a973b3c165b9cc\"",
     "last_modified": "Mon, 28 Dec 2026 07:45:49 GMT"
   },
-  "https://www.rudersdal.dk/sitemap.xml": {
-    "etag": "W/\"6f7a45ee7da70b403f095ee60f315691\"",
-    "last_modified": "Tue, 29 Dec 2026 14:55:24 GMT"
-  },
   "https://www.samsoposten.dk/da/pages/45-forside": {
-    "etag": "W/\"fcf87f8ad66a522ca49d252f5766ecac\""
+    "etag": "W/\"5d1b1e61505da49fb04a104b8adedfbf\""
   },
   "https://www.sonderborgnyt.dk/feed/": {
-    "etag": "W/\"0a02fd2d98a5ca8be126b3895c520a3a\"",
-    "last_modified": "Tue, 29 Dec 2026 17:16:00 GMT"
+    "etag": "W/\"a16861109eb610800d46de74d76609ab\"",
+    "last_modified": "Wed, 30 Dec 2026 04:45:41 GMT"
   },
   "https://www.tekniskfokus.dk/feed/": {
     "etag": "\"5b76fa212eeab361fc470a9c3c4cb4c5\"",
