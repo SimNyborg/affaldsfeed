@@ -1,7 +1,7 @@
 {
   "aabenraa-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -12,8 +12,8 @@
     "backfill_runs": 0
   },
   "aalborg-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -24,8 +24,8 @@
     "backfill_runs": 0
   },
   "aarhus-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -48,8 +48,8 @@
     "backfill_runs": 0
   },
   "aeroe-forsyning": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -60,8 +60,8 @@
     "backfill_runs": 0
   },
   "aeroe-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -96,8 +96,8 @@
     "backfill_runs": 0
   },
   "albertslund-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -144,8 +144,8 @@
     "backfill_runs": 0
   },
   "amagerliv": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -156,8 +156,8 @@
     "backfill_runs": 0
   },
   "amtsavisen": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 3,
@@ -216,8 +216,8 @@
     "backfill_runs": 0
   },
   "assens-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -252,8 +252,8 @@
     "backfill_runs": 0
   },
   "avfall-sverige": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 13,
@@ -288,8 +288,8 @@
     "backfill_runs": 0
   },
   "billund-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -336,8 +336,8 @@
     "backfill_runs": 0
   },
   "bornholm-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -420,8 +420,8 @@
     "backfill_runs": 0
   },
   "broendby-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -432,8 +432,8 @@
     "backfill_runs": 0
   },
   "broenderslev-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -456,8 +456,8 @@
     "backfill_runs": 0
   },
   "cbs": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -468,8 +468,8 @@
     "backfill_runs": 0
   },
   "cepos": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -493,19 +493,19 @@
   },
   "cirkulaer": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://cirkulaer.dk/sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 5,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-08",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "cleantech-watch": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 14,
@@ -517,19 +517,19 @@
   },
   "concito": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://concito.dk/nyheder: netværksfejl: ConnectionError",
     "items_30d": 0,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-08",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "dagbladet-holstebro-struer": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 2,
@@ -553,19 +553,19 @@
   },
   "dakofa": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://dakofa.dk/sitemap.xml: timeout",
     "items_30d": 27,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-08",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "dansk-erhverv": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -589,12 +589,12 @@
   },
   "dansk-producentansvar": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://producentansvar.dk/dpa_news-sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 1,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-08",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
@@ -612,8 +612,8 @@
     "backfill_runs": 0
   },
   "danske-kommuner": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -648,8 +648,8 @@
     "backfill_runs": 0
   },
   "dbrs": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 4,
@@ -768,8 +768,8 @@
     "backfill_runs": 0
   },
   "dn": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -792,8 +792,8 @@
     "backfill_runs": 0
   },
   "dragoer-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -828,8 +828,8 @@
     "backfill_runs": 0
   },
   "dtu-kemiteknik": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -840,8 +840,8 @@
     "backfill_runs": 0
   },
   "dtu-sustain": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -852,8 +852,8 @@
     "backfill_runs": 0
   },
   "eea": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -876,8 +876,8 @@
     "backfill_runs": 0
   },
   "egedal-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 2,
@@ -900,8 +900,8 @@
     "backfill_runs": 0
   },
   "energiwatch": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -961,19 +961,19 @@
   },
   "faa": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://faa.dk/sitemap/2026-12-31: HTTP 503; springes over i denne kørsel; https://faa.dk/sitemap/2026-12-30: springes over: HTTP 503",
     "items_30d": 2,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-08",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "faaborg-midtfyn-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -996,8 +996,8 @@
     "backfill_runs": 0
   },
   "fanoe-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1020,8 +1020,8 @@
     "backfill_runs": 0
   },
   "favrskov-forsyning": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -1033,8 +1033,8 @@
   },
   "favrskov-kommune": {
     "last_ok": "2026-12-26",
-    "last_attempt": "2026-12-30T06:18:25Z",
-    "fails": 7,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 8,
     "last_error": "https://www.favrskov.dk/sitemap.xml: netværksfejl: ChunkedEncodingError",
     "items_30d": 0,
     "first_run_done": true,
@@ -1045,19 +1045,19 @@
   },
   "faxe-forsyning": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://faxeforsyning.dk/sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 1,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "faxe-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1068,8 +1068,8 @@
     "backfill_runs": 0
   },
   "ffv": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1080,8 +1080,8 @@
     "backfill_runs": 0
   },
   "fjernvarme-fyn": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1116,8 +1116,8 @@
     "backfill_runs": 0
   },
   "folkebladetlemvig": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1165,19 +1165,19 @@
   },
   "forsyning-helsingoer": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://www.fh.dk/sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 2,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "forsyningen": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 2,
@@ -1200,8 +1200,8 @@
     "backfill_runs": 0
   },
   "frdb": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 3,
@@ -1213,19 +1213,19 @@
   },
   "fredensborg-forsyning": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://fredensborgforsyning.dk/sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 1,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "fredensborg-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -1236,8 +1236,8 @@
     "backfill_runs": 0
   },
   "fredericia-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -1248,8 +1248,8 @@
     "backfill_runs": 0
   },
   "frederiksberg-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1260,8 +1260,8 @@
     "backfill_runs": 0
   },
   "frederiksbergliv": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -1272,8 +1272,8 @@
     "backfill_runs": 0
   },
   "frederikshavn-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1296,8 +1296,8 @@
     "backfill_runs": 0
   },
   "furesoe-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -1308,8 +1308,8 @@
     "backfill_runs": 0
   },
   "fyens": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 10,
@@ -1344,8 +1344,8 @@
     "backfill_runs": 0
   },
   "genvindingsindustrien": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1356,8 +1356,8 @@
     "backfill_runs": 0
   },
   "gladsaxe-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 2,
@@ -1381,19 +1381,19 @@
   },
   "glostrup-forsyning": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://glostrupforsyning.dk/sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 0,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "glostrup-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1416,8 +1416,8 @@
     "backfill_runs": 0
   },
   "greve-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1429,19 +1429,19 @@
   },
   "gribskov-forsyning": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://gribskovforsyning.dk/sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 3,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "gribskov-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1452,8 +1452,8 @@
     "backfill_runs": 0
   },
   "guldborgsund-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1464,8 +1464,8 @@
     "backfill_runs": 0
   },
   "haderslev-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1477,19 +1477,19 @@
   },
   "halsnaes-forsyning": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://hnf.dk/sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 0,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "halsnaes-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1512,13 +1512,13 @@
     "backfill_runs": 0
   },
   "hedensted-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 2,
-    "last_error": "https://www.hedensted.dk/sitemap.xml: timeout",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 0,
+    "last_error": null,
     "items_30d": 0,
     "first_run_done": true,
-    "health": "gul",
+    "health": "groen",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
@@ -1536,8 +1536,8 @@
     "backfill_runs": 0
   },
   "helsingoer-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1548,8 +1548,8 @@
     "backfill_runs": 0
   },
   "helsingordagblad": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 6,
@@ -1560,8 +1560,8 @@
     "backfill_runs": 0
   },
   "herning-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1585,19 +1585,19 @@
   },
   "hilleroed-forsyning": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://hfors.dk/sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 2,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "hilleroed-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1620,8 +1620,8 @@
     "backfill_runs": 0
   },
   "hjoerring-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1632,8 +1632,8 @@
     "backfill_runs": 0
   },
   "hoeje-taastrup-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1656,8 +1656,8 @@
     "backfill_runs": 0
   },
   "hoersholm-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1680,8 +1680,8 @@
     "backfill_runs": 0
   },
   "holbaek-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1692,8 +1692,8 @@
     "backfill_runs": 0
   },
   "holstebro-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1716,8 +1716,8 @@
     "backfill_runs": 0
   },
   "horsens-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1729,19 +1729,19 @@
   },
   "hsfo": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://hsfo.dk/sitemap/2026-12-31: HTTP 503; springes over i denne kørsel; https://hsfo.dk/sitemap/2026-12-30: springes over: HTTP 503",
     "items_30d": 9,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-08",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "htk-forsyning": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -1752,8 +1752,8 @@
     "backfill_runs": 0
   },
   "hvidovre-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -1788,8 +1788,8 @@
     "backfill_runs": 0
   },
   "ikast-brande-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 3,
@@ -1848,8 +1848,8 @@
     "backfill_runs": 0
   },
   "jammerbugt-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1872,20 +1872,20 @@
     "backfill_runs": 0
   },
   "jv": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 1,
-    "last_error": "https://jv.dk/sitemap/2026-12-30: HTTP 503; springes over i denne kørsel; https://jv.dk/sitemap/2026-12-29: springes over: HTTP 503",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 0,
+    "last_error": null,
     "items_30d": 4,
     "first_run_done": true,
-    "health": "gul",
+    "health": "groen",
     "since": "2026-10-08",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "kalundborg-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -1921,19 +1921,19 @@
   },
   "kerteminde-forsyning": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://www.kertemindeforsyning.dk/nyheder: tidsbudget opbrugt",
     "items_30d": 1,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "kerteminde-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1944,8 +1944,8 @@
     "backfill_runs": 0
   },
   "kfst": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1956,8 +1956,8 @@
     "backfill_runs": 0
   },
   "kl": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -1969,12 +1969,12 @@
   },
   "klar-forsyning": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://klarforsyning.dk/nyheder: netværksfejl: ConnectionError",
     "items_30d": 1,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-08",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
@@ -1992,8 +1992,8 @@
     "backfill_runs": 0
   },
   "kobenhavnliv": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -2004,8 +2004,8 @@
     "backfill_runs": 0
   },
   "koebenhavn-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -2016,8 +2016,8 @@
     "backfill_runs": 0
   },
   "koege-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -2028,8 +2028,8 @@
     "backfill_runs": 0
   },
   "kolding-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2076,8 +2076,8 @@
     "backfill_runs": 0
   },
   "ku-ifro": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2088,8 +2088,8 @@
     "backfill_runs": 0
   },
   "laesoe-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2100,8 +2100,8 @@
     "backfill_runs": 0
   },
   "langeland-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2112,8 +2112,8 @@
     "backfill_runs": 0
   },
   "lejre-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 2,
@@ -2136,8 +2136,8 @@
     "backfill_runs": 0
   },
   "lemvig-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 1,
@@ -2160,8 +2160,8 @@
     "backfill_runs": 0
   },
   "lolland-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2173,19 +2173,19 @@
   },
   "ltf": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://ltf.dk/sitemap.xml: netværksfejl: ConnectionError",
     "items_30d": 3,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "lyngby-taarbaek-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2196,8 +2196,8 @@
     "backfill_runs": 0
   },
   "maabjerg-energy-center": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2208,8 +2208,8 @@
     "backfill_runs": 0
   },
   "mariagerfjord-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2364,8 +2364,8 @@
     "backfill_runs": 0
   },
   "miljoeministeriet": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2376,8 +2376,8 @@
     "backfill_runs": 0
   },
   "miljoestyrelsen": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 3,
@@ -2388,8 +2388,8 @@
     "backfill_runs": 0
   },
   "naestved-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -2461,19 +2461,19 @@
   },
   "nomi4s": {
     "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
-    "fails": 0,
-    "last_error": null,
+    "last_attempt": "2026-12-31T06:27:50Z",
+    "fails": 1,
+    "last_error": "https://nomi4s.dk/alle-nyheder: tidsbudget opbrugt",
     "items_30d": 4,
     "first_run_done": true,
-    "health": "groen",
+    "health": "gul",
     "since": "2026-10-09",
     "backfilled_from": "2026-01-01",
     "backfill_runs": 0
   },
   "norddjurs-kommune": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
@@ -3240,8 +3240,8 @@
     "backfill_runs": 0
   },
   "ugeavisen": {
-    "last_ok": "2026-12-30",
-    "last_attempt": "2026-12-30T21:20:24Z",
+    "last_ok": "2026-12-31",
+    "last_attempt": "2026-12-31T06:27:50Z",
     "fails": 0,
     "last_error": null,
     "items_30d": 0,
