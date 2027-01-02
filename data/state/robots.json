@@ -968,7 +968,7 @@
     "body": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://vesthimmerlandsavis.dk/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
   },
   "vesthimmerlandsforsyning.dk": {
-    "fetched": "2027-01-01T06:27:05Z",
+    "fetched": "2027-01-02T11:27:25Z",
     "body": "Sitemap: https://vesthimmerlandsforsyning.dk/Sitemap.xml\r\n\r\n"
   },
   "via.ritzau.dk": {
@@ -1200,7 +1200,7 @@
     "body": "﻿User-agent: *\r\nSitemap: https://{HTTP_HOST}/sitemap.xml"
   },
   "www.ft.dk": {
-    "fetched": "2026-12-26T08:27:05Z",
+    "fetched": "2027-01-02T11:27:25Z",
     "body": ""
   },
   "www.furesoe.dk": {
